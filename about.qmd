@@ -1,0 +1,32 @@
+---
+title: "About Me"
+toc: false
+---
+
+I'm Shayan Hirani, a senior at the University of Wisconsin–Madison, graduating in May 2027.
+
+I'm interested in understanding businesses, financial markets, and how economic conditions influence investment decisions.
+
+## Education
+
+**University of Wisconsin–Madison**
+
+- Major: Economics
+- Certificate: Data Science
+- Expected graduation: May 2027
+
+## Professional Development
+
+- Preparing for CFA Level I
+- Adventis Financial Modeling Certification, Level II
+
+## Areas of Interest
+
+- Equity research
+- Financial modeling and valuation
+- Asset management
+- Applied econometrics
+
+## Technical Skills
+
+Python, R, Excel and statistical analysis.

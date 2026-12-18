@@ -1,0 +1,23 @@
+---
+title: "Investment Research"
+toc: false
+---
+
+## Management Guidance and Market Expectations
+
+*Research in progress*
+
+### Research Question
+
+How do management's historical financial guidance, actual business performance, and market-implied expectations compare?
+
+### Methodology
+
+- Collect historical management guidance from original company filings.
+- Compare financial targets with realized results.
+- Evaluate forecast accuracy and systematic bias.
+- Develop a fundamental valuation and reverse DCF model.
+
+### Research Materials
+
+The dataset, methodology, financial models and final report will be published here as the research progresses.

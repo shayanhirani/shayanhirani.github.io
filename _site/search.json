@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Shayan Hirani",
+    "section": "",
+    "text": "I’m a senior at the University of Wisconsin–Madison, majoring in Economics with a certificate in Data Science and preparing for the CFA Level I exam.\nMy interests lie in equity research, fundamental valuation, and the application of quantitative methods to financial markets."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I’m Shayan Hirani, a senior at the University of Wisconsin–Madison, graduating in May 2027.\nI’m interested in understanding businesses, financial markets, and how economic conditions influence investment decisions."
+  },
+  {
+    "objectID": "index.html#current-research",
+    "href": "index.html#current-research",
+    "title": "Shayan Hirani",
+    "section": "Current Research",
+    "text": "Current Research\n\nManagement Guidance and Market Expectations\nAn independent study examining the relationship between management’s financial guidance, historical business performance, and market-implied expectations.\nThe research combines financial statement analysis, empirical research, and fundamental valuation.\nResearch in progress."
+  },
+  {
+    "objectID": "index.html#research-notes",
+    "href": "index.html#research-notes",
+    "title": "Shayan Hirani",
+    "section": "Research Notes",
+    "text": "Research Notes\nShort publications exploring findings, financial concepts, and observations from my ongoing research."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Shayan Hirani",
+    "section": "About Me",
+    "text": "About Me\nLearn more about my background."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\nUniversity of Wisconsin–Madison\n\nMajor: Economics\nCertificate: Data Science\nExpected graduation: May 2027"
+  },
+  {
+    "objectID": "about.html#professional-development",
+    "href": "about.html#professional-development",
+    "title": "About Me",
+    "section": "Professional Development",
+    "text": "Professional Development\n\nPreparing for CFA Level I\nAdventis Financial Modeling Certification, Level II"
+  },
+  {
+    "objectID": "about.html#areas-of-interest",
+    "href": "about.html#areas-of-interest",
+    "title": "About Me",
+    "section": "Areas of Interest",
+    "text": "Areas of Interest\n\nEquity research\nFinancial modeling and valuation\nAsset management\nApplied econometrics"
+  },
+  {
+    "objectID": "about.html#technical-skills",
+    "href": "about.html#technical-skills",
+    "title": "About Me",
+    "section": "Technical Skills",
+    "text": "Technical Skills\nPython, R, Excel and statistical analysis."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Investment Research",
+    "section": "",
+    "text": "Research in progress\n\n\nHow do management’s historical financial guidance, actual business performance, and market-implied expectations compare?\n\n\n\n\nCollect historical management guidance from original company filings.\nCompare financial targets with realized results.\nEvaluate forecast accuracy and systematic bias.\nDevelop a fundamental valuation and reverse DCF model.\n\n\n\n\nThe dataset, methodology, financial models and final report will be published here as the research progresses."
+  },
+  {
+    "objectID": "research.html#management-guidance-and-market-expectations",
+    "href": "research.html#management-guidance-and-market-expectations",
+    "title": "Investment Research",
+    "section": "",
+    "text": "Research in progress\n\n\nHow do management’s historical financial guidance, actual business performance, and market-implied expectations compare?\n\n\n\n\nCollect historical management guidance from original company filings.\nCompare financial targets with realized results.\nEvaluate forecast accuracy and systematic bias.\nDevelop a fundamental valuation and reverse DCF model.\n\n\n\n\nThe dataset, methodology, financial models and final report will be published here as the research progresses."
+  },
+  {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Research Notes",
+    "section": "",
+    "text": "Short articles documenting findings and observations from my investment research.\nPublications forthcoming."
+  }
+]

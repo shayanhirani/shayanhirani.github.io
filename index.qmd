@@ -1,0 +1,27 @@
+---
+title: "Shayan Hirani"
+subtitle: "Economics | Finance | Data Science"
+toc: false
+---
+
+I'm a senior at the University of Wisconsin–Madison, majoring in Economics with a certificate in Data Science and preparing for the CFA Level I exam.
+
+My interests lie in equity research, fundamental valuation, and the application of quantitative methods to financial markets.
+
+## Current Research
+
+### Management Guidance and Market Expectations
+
+An independent study examining the relationship between management's financial guidance, historical business performance, and market-implied expectations.
+
+The research combines financial statement analysis, empirical research, and fundamental valuation.
+
+*Research in progress.*
+
+## Research Notes
+
+Short publications exploring findings, financial concepts, and observations from my ongoing research.
+
+## About Me
+
+[Learn more about my background](about.qmd).
