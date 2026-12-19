@@ -1,0 +1,25 @@
+---
+title: "Semiconductor Equipment Research Journal"
+author: "Shayan Hirani"
+toc: true
+---
+
+## Research Objective
+
+Investigate the relationship between management guidance,
+business fundamentals and market-implied valuations.
+
+## Companies Under Study
+
+- Applied Materials (AMAT)
+- Lam Research (LRCX)
+- KLA Corporation (KLAC)
+
+## Research Log
+
+### Day 1: Industry and Business Fundamentals
+
+**Objective:** Understand the semiconductor value chain,
+business models and industry demand drivers.
+
+**Status:** In progress
