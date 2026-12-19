@@ -1,8 +1,7 @@
----
-title: "Research Notes"
-toc: false
----
+## Ongoing Research
 
-Short articles documenting findings and observations from my investment research.
+### [Semiconductor Equipment Research Journal](semiconductor-journal.qmd)
 
-*Publications forthcoming.*
+A research journal documenting industry analysis,
+management guidance, financial forecasting,
+valuation and investment thesis development.
