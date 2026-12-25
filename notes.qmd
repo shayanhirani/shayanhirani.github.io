@@ -1,7 +1,12 @@
-## Ongoing Research
+---
+title: "Research Notes"
+toc: false
+---
 
-### [Semiconductor Equipment Research Journal](semiconductor-journal.qmd)
+### [Intuit: research log](Research/intuit/log.qmd)
 
-A research journal documenting industry analysis,
-management guidance, financial forecasting,
-valuation and investment thesis development.
+The main decisions behind the report, what I corrected along the way, and the questions that are still open.
+
+### [Intuit: dated forecasts](Research/intuit/forecast.qmd)
+
+Eight forecasts with probabilities, written before the results. I will score them in public during 2027.
