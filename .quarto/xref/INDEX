@@ -10,5 +10,30 @@
   },
   "research.qmd": {
     "research.html": "830d8a75"
+  },
+  "Research/intuit/appendix.qmd": {
+    "appendix.html": "52e5671b"
+  },
+  "Research/intuit/forecast.qmd": {
+    "forecast.html": "a021b078"
+  },
+  "Research/intuit/index.qmd": {
+    "index.html": "0ed3ea2f"
+  },
+  "Research/intuit/log.qmd": {
+    "log.html": "9b8a9120"
+  },
+  "Research/intuit/methodology.qmd": {
+    "methodology.html": "6bc25486"
+  },
+  "Research/intuit/summary.qmd": {
+    "summary.html": "9f4eca2f",
+    "summary.typ": "a3056567"
+  },
+  "semiconductor-journal.qmd": {
+    "semiconductor-journal.html": "c23bdaba"
+  },
+  "Research/intuit/governance.qmd": {
+    "governance.html": "a3663409"
   }
 }

@@ -1,0 +1,5 @@
+plan,price_july_2025,price_august_2026,source_id
+Simple Start,38,38,qbo_prices
+Essentials,75,85,qbo_prices
+Plus,115,140,qbo_prices
+Advanced,275,340,qbo_prices

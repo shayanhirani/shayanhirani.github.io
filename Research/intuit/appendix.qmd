@@ -1,0 +1,45 @@
+---
+title: "Data and sources"
+author: "Shayan Hirani"
+date: 2026-12-24
+toc: true
+---
+
+[Back to the report](index.qmd)
+
+## Growth split
+
+{{< include tables/_growth_split.md >}}
+
+Volume growth and revenue per unit growth multiply together, so they do not add exactly to revenue growth.
+
+## Guidance record
+
+{{< include tables/_guidance.md >}}
+
+$ millions. First guidance of each year. Profit is operating income before stock compensation, the measure Intuit guided to in those years. \*Fiscal 2022 is not comparable because Mailchimp was bought after guidance was given. No guidance was issued for fiscal 2021.
+
+## Cash earnings
+
+{{< include tables/_cash_quality.md >}}
+
+## Data files
+
+| File | Contents |
+| :--- | :--- |
+| [income_statement.csv](data/income_statement.csv), [balance_sheet.csv](data/balance_sheet.csv), [cash_flow.csv](data/cash_flow.csv) | Four years as reported, with some cash flow lines grouped |
+| [segments_annual.csv](data/segments_annual.csv), [segments_quarterly.csv](data/segments_quarterly.csv), [revenue_lines.csv](data/revenue_lines.csv) | Revenue and profit by business, restated by Intuit in November 2026 |
+| [operating_metrics.csv](data/operating_metrics.csv) | Customers, units and revenue per customer |
+| [irs_efile.csv](data/irs_efile.csv) | IRS counts of self prepared e-filed returns |
+| [guidance_history.csv](data/guidance_history.csv), [guidance_fy2027.csv](data/guidance_fy2027.csv) | Guidance and results |
+| [competitors.csv](data/competitors.csv), [peers.csv](data/peers.csv), [qbo_prices.csv](data/qbo_prices.csv), [ai_benchmark.csv](data/ai_benchmark.csv) | Rivals, valuation multiples, prices and the AI tax test |
+| [valuation_inputs.csv](data/valuation_inputs.csv), [assumptions.csv](data/assumptions.csv), [statement_assumptions.csv](data/statement_assumptions.csv) | Every input to the model, with its basis |
+| [peer_financials.csv](data/peer_financials.csv), [risks.csv](data/risks.csv) | Rival figures for return on capital, and the risk list |
+| [forecasts.csv](data/forecasts.csv) | Dated forecasts |
+| [sources.csv](data/sources.csv) | Full source list |
+
+## Sources
+
+All pages were read on December 23 and 24, 2026, some of them as saved copies from earlier dates.
+
+{{< include tables/_sources.md >}}

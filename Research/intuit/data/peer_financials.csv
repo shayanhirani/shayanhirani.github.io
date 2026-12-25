@@ -1,0 +1,7 @@
+company,ticker,year_ended,revenue,revenue_prior,reported_profit,amortization_added,other_added,equity,debt,cash,equity_prior,debt_prior,cash_prior,source_id,note
+Intuit,INTU,2026-07-31,21448,18831,5884,659,336,18992,7669,7448,19710,5973,4646,fy26_release,"Operating income. Other: restructuring 293 and deferred compensation 43"
+ADP,ADP,2026-06-30,21947.4,20560.9,5730.3,0,144.3,6031.2,4964.1,4230.1,6188.0,8744.2,7846.6,adp_fy26,"Pre tax income. Other: difference to the adjusted EBIT the company publishes. Amortization of purchased assets is not shown separately, so it is not added back. Client funds excluded"
+Paychex,PAYX,2026-05-31,6512.0,5571.7,2510.5,242.0,62.2,3735.1,4556.1,1124.5,4128.0,4966.8,1663.1,payx_fy26,"Operating income. Other: remaining purchase costs for Paycor. Fiscal 2025 held Paycor for only part of the year, which lifts growth"
+Adobe,ADBE,2026-11-30,26642,23769,9428,202,253,12161,6092,5947,11623,6210,6595,adbe_fy26,"Operating income. Other: purchase costs 47, restructuring 44, goodwill 70, loss contingency 92"
+Salesforce,CRM,2026-01-31,41525,37895,8331,1687,658,59142,14439,17156,61173,8433,18884,crm_fy26,"Operating income. Other: restructuring and purchase costs. Cash includes strategic investments"
+H&R Block,HRB,2026-06-30,3945.4,3761.0,853.9,46.9,80.6,117.5,1491.5,958.7,88.9,1493.2,983.3,hrb_fy26,"Pre tax income. Other: interest expense. Buybacks have left almost no equity, so return on capital has little meaning"

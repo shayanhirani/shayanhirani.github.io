@@ -1,0 +1,49 @@
+scenario,driver,FY27,FY28,FY29,FY30,FY31,unit,basis
+base,online_customers_growth,0.035,0.03,0.03,0.03,0.03,fraction,"FY24 to FY26 actual growth was 6%, 5% and 4%; the slowdown continues"
+base,online_arpc_growth,0.139,0.10,0.08,0.07,0.065,fraction,"FY26 actual 18%; FY27 set so QuickBooks segment revenue lands at the top of guidance after a 15% first quarter; then slows"
+base,desktop_growth,0.02,0.00,-0.01,-0.02,-0.03,fraction,"First quarter FY27 was +2%; customers are migrating online"
+base,turbotax_units_growth,-0.02,-0.015,-0.015,-0.01,-0.01,fraction,"US units fell 1.7%, 2.0% and 2.3% in FY24 to FY26"
+base,turbotax_rev_per_unit_growth,0.041,0.04,0.04,0.035,0.035,fraction,"10% to 12% in FY24 to FY26; management is cutting entry prices, and FY27 guidance implies about 4%"
+base,credit_karma_growth,0.041,0.05,0.05,0.04,0.04,fraction,"FY27 guidance after the November cut is 3% to 7%"
+base,protax_growth,0.02,0.02,0.02,0.02,0.02,fraction,FY27 guidance is about 2%
+base,gbs_direct_margin,0.76,0.755,0.755,0.755,0.755,fraction,"77.0% in FY26, but 76.3% in Q1 FY27 against 78.7% a year earlier"
+base,consumer_direct_margin,0.73,0.725,0.72,0.715,0.71,fraction,"73.5% in FY26; lower entry prices and more expert help weigh on it"
+base,shared_cost_fixed_growth,,0.015,0.015,0.015,0.015,fraction,Cost inflation that occurs even with flat revenue
+base,shared_cost_variable,,0.65,0.65,0.65,0.65,ratio,"With 1.5% fixed growth this gives 11.6% for FY25 (actual 11.9%) and 10.5% for FY26 (actual 8.5%)"
+base,shared_cost_growth_fy27,0.005,,,,,fraction,Q1 FY27 shared costs rose 1.1% after the May 2026 job cuts; guidance requires close to flat
+base,mailchimp_revenue_growth,-0.01,,,,,fraction,FY27 guidance midpoint
+base,mailchimp_direct_margin,0.55,,,,,fraction,47.5% in FY26 and 64.5% in Q1 FY27
+base,mailchimp_shared_cost_leaving,0.5,,,,,fraction,Share of Mailchimp's revenue-proportional shared cost that leaves with the sale; not disclosed
+base,terminal_growth,0.03,,,,,fraction,Below the 5.02% ten year Treasury yield
+bear,online_customers_growth,0.02,0,-0.01,-0.02,-0.02,fraction,Price rises push small firms to rivals and AI-native ledgers
+bear,online_arpc_growth,0.125,0.05,0.03,0.02,0.02,fraction,Pricing power fades after the August 2026 list price increase
+bear,desktop_growth,0.00,-0.04,-0.06,-0.08,-0.08,fraction,Faster migration away
+bear,turbotax_units_growth,-0.04,-0.07,-0.08,-0.08,-0.06,fraction,"Calibrated so FY30 TurboTax revenue is about 18% below FY25, the scenario attributed to Goldman Sachs"
+bear,turbotax_rev_per_unit_growth,0.02,0,0,0,0,fraction,Price matching
+bear,credit_karma_growth,0.03,-0.03,-0.03,0,0,fraction,AI assistants take referral traffic
+bear,protax_growth,0.01,0,0,0,0,fraction,Judgment
+bear,gbs_direct_margin,0.755,0.74,0.73,0.72,0.72,fraction,More selling cost per customer kept
+bear,consumer_direct_margin,0.72,0.70,0.68,0.66,0.65,fraction,Fixed marketing spread over fewer returns
+bear,shared_cost_fixed_growth,,0.02,0.02,0.02,0.02,fraction,Judgment
+bear,shared_cost_variable,,0.65,0.65,0.65,0.65,ratio,Same as base
+bear,shared_cost_growth_fy27,0.01,,,,,fraction,Slightly less saving than base
+bear,mailchimp_revenue_growth,-0.012,,,,,fraction,Low end of guidance
+bear,mailchimp_direct_margin,0.55,,,,,fraction,Same as base
+bear,mailchimp_shared_cost_leaving,0,,,,,fraction,All of the cost is stranded
+bear,terminal_growth,0.015,,,,,fraction,Judgment: growth below inflation
+bull,online_customers_growth,0.045,0.05,0.05,0.05,0.045,fraction,Customer growth returns to the FY25 rate
+bull,online_arpc_growth,0.145,0.13,0.11,0.095,0.085,fraction,Mid-market and payments keep lifting revenue per customer
+bull,desktop_growth,0.03,0.02,0.01,0,0,fraction,Judgment
+bull,turbotax_units_growth,-0.01,0,0,0,0,fraction,Lower entry prices stop the unit losses
+bull,turbotax_rev_per_unit_growth,0.041,0.06,0.06,0.06,0.055,fraction,Upgrades to expert help continue
+bull,credit_karma_growth,0.06,0.09,0.09,0.08,0.07,fraction,Growth recovers as interest rates ease
+bull,protax_growth,0.025,0.03,0.03,0.03,0.03,fraction,Judgment
+bull,gbs_direct_margin,0.765,0.77,0.77,0.77,0.77,fraction,Margin holds at FY26 level
+bull,consumer_direct_margin,0.735,0.735,0.735,0.735,0.735,fraction,Margin holds at FY26 level
+bull,shared_cost_fixed_growth,,0.01,0.01,0.01,0.01,fraction,Judgment
+bull,shared_cost_variable,,0.6,0.6,0.6,0.6,ratio,"FY26 actual ratio of cost growth to revenue growth was 0.61"
+bull,shared_cost_growth_fy27,0.005,,,,,fraction,Same as base
+bull,mailchimp_revenue_growth,-0.005,,,,,fraction,High end of guidance
+bull,mailchimp_direct_margin,0.55,,,,,fraction,Same as base
+bull,mailchimp_shared_cost_leaving,1,,,,,fraction,None of the cost is stranded
+bull,terminal_growth,0.035,,,,,fraction,Judgment

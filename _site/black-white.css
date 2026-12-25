@@ -1,0 +1,16 @@
+/* Black and white look for the whole site */
+body { background: #ffffff; color: #1a1a1a; }
+h1, h2, h3, h4, .title, .subtitle { color: #000000 !important; }
+main a, footer a, .sidebar a, #TOC a, .toc-actions a, .quarto-alternate-formats a, .quarto-other-links a { color: #000000 !important; text-decoration: underline; }
+main a:hover, .sidebar a:hover { color: #555555 !important; }
+#TOC a { text-decoration: none; }
+.sidebar nav[role="doc-toc"] ul > li > a.active { border-left-color: #000000 !important; font-weight: 600; }
+.navbar { background-color: #000000 !important; }
+.navbar a, .navbar .navbar-title { color: #ffffff !important; }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: #cccccc !important; }
+.callout { border-left-color: #000000 !important; }
+.callout > .callout-header { background-color: #f2f2f2 !important; }
+.callout-icon { filter: grayscale(1) brightness(0); }
+code, pre code { color: #1a1a1a !important; }
+.btn, .btn-primary { background-color: #000000 !important; border-color: #000000 !important; color: #ffffff !important; }
+figcaption, .figure-caption { color: #555555 !important; }

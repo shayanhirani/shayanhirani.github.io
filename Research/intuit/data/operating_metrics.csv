@@ -1,0 +1,10 @@
+metric,unit,FY2021,FY2022,FY2023,FY2024,FY2025,FY2026,source_id,note
+TurboTax US units,millions,45.9,43.3,41.4,40.7,39.9,39.0,investor_day,"Slide 107, fiscal year basis"
+TurboTax customers who pay nothing,millions,,,11,10,8,7,q3_fy26_release,"Company rounding: over 11, over 10, about 8, about 7 (FY2026 estimated before season end)"
+TurboTax revenue,USD m,,,4178,4508,4933,5296,fy26_factsheet,"FY2023 from the FY2025 fact sheet, revised basis"
+TurboTax Live revenue per unit,USD,,,180,191,224,221,investor_day,Slide 140; excludes Canada
+Online paid customers,millions,,,6.8,7.3,7.7,7.9,investor_day,"Slide 74; year end, excludes Mailchimp"
+Online Ecosystem revenue per customer,USD,,,705,797,940,1109,investor_day,Slide 139; revenue divided by average customers
+Online Ecosystem revenue,USD m,,,,5625,7015,8646,recast_8k,Excludes Mailchimp
+Credit Karma revenue per customer,USD,,,38,38,51,64,investor_day,Average revenue per customer as shown at Investor Day
+TurboTax Online paying units growth,fraction,,,,0.02,0.06,0.02,q3_fy26_release,"Company estimate given each May, before the season closed; FY2025 figure from q3_fy25_release"

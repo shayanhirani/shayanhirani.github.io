@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Shayan Hirani">
+<meta name="dcterms.date" content="2026-12-24">
+
+<title>Method and limits – Shayan Hirani</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-8befabf082f8f7fc090dec4c7977c573.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../black-white.css">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Shayan Hirani</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../notes.html"> 
+<span class="menu-text">Research Notes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#order-of-work" id="toc-order-of-work" class="nav-link active" data-scroll-target="#order-of-work">Order of work</a></li>
+  <li><a href="#choices-that-matter" id="toc-choices-that-matter" class="nav-link" data-scroll-target="#choices-that-matter">Choices that matter</a>
+  <ul class="collapse">
+  <li><a href="#stock-compensation-is-a-cost" id="toc-stock-compensation-is-a-cost" class="nav-link" data-scroll-target="#stock-compensation-is-a-cost">Stock compensation is a cost</a></li>
+  <li><a href="#shared-costs" id="toc-shared-costs" class="nav-link" data-scroll-target="#shared-costs">Shared costs</a></li>
+  <li><a href="#discount-rate" id="toc-discount-rate" class="nav-link" data-scroll-target="#discount-rate">Discount rate</a></li>
+  <li><a href="#free-cash-flow" id="toc-free-cash-flow" class="nav-link" data-scroll-target="#free-cash-flow">Free cash flow</a></li>
+  <li><a href="#mailchimp" id="toc-mailchimp" class="nav-link" data-scroll-target="#mailchimp">Mailchimp</a></li>
+  <li><a href="#reverse-dcf" id="toc-reverse-dcf" class="nav-link" data-scroll-target="#reverse-dcf">Reverse DCF</a></li>
+  <li><a href="#comparing-with-rivals" id="toc-comparing-with-rivals" class="nav-link" data-scroll-target="#comparing-with-rivals">Comparing with rivals</a></li>
+  <li><a href="#scenario-probabilities" id="toc-scenario-probabilities" class="nav-link" data-scroll-target="#scenario-probabilities">Scenario probabilities</a></li>
+  </ul></li>
+  <li><a href="#base-case-assumptions" id="toc-base-case-assumptions" class="nav-link" data-scroll-target="#base-case-assumptions">Base case assumptions</a></li>
+  <li><a href="#base-case-forecast" id="toc-base-case-forecast" class="nav-link" data-scroll-target="#base-case-forecast">Base case forecast</a></li>
+  <li><a href="#sum-of-the-parts" id="toc-sum-of-the-parts" class="nav-link" data-scroll-target="#sum-of-the-parts">Sum of the parts</a></li>
+  <li><a href="#what-i-could-not-verify" id="toc-what-i-could-not-verify" class="nav-link" data-scroll-target="#what-i-could-not-verify">What I could not verify</a></li>
+  <li><a href="#limits-of-the-method" id="toc-limits-of-the-method" class="nav-link" data-scroll-target="#limits-of-the-method">Limits of the method</a></li>
+  <li><a href="#tools-and-assistance" id="toc-tools-and-assistance" class="nav-link" data-scroll-target="#tools-and-assistance">Tools and assistance</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Method and limits</h1>
+<p class="subtitle lead">How the Intuit report was built, and what it cannot tell you</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Shayan Hirani </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 24, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="../../Research/intuit/index.html">Back to the report</a></p>
+<section id="order-of-work" class="level2">
+<h2 class="anchored" data-anchor-id="order-of-work">Order of work</h2>
+<ol type="1">
+<li>Collected reported numbers from company filings and typed them into CSV files, each with a source.</li>
+<li>Checked that every statement adds up, and that segments and quarters add to the totals.</li>
+<li>Split past growth into volume and revenue per unit.</li>
+<li>Compared each year’s first guidance with the result.</li>
+<li>Built the forecast from business drivers and linked it to three financial statements.</li>
+<li>Valued the shares with a discounted cash flow, then ran it backwards to see what the price assumes.</li>
+<li>Checked the answer with a sum of the parts.</li>
+<li>Rebuilt the valuation separately in Python, then a third time in a short script that shares no code with the first two. All three agree to the cent.</li>
+<li>Recorded dated forecasts before the next results.</li>
+</ol>
+</section>
+<section id="choices-that-matter" class="level2">
+<h2 class="anchored" data-anchor-id="choices-that-matter">Choices that matter</h2>
+<section id="stock-compensation-is-a-cost" class="level3">
+<h3 class="anchored" data-anchor-id="stock-compensation-is-a-cost">Stock compensation is a cost</h3>
+<p>Intuit paid employees $2.1 billion in shares in fiscal 2026. Adding that back would raise cash flow and hide a cost that shareholders bear through dilution. I subtract it everywhere in the valuation.</p>
+</section>
+<section id="shared-costs" class="level3">
+<h3 class="anchored" data-anchor-id="shared-costs">Shared costs</h3>
+<p>Segment profit looks very high because Intuit leaves many costs out of it. In fiscal 2026 the three segments earned $15,840 million together, while the company earned $6,879 million after stock compensation. The $8,961 million difference is what I call shared costs. I forecast it with two parts: a fixed increase of 1.5% a year, plus 0.65% for every 1% of revenue growth. For past years this rule gives 11.6% in fiscal 2025 (actual 11.9%) and 10.5% in fiscal 2026 (actual 8.5%). Two years is a short test, so I also show what happens when costs do not adjust.</p>
+</section>
+<section id="discount-rate" class="level3">
+<h3 class="anchored" data-anchor-id="discount-rate">Discount rate</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 44%">
+<col style="width: 12%">
+<col style="width: 42%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Input</th>
+<th style="text-align: right;">Value</th>
+<th style="text-align: left;">Where it comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Risk free rate</td>
+<td style="text-align: right;">5.02%</td>
+<td style="text-align: left;">Ten year Treasury yield</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Intuit’s own beta</td>
+<td style="text-align: right;">0.98</td>
+<td style="text-align: left;">StockAnalysis</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Software sector beta, adjusted for Intuit’s debt</td>
+<td style="text-align: right;">1.32</td>
+<td style="text-align: left;">Damodaran, January 2026</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Beta used</td>
+<td style="text-align: right;">1.15</td>
+<td style="text-align: left;">Average of the two</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Equity risk premium</td>
+<td style="text-align: right;">4.62%</td>
+<td style="text-align: left;">Damodaran, December 1, 2026</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cost of equity</td>
+<td style="text-align: right;">10.3%</td>
+<td style="text-align: left;">Calculated</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Cost of debt after tax</td>
+<td style="text-align: right;">4.1%</td>
+<td style="text-align: left;">5.5% coupon on 2036 notes, 25% tax</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Equity share of capital</td>
+<td style="text-align: right;">91.5%</td>
+<td style="text-align: left;">Market value</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Discount rate</strong></td>
+<td style="text-align: right;"><strong>9.8%</strong></td>
+<td style="text-align: left;">Weighted average</td>
+</tr>
+</tbody>
+</table>
+<p>Intuit’s own beta is 0.98. I do not think its risk is average. The shares fell on company news in 2026, which weakens the measured link to the market and pulls beta down. I average it with the software sector’s beta. Using Intuit’s own beta alone would lower the rate and raise the value.</p>
+</section>
+<section id="free-cash-flow" class="level3">
+<h3 class="anchored" data-anchor-id="free-cash-flow">Free cash flow</h3>
+<p>Operating income after stock compensation, less tax, less capital spending above depreciation, less small acquisitions, less growth in loans to customers. I set the tax rate at 27% for fiscal 2027, as guided, and 25% afterward. I give no credit for tax savings on amortization and assume working capital adds nothing.</p>
+</section>
+<section id="mailchimp" class="level3">
+<h3 class="anchored" data-anchor-id="mailchimp">Mailchimp</h3>
+<p>The agreed price is $3.68 billion in cash. Intuit will put $368 million of it into the buyer’s shares. I count the full amount and assume the sale closes and no tax is due, because Intuit paid far more than it is receiving. For simplicity, the sale is booked at the end of fiscal 2027, while Intuit expects early calendar 2027. I assume half of Mailchimp’s share of shared costs goes with it. If none does, base value falls by $12 a share.</p>
+</section>
+<section id="reverse-dcf" class="level3">
+<h3 class="anchored" data-anchor-id="reverse-dcf">Reverse DCF</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Discount rate</th>
+<th style="text-align: right;">0% after 2036</th>
+<th style="text-align: right;">1% after 2036</th>
+<th style="text-align: right;">2% after 2036</th>
+<th style="text-align: right;">3% after 2036</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">9.0%</td>
+<td style="text-align: right;">1.3%</td>
+<td style="text-align: right;">0.4%</td>
+<td style="text-align: right;">-0.7%</td>
+<td style="text-align: right;">-1.9%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">9.8%</td>
+<td style="text-align: right;">2.7%</td>
+<td style="text-align: right;">1.9%</td>
+<td style="text-align: right;">0.9%</td>
+<td style="text-align: right;">-0.2%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">10.5%</td>
+<td style="text-align: right;">3.9%</td>
+<td style="text-align: right;">3.1%</td>
+<td style="text-align: right;">2.2%</td>
+<td style="text-align: right;">1.2%</td>
+</tr>
+</tbody>
+</table>
+<p>Yearly growth from fiscal 2028 to 2036 that gives a $278 value, for each discount rate and each growth rate after 2036. It starts from base case fiscal 2027 and holds the margin at 34.9%.</p>
+</section>
+<section id="comparing-with-rivals" class="level3">
+<h3 class="anchored" data-anchor-id="comparing-with-rivals">Comparing with rivals</h3>
+<p>Companies report profit in different ways, so I rebuilt it the same way for each: operating profit after stock compensation, before amortization of purchased assets and one time items, taxed at 25%. Capital is equity plus debt less cash and investments, averaged over the year. ADP does not show its purchased amortization separately, so its return is slightly understated. Paychex bought Paycor in April 2025, which lifts its growth.</p>
+</section>
+<section id="scenario-probabilities" class="level3">
+<h3 class="anchored" data-anchor-id="scenario-probabilities">Scenario probabilities</h3>
+<p>The 35%, 45% and 20% weights are judgments. No data set produced them. The report therefore also gives the bear probability that would make today’s price fair, so readers can use their own.</p>
+</section>
+</section>
+<section id="base-case-assumptions" class="level2">
+<h2 class="anchored" data-anchor-id="base-case-assumptions">Base case assumptions</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 23%">
+<col style="width: 49%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Base case driver</th>
+<th style="text-align: left;">FY2027 to FY2031</th>
+<th style="text-align: left;">Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">QuickBooks Online customer growth</td>
+<td style="text-align: left;">3.5%, 3.0%, 3.0%, 3.0%, 3.0%</td>
+<td style="text-align: left;">FY24 to FY26 actual growth was 6%, 5% and 4%; the slowdown continues</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">QuickBooks Online revenue per customer growth</td>
+<td style="text-align: left;">13.9%, 10.0%, 8.0%, 7.0%, 6.5%</td>
+<td style="text-align: left;">FY26 actual 18%; FY27 set so QuickBooks segment revenue lands at the top of guidance after a 15% first quarter; then slows</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">QuickBooks Desktop growth</td>
+<td style="text-align: left;">2.0%, 0.0%, -1.0%, -2.0%, -3.0%</td>
+<td style="text-align: left;">First quarter FY27 was +2%; customers are migrating online</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">TurboTax units growth</td>
+<td style="text-align: left;">-2.0%, -1.5%, -1.5%, -1.0%, -1.0%</td>
+<td style="text-align: left;">US units fell 1.7%, 2.0% and 2.3% in FY24 to FY26</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">TurboTax revenue per unit growth</td>
+<td style="text-align: left;">4.1%, 4.0%, 4.0%, 3.5%, 3.5%</td>
+<td style="text-align: left;">10% to 12% in FY24 to FY26; management is cutting entry prices, and FY27 guidance implies about 4%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Credit Karma growth</td>
+<td style="text-align: left;">4.1%, 5.0%, 5.0%, 4.0%, 4.0%</td>
+<td style="text-align: left;">FY27 guidance after the November cut is 3% to 7%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ProTax growth</td>
+<td style="text-align: left;">2.0%, 2.0%, 2.0%, 2.0%, 2.0%</td>
+<td style="text-align: left;">FY27 guidance is about 2%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">QuickBooks segment direct margin</td>
+<td style="text-align: left;">76.0%, 75.5%, 75.5%, 75.5%, 75.5%</td>
+<td style="text-align: left;">77.0% in FY26, but 76.3% in Q1 FY27 against 78.7% a year earlier</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Consumer segment direct margin</td>
+<td style="text-align: left;">73.0%, 72.5%, 72.0%, 71.5%, 71.0%</td>
+<td style="text-align: left;">73.5% in FY26; lower entry prices and more expert help weigh on it</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Shared cost growth, fixed part</td>
+<td style="text-align: left;">1.5%, 1.5%, 1.5%, 1.5%</td>
+<td style="text-align: left;">Cost inflation that occurs even with flat revenue</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Shared cost growth per point of revenue growth</td>
+<td style="text-align: left;">0.65, 0.65, 0.65, 0.65</td>
+<td style="text-align: left;">With 1.5% fixed growth this gives 11.6% for FY25 (actual 11.9%) and 10.5% for FY26 (actual 8.5%)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Shared cost growth in FY2027</td>
+<td style="text-align: left;">0.5%</td>
+<td style="text-align: left;">Q1 FY27 shared costs rose 1.1% after the May 2026 job cuts; guidance requires close to flat</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Mailchimp growth in FY2027</td>
+<td style="text-align: left;">-1.0%</td>
+<td style="text-align: left;">FY27 guidance midpoint</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mailchimp direct margin in FY2027</td>
+<td style="text-align: left;">55.0%</td>
+<td style="text-align: left;">47.5% in FY26 and 64.5% in Q1 FY27</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Mailchimp shared cost that leaves with the sale</td>
+<td style="text-align: left;">50.0%</td>
+<td style="text-align: left;">Share of Mailchimp’s revenue-proportional shared cost that leaves with the sale; not disclosed</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Long run growth after FY2036</td>
+<td style="text-align: left;">3.0%</td>
+<td style="text-align: left;">Below the 5.02% ten year Treasury yield</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="base-case-forecast" class="level2">
+<h2 class="anchored" data-anchor-id="base-case-forecast">Base case forecast</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 38%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">$ millions</th>
+<th style="text-align: right;">FY2027E</th>
+<th style="text-align: right;">FY2028E</th>
+<th style="text-align: right;">FY2029E</th>
+<th style="text-align: right;">FY2030E</th>
+<th style="text-align: right;">FY2031E</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">QuickBooks Online ecosystem</td>
+<td style="text-align: right;">10,149</td>
+<td style="text-align: right;">11,526</td>
+<td style="text-align: right;">12,821</td>
+<td style="text-align: right;">14,130</td>
+<td style="text-align: right;">15,500</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">QuickBooks Desktop ecosystem</td>
+<td style="text-align: right;">3,005</td>
+<td style="text-align: right;">3,005</td>
+<td style="text-align: right;">2,975</td>
+<td style="text-align: right;">2,915</td>
+<td style="text-align: right;">2,828</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">TurboTax</td>
+<td style="text-align: right;">5,403</td>
+<td style="text-align: right;">5,535</td>
+<td style="text-align: right;">5,670</td>
+<td style="text-align: right;">5,810</td>
+<td style="text-align: right;">5,953</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Credit Karma</td>
+<td style="text-align: right;">2,749</td>
+<td style="text-align: right;">2,887</td>
+<td style="text-align: right;">3,031</td>
+<td style="text-align: right;">3,152</td>
+<td style="text-align: right;">3,278</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ProTax</td>
+<td style="text-align: right;">660</td>
+<td style="text-align: right;">673</td>
+<td style="text-align: right;">687</td>
+<td style="text-align: right;">700</td>
+<td style="text-align: right;">714</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mailchimp</td>
+<td style="text-align: right;">1,259</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Revenue</strong></td>
+<td style="text-align: right;">23,225</td>
+<td style="text-align: right;">23,625</td>
+<td style="text-align: right;">25,184</td>
+<td style="text-align: right;">26,708</td>
+<td style="text-align: right;">28,274</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Direct profit, QuickBooks</td>
+<td style="text-align: right;">9,997</td>
+<td style="text-align: right;">10,971</td>
+<td style="text-align: right;">11,926</td>
+<td style="text-align: right;">12,870</td>
+<td style="text-align: right;">13,838</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Direct profit, Consumer</td>
+<td style="text-align: right;">6,433</td>
+<td style="text-align: right;">6,594</td>
+<td style="text-align: right;">6,759</td>
+<td style="text-align: right;">6,908</td>
+<td style="text-align: right;">7,061</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Direct profit, Mailchimp</td>
+<td style="text-align: right;">693</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Shared costs</td>
+<td style="text-align: right;">(9,006)</td>
+<td style="text-align: right;">(9,323)</td>
+<td style="text-align: right;">(9,863)</td>
+<td style="text-align: right;">(10,399)</td>
+<td style="text-align: right;">(10,951)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Adjusted operating income</strong></td>
+<td style="text-align: right;">8,116</td>
+<td style="text-align: right;">8,241</td>
+<td style="text-align: right;">8,822</td>
+<td style="text-align: right;">9,379</td>
+<td style="text-align: right;">9,948</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Margin</td>
+<td style="text-align: right;">34.9%</td>
+<td style="text-align: right;">34.9%</td>
+<td style="text-align: right;">35.0%</td>
+<td style="text-align: right;">35.1%</td>
+<td style="text-align: right;">35.2%</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sum-of-the-parts" class="level2">
+<h2 class="anchored" data-anchor-id="sum-of-the-parts">Sum of the parts</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">FY2027, $ millions</th>
+<th style="text-align: right;">QuickBooks</th>
+<th style="text-align: right;">Consumer</th>
+<th style="text-align: right;">Mailchimp</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Revenue</td>
+<td style="text-align: right;">13,154</td>
+<td style="text-align: right;">8,812</td>
+<td style="text-align: right;">1,259</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Direct profit</td>
+<td style="text-align: right;">9,997</td>
+<td style="text-align: right;">6,433</td>
+<td style="text-align: right;">693</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Shared cost, by revenue</td>
+<td style="text-align: right;">5,100</td>
+<td style="text-align: right;">3,417</td>
+<td style="text-align: right;">488</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Profit after shared cost</td>
+<td style="text-align: right;">4,896</td>
+<td style="text-align: right;">3,016</td>
+<td style="text-align: right;">204</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Profit after tax</td>
+<td style="text-align: right;">3,672</td>
+<td style="text-align: right;">2,262</td>
+<td style="text-align: right;">153</td>
+</tr>
+</tbody>
+</table>
+<p>Spreading shared costs by direct profit instead of revenue changes QuickBooks profit by about 3%. Multiples for Salesforce and Adobe are based on earnings before stock compensation, while mine are after it, so the comparison makes Intuit look more expensive than it is.</p>
+</section>
+<section id="what-i-could-not-verify" class="level2">
+<h2 class="anchored" data-anchor-id="what-i-could-not-verify">What I could not verify</h2>
+<ul>
+<li><strong>Price against mix in QuickBooks.</strong> Intuit does not publish it.</li>
+<li><strong>TurboTax units for fiscal 2025.</strong> Intuit first reported 39.2 million and now shows 39.9 million. The two tables have different labels: “Season through July 31, 2025” and “Full Fiscal Year 2025.” A full fiscal year also takes in late returns filed from August to October. The newer series is higher by 0.6 to 0.9 million in every year from 2022 to 2025, which fits that reading. Intuit does not state the reason, so I treat it as likely and not confirmed. I use the full year series throughout.</li>
+<li><strong>Free TurboTax customers.</strong> The company gives rounded figures such as “over 11 million,” and the fiscal 2026 number was an estimate made before the season ended. Paying units are approximate, so I quote Intuit’s own growth rates for paying online units in the report.</li>
+<li><strong>The gain or loss on Mailchimp.</strong> Intuit expects a gain but gives no amount that I found. The balance sheet forecast assumes none.</li>
+<li><strong>QuickBooks list prices</strong> come from NerdWallet. <a href="https://quickbooks.intuit.com/r/product-update/quickbooks-price-changes/">Intuit’s own notice</a> confirms the date, August 1, 2026, and that Essentials, Plus and Advanced changed while Simple Start did not. It gives the amounts only in a chart. Other websites give different earlier prices, and large customers may pay discounted rates.</li>
+<li><strong>H&amp;R Block’s 5.8% volume decline</strong> comes from press coverage of its slides. The part of its annual report I could read does not give that figure. It does show paid online returns falling from 3.8 to 3.6 million, and do it yourself revenue up only 0.2% while the average paid price rose 4.2%, which points the same way.</li>
+<li><strong>QuickBooks retention.</strong> Intuit reports 83% for US QuickBooks Online but does not say how it is measured or whether it covers the largest plans. The trend will tell more than the level.</li>
+<li><strong>Market sizes and TurboTax’s 56% and 0.8% shares</strong> are Intuit’s own estimates for the 2025 tax year.</li>
+<li><strong>The Goldman Sachs scenario</strong> comes from press coverage. I have not read the original note.</li>
+<li><strong>A $2 million difference</strong> remains between the lines and the total in fiscal 2024 operating cash flow.</li>
+</ul>
+</section>
+<section id="limits-of-the-method" class="level2">
+<h2 class="anchored" data-anchor-id="limits-of-the-method">Limits of the method</h2>
+<ul>
+<li>TurboTax units and IRS counts cover slightly different periods, and units include some returns prepared with help. The gap between them shows direction. It is not a precise market share.</li>
+<li>Seven years of guidance is a small sample from one management team in good conditions. Guidance also changed in fiscal 2027 to include stock compensation.</li>
+<li>The three cases are not the full range of outcomes. Two or more things can go wrong together in ways I have not modeled.</li>
+<li>The share price is from December 22, and some peer multiples are from October.</li>
+<li>I did not use machine learning or simulation. There are too few yearly observations to train anything, and random draws around my own assumptions would make them look more certain than they are.</li>
+</ul>
+</section>
+<section id="tools-and-assistance" class="level2">
+<h2 class="anchored" data-anchor-id="tools-and-assistance">Tools and assistance</h2>
+<p>The analysis uses Python and Excel, and the pages are made with Quarto. I used Claude, an AI assistant from Anthropic, to collect data, write code, build the workbook and draft text. I am responsible for the judgments and for any mistakes. For transparency: Anthropic has a commercial partnership with Intuit, and some AI products discussed here compete in the same field.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

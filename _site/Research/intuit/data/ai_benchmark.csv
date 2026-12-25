@@ -1,0 +1,3 @@
+edition,tax_year,best_exact_return_score,cases,scope,source_id
+TaxCalcBench TY24,2024,0.6275,51,Federal only; fairly simple returns,taxcalcbench
+TaxCalcBench TY25 v2,2025,0.898,49,Adds PDF inputs and state returns and harder cases,taxcalcbench

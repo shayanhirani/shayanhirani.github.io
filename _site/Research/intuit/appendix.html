@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Shayan Hirani">
+<meta name="dcterms.date" content="2026-12-24">
+
+<title>Data and sources – Shayan Hirani</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-8befabf082f8f7fc090dec4c7977c573.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../black-white.css">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Shayan Hirani</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../notes.html"> 
+<span class="menu-text">Research Notes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#growth-split" id="toc-growth-split" class="nav-link active" data-scroll-target="#growth-split">Growth split</a></li>
+  <li><a href="#guidance-record" id="toc-guidance-record" class="nav-link" data-scroll-target="#guidance-record">Guidance record</a></li>
+  <li><a href="#cash-earnings" id="toc-cash-earnings" class="nav-link" data-scroll-target="#cash-earnings">Cash earnings</a></li>
+  <li><a href="#data-files" id="toc-data-files" class="nav-link" data-scroll-target="#data-files">Data files</a></li>
+  <li><a href="#sources" id="toc-sources" class="nav-link" data-scroll-target="#sources">Sources</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Data and sources</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Shayan Hirani </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 24, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="../../Research/intuit/index.html">Back to the report</a></p>
+<section id="growth-split" class="level2">
+<h2 class="anchored" data-anchor-id="growth-split">Growth split</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Year</th>
+<th style="text-align: right;">Volume</th>
+<th style="text-align: right;">Revenue per unit</th>
+<th style="text-align: right;">Revenue</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TurboTax, all units</td>
+<td style="text-align: left;">FY2024</td>
+<td style="text-align: right;">-1.7%</td>
+<td style="text-align: right;">9.8%</td>
+<td style="text-align: right;">7.9%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">TurboTax, all units</td>
+<td style="text-align: left;">FY2025</td>
+<td style="text-align: right;">-2.0%</td>
+<td style="text-align: right;">11.6%</td>
+<td style="text-align: right;">9.4%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">TurboTax, all units</td>
+<td style="text-align: left;">FY2026</td>
+<td style="text-align: right;">-2.3%</td>
+<td style="text-align: right;">9.8%</td>
+<td style="text-align: right;">7.4%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">TurboTax, paying units only (approximate)</td>
+<td style="text-align: left;">FY2024</td>
+<td style="text-align: right;">1.0%</td>
+<td style="text-align: right;">6.8%</td>
+<td style="text-align: right;">7.9%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">TurboTax, paying units only (approximate)</td>
+<td style="text-align: left;">FY2025</td>
+<td style="text-align: right;">3.9%</td>
+<td style="text-align: right;">5.3%</td>
+<td style="text-align: right;">9.4%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">TurboTax, paying units only (approximate)</td>
+<td style="text-align: left;">FY2026</td>
+<td style="text-align: right;">0.3%</td>
+<td style="text-align: right;">7.0%</td>
+<td style="text-align: right;">7.4%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">QuickBooks Online</td>
+<td style="text-align: left;">FY2025</td>
+<td style="text-align: right;">6.4%</td>
+<td style="text-align: right;">17.2%</td>
+<td style="text-align: right;">24.7%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">QuickBooks Online</td>
+<td style="text-align: left;">FY2026</td>
+<td style="text-align: right;">4.0%</td>
+<td style="text-align: right;">18.5%</td>
+<td style="text-align: right;">23.3%</td>
+</tr>
+</tbody>
+</table>
+<p>Volume growth and revenue per unit growth multiply together, so they do not add exactly to revenue growth.</p>
+</section>
+<section id="guidance-record" class="level2">
+<h2 class="anchored" data-anchor-id="guidance-record">Guidance record</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Year</th>
+<th style="text-align: right;">Revenue guided</th>
+<th style="text-align: right;">Actual</th>
+<th style="text-align: right;">Gap to midpoint</th>
+<th style="text-align: right;">Profit guided</th>
+<th style="text-align: right;">Actual</th>
+<th style="text-align: right;">Gap to midpoint</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">FY2018</td>
+<td style="text-align: right;">5,640 to 5,740</td>
+<td style="text-align: right;">5,964</td>
+<td style="text-align: right;">+4.8%</td>
+<td style="text-align: right;">1,885 to 1,935</td>
+<td style="text-align: right;">1,981</td>
+<td style="text-align: right;">+3.7%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FY2019</td>
+<td style="text-align: right;">6,530 to 6,630</td>
+<td style="text-align: right;">6,784</td>
+<td style="text-align: right;">+3.1%</td>
+<td style="text-align: right;">2,165 to 2,215</td>
+<td style="text-align: right;">2,282</td>
+<td style="text-align: right;">+4.2%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">FY2020</td>
+<td style="text-align: right;">7,440 to 7,540</td>
+<td style="text-align: right;">7,679</td>
+<td style="text-align: right;">+2.5%</td>
+<td style="text-align: right;">2,515 to 2,565</td>
+<td style="text-align: right;">2,668</td>
+<td style="text-align: right;">+5.0%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FY2022*</td>
+<td style="text-align: right;">11,050 to 11,200</td>
+<td style="text-align: right;">12,726</td>
+<td style="text-align: right;">+14.4%</td>
+<td style="text-align: right;">4,050 to 4,125</td>
+<td style="text-align: right;">4,504</td>
+<td style="text-align: right;">+10.2%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">FY2023</td>
+<td style="text-align: right;">14,485 to 14,700</td>
+<td style="text-align: right;">14,368</td>
+<td style="text-align: right;">-1.5%</td>
+<td style="text-align: right;">5,258 to 5,363</td>
+<td style="text-align: right;">5,503</td>
+<td style="text-align: right;">+3.6%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FY2024</td>
+<td style="text-align: right;">15,890 to 16,105</td>
+<td style="text-align: right;">16,285</td>
+<td style="text-align: right;">+1.8%</td>
+<td style="text-align: right;">6,155 to 6,260</td>
+<td style="text-align: right;">6,402</td>
+<td style="text-align: right;">+3.1%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">FY2025</td>
+<td style="text-align: right;">18,160 to 18,347</td>
+<td style="text-align: right;">18,831</td>
+<td style="text-align: right;">+3.2%</td>
+<td style="text-align: right;">7,241 to 7,316</td>
+<td style="text-align: right;">7,572</td>
+<td style="text-align: right;">+4.0%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FY2026</td>
+<td style="text-align: right;">20,997 to 21,186</td>
+<td style="text-align: right;">21,448</td>
+<td style="text-align: right;">+1.7%</td>
+<td style="text-align: right;">8,611 to 8,688</td>
+<td style="text-align: right;">8,935</td>
+<td style="text-align: right;">+3.3%</td>
+</tr>
+</tbody>
+</table>
+<p>$ millions. First guidance of each year. Profit is operating income before stock compensation, the measure Intuit guided to in those years. *Fiscal 2022 is not comparable because Mailchimp was bought after guidance was given. No guidance was issued for fiscal 2021.</p>
+</section>
+<section id="cash-earnings" class="level2">
+<h2 class="anchored" data-anchor-id="cash-earnings">Cash earnings</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">$ millions</th>
+<th style="text-align: right;">FY2023</th>
+<th style="text-align: right;">FY2024</th>
+<th style="text-align: right;">FY2025</th>
+<th style="text-align: right;">FY2026</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Free cash flow as companies usually report it</td>
+<td style="text-align: right;">4,786</td>
+<td style="text-align: right;">4,634</td>
+<td style="text-align: right;">6,083</td>
+<td style="text-align: right;">8,617</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Less stock compensation</td>
+<td style="text-align: right;">(1,712)</td>
+<td style="text-align: right;">(1,940)</td>
+<td style="text-align: right;">(1,968)</td>
+<td style="text-align: right;">(2,056)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Less deferred tax benefit (add back if negative)</td>
+<td style="text-align: right;">628</td>
+<td style="text-align: right;">554</td>
+<td style="text-align: right;">435</td>
+<td style="text-align: right;">(1,279)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Less loans made, net</td>
+<td style="text-align: right;">(256)</td>
+<td style="text-align: right;">(236)</td>
+<td style="text-align: right;">(724)</td>
+<td style="text-align: right;">(292)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Cash earnings after these costs</td>
+<td style="text-align: right;">3,446</td>
+<td style="text-align: right;">3,012</td>
+<td style="text-align: right;">3,826</td>
+<td style="text-align: right;">4,990</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="data-files" class="level2">
+<h2 class="anchored" data-anchor-id="data-files">Data files</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">File</th>
+<th style="text-align: left;">Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><a href="data/income_statement.csv">income_statement.csv</a>, <a href="data/balance_sheet.csv">balance_sheet.csv</a>, <a href="data/cash_flow.csv">cash_flow.csv</a></td>
+<td style="text-align: left;">Four years as reported, with some cash flow lines grouped</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="data/segments_annual.csv">segments_annual.csv</a>, <a href="data/segments_quarterly.csv">segments_quarterly.csv</a>, <a href="data/revenue_lines.csv">revenue_lines.csv</a></td>
+<td style="text-align: left;">Revenue and profit by business, restated by Intuit in November 2026</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="data/operating_metrics.csv">operating_metrics.csv</a></td>
+<td style="text-align: left;">Customers, units and revenue per customer</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="data/irs_efile.csv">irs_efile.csv</a></td>
+<td style="text-align: left;">IRS counts of self prepared e-filed returns</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="data/guidance_history.csv">guidance_history.csv</a>, <a href="data/guidance_fy2027.csv">guidance_fy2027.csv</a></td>
+<td style="text-align: left;">Guidance and results</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="data/competitors.csv">competitors.csv</a>, <a href="data/peers.csv">peers.csv</a>, <a href="data/qbo_prices.csv">qbo_prices.csv</a>, <a href="data/ai_benchmark.csv">ai_benchmark.csv</a></td>
+<td style="text-align: left;">Rivals, valuation multiples, prices and the AI tax test</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="data/valuation_inputs.csv">valuation_inputs.csv</a>, <a href="data/assumptions.csv">assumptions.csv</a>, <a href="data/statement_assumptions.csv">statement_assumptions.csv</a></td>
+<td style="text-align: left;">Every input to the model, with its basis</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="data/peer_financials.csv">peer_financials.csv</a>, <a href="data/risks.csv">risks.csv</a></td>
+<td style="text-align: left;">Rival figures for return on capital, and the risk list</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="data/forecasts.csv">forecasts.csv</a></td>
+<td style="text-align: left;">Dated forecasts</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="data/sources.csv">sources.csv</a></td>
+<td style="text-align: left;">Full source list</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sources" class="level2">
+<h2 class="anchored" data-anchor-id="sources">Sources</h2>
+<p>All pages were read on December 23 and 24, 2026, some of them as saved copies from earlier dates.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Source</th>
+<th style="text-align: left;">Publisher</th>
+<th style="text-align: left;">Published</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/0000896878/000089687826000029/fy26q4earningspressrelease.htm">Fourth quarter and full year fiscal 2026 results</a></td>
+<td style="text-align: left;">Intuit (SEC)</td>
+<td style="text-align: left;">2026-08-25</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://investors.intuit.com/_assets/_940994c421caf4d8d251c405ed856b0d/intuit/news/2025-08-21_Intuit_Reports_Strong_Fourth_Quarter_and_Full_1266.pdf">Fourth quarter and full year fiscal 2025 results</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2025-08-21</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-24-000035/fy24q4earningspressrelease.htm">Fourth quarter and full year fiscal 2024 results</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2024-08-22</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/896878/000089687823000031/fy23q4earningspressrelease.htm">Fourth quarter and full year fiscal 2023 results</a></td>
+<td style="text-align: left;">Intuit (SEC)</td>
+<td style="text-align: left;">2023-08-24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.intuit.com/company/press-room/press-releases/2022/intuit-reports-strong-full-year-results-and-sets-fiscal-2023-guidance/">Full year fiscal 2022 results and fiscal 2023 guidance</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2022-08-23</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/896878/000089687821000205/fy21q4earningspressrelease.htm">Fourth quarter and full year fiscal 2021 results</a></td>
+<td style="text-align: left;">Intuit (SEC)</td>
+<td style="text-align: left;">2021-08-24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/896878/000089687820000143/fy20q4earningspressrel.htm">Fourth quarter and full year fiscal 2020 results</a></td>
+<td style="text-align: left;">Intuit (SEC)</td>
+<td style="text-align: left;">2020-08-25</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/896878/000089687819000128/fy19q4earningspressrelease.htm">Fourth quarter and full year fiscal 2019 results</a></td>
+<td style="text-align: left;">Intuit (SEC)</td>
+<td style="text-align: left;">2019-08-22</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/0000896878/000089687818000162/fy18q4earningspressrelease.htm">Fourth quarter and full year fiscal 2018 results</a></td>
+<td style="text-align: left;">Intuit (SEC)</td>
+<td style="text-align: left;">2018-08-23</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/0000896878/000089687817000117/fy17q4earningspressrelease.htm">Fourth quarter and full year fiscal 2017 results</a></td>
+<td style="text-align: left;">Intuit (SEC)</td>
+<td style="text-align: left;">2017-08-22</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://investors.intuit.com/_assets/_695dd4a2b3943852c5013417309e3397/intuit/news/2024-05-23_Intuit_Reports_Strong_Third_Quarter_Results_and_1188.pdf">Third quarter fiscal 2024 results</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2024-05-23</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://investors.intuit.com/_assets/_6a9ee074199c0a511699c988d19108db/intuit/news/2026-05-20_Intuit_Reports_Strong_Third_Quarter_Results_and_1312.pdf">Third quarter fiscal 2026 results</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2026-05-20</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/896878/000089687825000020/fy25q3earningspressrelease.htm">Third quarter fiscal 2025 results</a></td>
+<td style="text-align: left;">Intuit (SEC)</td>
+<td style="text-align: left;">2025-05-22</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000043/fy27q1earningspressrelease.htm">First quarter fiscal 2027 results and Mailchimp sale</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2026-11-19</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://investors.intuit.com/_assets/_4d14f1705c1286417a120a40d0a97c3a/intuit/db/946/10425/fact_sheet/Q1_FY27_Fact_Sheet_External_vShared.pdf">First quarter fiscal 2027 fact sheet</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2026-11-19</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://investors.intuit.com/_assets/_4d14f1705c1286417a120a40d0a97c3a/intuit/db/946/10378/fact_sheet/Q4+FY26+Fact+Sheet+External+vf.pdf">Fourth quarter fiscal 2026 fact sheet</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2026-08-25</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://investors.intuit.com/_assets/_05d07b9238d83c8d2794a6ab131c7f65/intuit/db/1072/10324/pdf/Q4+FY25+Fact+Sheet+update+20250917.pdf">Fourth quarter fiscal 2025 fact sheet, updated</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2025-09-17</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/db/923/10406/pdf/ID_FY27_PRINT_FINAL-rev2.pdf">Investor Day presentation, fiscal 2027</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2026-09-17</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119_d2.htm">Form 8-K recasting segments for fiscal 2024 to 2026</a></td>
+<td style="text-align: left;">Intuit (SEC)</td>
+<td style="text-align: left;">2026-11-19</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/0000896878/000119312526468834/d182669d8k.htm">Form 8-K, agreement to sell Mailchimp</a></td>
+<td style="text-align: left;">Intuit (SEC)</td>
+<td style="text-align: left;">2026-11-19</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/896878/000119312521314683/d147355dex991.htm">Form 8-K, Mailchimp purchase completed</a></td>
+<td style="text-align: left;">Intuit (SEC)</td>
+<td style="text-align: left;">2021-11-01</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000037/intu-20260731.htm">Form 10-K for fiscal 2026</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2026-09-01</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000045/intu-20261031.htm">Form 10-Q for the quarter ended October 31, 2026</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2026-11-20</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://investors.intuit.com/_assets/_8aa2bb45ecd28c337146c390608b0829/intuit/db/946/10378/webcast_transcript/Q4+FY26+Earnings+Script.pdf">Fourth quarter fiscal 2026 earnings script</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2026-08-25</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://investors.intuit.com/_assets/_ec6fa3d84099c818e3499aef167549b7/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf">First quarter fiscal 2027 earnings script</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2026-11-19</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.fool.com/earnings/call-transcripts/2026/11/20/intuit-intu-q1-2027-earnings-call-transcript/">First quarter fiscal 2027 earnings call transcript</a></td>
+<td style="text-align: left;">The Motley Fool</td>
+<td style="text-align: left;">2026-11-20</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://investors.intuit.com/news-events/press-releases/detail/1335/intuit-advances-ai-human-intelligence-leadership-for-tax-year-2026-with-turbotax-intelligence-and-expansion-of-full-service-filing-locations">TurboTax lineup and prices for tax year 2026</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2026-12-03</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000896878/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json">SEC company facts, revenue</a></td>
+<td style="text-align: left;">SEC</td>
+<td style="text-align: left;">2026-12-24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-april-22-2022">Filing season statistics, week ending April 22, 2022</a></td>
+<td style="text-align: left;">IRS</td>
+<td style="text-align: left;">2022-04-29</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://irs.gov/zh-hans/newsroom/filing-season-statistics-for-week-ending-april-21-2023">Filing season statistics, week ending April 21, 2023</a></td>
+<td style="text-align: left;">IRS</td>
+<td style="text-align: left;">2023-04-28</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.irs.gov/node/134006">Filing season statistics, week ending April 19, 2024</a></td>
+<td style="text-align: left;">IRS</td>
+<td style="text-align: left;">2024-04-26</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-april-18-2025">Filing season statistics, week ending April 18, 2025</a></td>
+<td style="text-align: left;">IRS</td>
+<td style="text-align: left;">2025-04-25</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-april-17-2026">Filing season statistics, week ending April 17, 2026</a></td>
+<td style="text-align: left;">IRS</td>
+<td style="text-align: left;">2026-04-24</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://in.investing.com/news/company-news/hr-block-q3-fy26-slides-ai-strategy-drives-earnings-beat-guidance-raised-93CH-5385003">H&amp;R Block third quarter fiscal 2026 slides, tax season volumes</a></td>
+<td style="text-align: left;">Investing.com</td>
+<td style="text-align: left;">2026-05-07</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/12659/000001265926000017/hrb-20260331.htm">H&amp;R Block Form 10-Q, March 31, 2026</a></td>
+<td style="text-align: left;">H&amp;R Block (SEC)</td>
+<td style="text-align: left;">2026-05-07</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/12659/000160529725000016/hrb-20250630.htm">H&amp;R Block Form 10-K for fiscal 2025</a></td>
+<td style="text-align: left;">H&amp;R Block (SEC)</td>
+<td style="text-align: left;">August 2025</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm">H&amp;R Block Form 10-K for fiscal 2026</a></td>
+<td style="text-align: left;">H&amp;R Block (SEC)</td>
+<td style="text-align: left;">August 2026</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://quickbooks.intuit.com/r/product-update/quickbooks-price-changes/">QuickBooks Online price change notice, effective August 1, 2026</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2026</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://announcements.asx.com.au/asxpdf/20261112/pdf/076hqdzy5xhp2z.pdf">Xero half year results, September 30, 2026</a></td>
+<td style="text-align: left;">Xero (ASX)</td>
+<td style="text-align: left;">2026-11-12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.nerdwallet.com/article/small-business/quickbooks-pricing">QuickBooks pricing</a></td>
+<td style="text-align: left;">NerdWallet</td>
+<td style="text-align: left;">2026-08-01</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://github.com/column-tax/tax-calc-bench">TaxCalcBench repository and results</a></td>
+<td style="text-align: left;">Column Tax</td>
+<td style="text-align: left;">2026-12-07</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000024/intu-20260520.htm">Form 8-K, workforce reduction</a></td>
+<td style="text-align: left;">Intuit (SEC)</td>
+<td style="text-align: left;">2026-05-20</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://fortune.com/2026/05/21/intuit-cfo-company-simplifying-structure-earnings-layoffs/">Intuit CFO on the May 2026 restructuring</a></td>
+<td style="text-align: left;">Fortune</td>
+<td style="text-align: left;">2026-05-21</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://stockinvest.us/stock/INTU">INTU daily prices</a></td>
+<td style="text-align: left;">StockInvest.us</td>
+<td style="text-align: left;">2026-12-22</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://stockanalysis.com/stocks/intu/">INTU overview and ratios</a></td>
+<td style="text-align: left;">StockAnalysis</td>
+<td style="text-align: left;">2026-12-04</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html">Betas by sector, United States</a></td>
+<td style="text-align: left;">Aswath Damodaran (NYU Stern)</td>
+<td style="text-align: left;">2026-01-05</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm">Implied equity risk premium</a></td>
+<td style="text-align: left;">Aswath Damodaran (NYU Stern)</td>
+<td style="text-align: left;">2026-12-01</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html">10-year Treasury yield rises to 5.02% as inflation remains elevated</a></td>
+<td style="text-align: left;">CNBC</td>
+<td style="text-align: left;">2026-12-23</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://theinference.org/article/intuit-prices-the-99-tax-return-ai-prepares-it-an-expert-signs-it">Report on the $99 Sign and File price, citing the CFO at a UBS conference</a></td>
+<td style="text-align: left;">The Inference</td>
+<td style="text-align: left;">2026-12-01</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.insidermonkey.com/blog/goldman-sachs-downgrades-intuit-intu-to-sell-and-says-ai-could-gut-turbotax-revenue-by-2030-1782382/">Report on the Goldman Sachs downgrade of Intuit, June 2026</a></td>
+<td style="text-align: left;">Insider Monkey</td>
+<td style="text-align: left;">2026-06-16</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000053/intu-20261125.htm">Proxy statement for the January 2027 annual meeting</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2026-11-25</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000006/intu-20260122.htm">Form 8-K, votes at the January 2026 annual meeting</a></td>
+<td style="text-align: left;">Intuit (SEC)</td>
+<td style="text-align: left;">2026-01-27</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.bullished.co/intuit-ceos-pay-stays-around-36-8-million-despite-a-59-fiscal-year-shareholder-loss-17371e83/">Report on Intuit CEO pay and shareholder return, citing the proxy statement</a></td>
+<td style="text-align: left;">Bullished</td>
+<td style="text-align: left;">2026-11-25</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://ag.ny.gov/press-release/2022/attorney-general-james-secures-141-million-millions-americans-deceived-turbotax">$141 million TurboTax settlement</a></td>
+<td style="text-align: left;">New York Attorney General</td>
+<td style="text-align: left;">2022-05-04</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.courtlistener.com/opinion/10812852/intuit-v-ftc/">Intuit v. FTC, No.&nbsp;24-60040</a></td>
+<td style="text-align: left;">US Court of Appeals for the Fifth Circuit</td>
+<td style="text-align: left;">2026-03-20</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.sidley.com/en/insights/newsupdates/2026/03/fifth-circuit-holds-us-ftcs-inhouse-adjudication-of-deceptive-advertising-claim-unconstitutional">Note on the Fifth Circuit decision</a></td>
+<td style="text-align: left;">Sidley Austin</td>
+<td style="text-align: left;">March 2026</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://oag.maryland.gov/resources-info/SBN%20Documents/2025/ITU-376552.pdf">Notice of unauthorized access to TurboTax accounts</a></td>
+<td style="text-align: left;">Maryland Attorney General</td>
+<td style="text-align: left;">March 2025</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.intuit.com/company/corporate-responsibility/sustainability/">Climate targets</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">2026</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://advocacy.sba.gov/2026/02/03/frequently-asked-questions-about-small-business-2026/">Frequently asked questions about small business, 2026</a></td>
+<td style="text-align: left;">US Small Business Administration</td>
+<td style="text-align: left;">2026-02-03</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://www.kiplinger.com/taxes/irs-direct-file-what-it-is-how-it-works">IRS Direct File: status for the 2026 season</a></td>
+<td style="text-align: left;">Kiplinger</td>
+<td style="text-align: left;">2026</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/0000008670/000000867026000025/q4fy26exhibit99.htm">ADP fourth quarter and full year fiscal 2026 results</a></td>
+<td style="text-align: left;">ADP (SEC)</td>
+<td style="text-align: left;">July 2026</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-280314/payx-ex99_1.htm">Paychex fourth quarter and full year fiscal 2026 results</a></td>
+<td style="text-align: left;">Paychex (SEC)</td>
+<td style="text-align: left;">2026-06-24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm">Adobe fourth quarter and full year fiscal 2026 results</a></td>
+<td style="text-align: left;">Adobe (SEC)</td>
+<td style="text-align: left;">2026-12-09</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://s205.q4cdn.com/626266368/files/doc_financials/2026/q4/CRM-Q4-FY26-Earnings-Press-Release.pdf">Salesforce fourth quarter and full year fiscal 2026 results</a></td>
+<td style="text-align: left;">Salesforce</td>
+<td style="text-align: left;">2026-02-25</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://investors.hrblock.com/static-files/d4780a02-56a2-4be3-ad07-e290197d8401">H&amp;R Block fourth quarter and full year fiscal 2026 results</a></td>
+<td style="text-align: left;">H&amp;R Block (SEC)</td>
+<td style="text-align: left;">2026-08-11</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

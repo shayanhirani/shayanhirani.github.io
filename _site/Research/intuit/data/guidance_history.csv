@@ -1,0 +1,9 @@
+fiscal_year,revenue_low,revenue_high,revenue_actual,profit_low,profit_high,profit_actual,comparable,guidance_source,actual_source,note
+2018,5640,5740,5964,1885,1935,1981,yes,fy17_release,fy18_release,Actual revenue as first reported; later restated to 6025 under a new accounting rule
+2019,6530,6630,6784,2165,2215,2282,yes,fy18_release,fy19_release,
+2020,7440,7540,7679,2515,2565,2668,yes,fy19_release,fy20_release,
+2022,11050,11200,12726,4050,4125,4504,no,fy21_release,fy22_release,Mailchimp was bought after guidance was given
+2023,14485,14700,14368,5258,5363,5503,yes,fy22_release,fy23_release,Only revenue miss
+2024,15890,16105,16285,6155,6260,6402,yes,fy23_release,fy24_release,
+2025,18160,18347,18831,7241,7316,7572,yes,fy24_release,fy25_release,
+2026,20997,21186,21448,8611,8688,8935,yes,fy25_release,fy26_release,

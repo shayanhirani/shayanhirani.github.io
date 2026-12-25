@@ -2,6 +2,11 @@
 title: "Investment Research"
 toc: false
 ---
+## [Intuit: Competitive Advantage, Earnings Sustainability and Market-Implied Expectations](Research/intuit/index.qmd)
+
+*Equity research report, December 2026*
+
+The market is arguing about TurboTax. The value sits in QuickBooks. The report includes a three statement model, a reverse DCF and eight dated forecasts.
 
 ## Management Guidance and Market Expectations
 

@@ -1,0 +1,15 @@
+name,FY27,FY28,FY29,FY30,FY31,unit,basis
+amortization,633,480,460,440,420,USD m,FY27 from guidance (about 483 plus 150). Later years are estimates; Intuit has not said how much leaves with Mailchimp. No effect on value
+restructuring_other,22,0,0,0,0,USD m,Gap between guided operating income and guided adjusted operating income after amortization
+stock_compensation_pct,,0.085,0.0825,0.08,0.08,fraction of revenue,Company goal is 8% by FY2030. FY27 is the 2020 in guidance
+stock_compensation_fy27,2020,,,,,USD m,Guidance
+interest_rate_debt,0.04,0.04,0.04,0.04,0.04,fraction,First quarter FY27 interest of 72 on about 7300 of debt
+interest_rate_cash,0.04,0.04,0.04,0.04,0.04,fraction,Estimate near short term Treasury yields; applied to the opening balance
+dividend_per_share,5.52,6.07,6.68,7.35,8.08,USD,Current annual rate of 5.52; then 10% growth (estimate)
+buyback_share_of_cash,,0.9,0.9,0.9,0.9,fraction,Estimate. Share of cash left after dividends and withheld taxes
+buyback_fy27,6000,,,,,USD m,Estimate. First quarter was 1500
+diluted_shares_fy27,268,,,,,millions,First quarter diluted average
+stock_withheld_share,0.35,0.35,0.35,0.35,0.35,fraction of stock pay,FY2026 was 709 of 2056
+stock_plan_cash,200,200,200,200,200,USD m,FY2026 was 180
+debt_short,500,500,500,500,500,USD m,October 31 2026 balance held flat
+debt_long,6422,6422,6422,6422,6422,USD m,October 31 2026 balance held flat

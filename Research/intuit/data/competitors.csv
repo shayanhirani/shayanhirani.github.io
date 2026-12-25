@@ -1,0 +1,12 @@
+company,metric,period,value,unit,change_on_year,source_id
+H&R Block,DIY returns,"July 1, 2025 to April 30, 2026",7.80,millions,-0.058,hrb_volume
+H&R Block,DIY online paid returns,"July 1, 2025 to April 30, 2026",,millions,-0.042,hrb_volume
+H&R Block,Assisted returns,"July 1, 2025 to April 30, 2026",11.06,millions,0.0,hrb_volume
+H&R Block,DIY revenue,"Fiscal year to June 30, 2026",384.618,USD m,0.002,hrb_10k
+H&R Block,DIY average paid price,"Fiscal year to June 30, 2026",,USD,0.042,hrb_10k
+H&R Block,DIY online paid returns,"Fiscal year to June 30, 2026",3.6,millions,-0.053,hrb_10k
+IRS,Self prepared e-filed returns,"Season to April 17, 2026",64.796,millions,0.0168,irs_2026
+TurboTax,US units,FY2026,39.0,millions,-0.0226,investor_day
+Xero,US customers,"September 30, 2026",455,thousands,,xero
+Xero,Revenue per customer,Half year to September 2026,62.21,NZD per month,0.25,xero
+Xero,Monthly customer churn,Half year to September 2026,0.0119,fraction,,xero

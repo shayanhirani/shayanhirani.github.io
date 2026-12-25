@@ -1,0 +1,9 @@
+id,made_on,result_due,claim,metric,forecast,benchmark,probability,actual,outcome,actual_source
+F1,2026-12-24,2027-02-28,"Second quarter FY2027 adjusted operating income is above the top of guidance (1,148)",USD m,1165,1139.5,0.70,,,
+F2,2026-12-24,2027-02-28,QuickBooks segment direct margin in the second quarter is below the 76.4% of a year earlier,fraction,0.755,0.764,0.70,,,
+F3,2026-12-24,2027-05-31,TurboTax US units for the season fall again from 39.0 million,millions,38.2,39.0,0.80,,,
+F4,2026-12-24,2027-08-31,TurboTax revenue in FY2027 grows less than 3%,USD m,5403,5415,0.75,,,
+F5,2026-12-24,2027-08-31,"FY2027 adjusted operating income is above the top of guidance (8,145)",USD m,8180,8104,0.60,,,
+F6,2026-12-24,2027-08-31,QuickBooks Online paid customers grow 4% or less in FY2027,millions,8.18,8.22,0.70,,,
+F7,2026-12-24,2027-08-31,Shared costs grow less than 2.5% in FY2027,USD m,9006,9185,0.65,,,
+F8,2026-12-24,2027-08-31,"Credit Karma revenue in FY2027 is at or above the low end of guidance (2,721)",USD m,2749,2773.5,0.65,,,

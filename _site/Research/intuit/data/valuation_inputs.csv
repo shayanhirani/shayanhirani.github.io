@@ -1,0 +1,32 @@
+name,value,unit,basis,source_id
+price,278.02,USD per share,"Closing price, December 22, 2026",stockinvest
+diluted_shares,268,millions,"Diluted average, first quarter FY2027",q1_fy27_release
+debt,6922,USD m,"October 31, 2026: 500 short term plus 6,422 long term",q1_fy27_release
+cash_and_investments,5692,USD m,"October 31, 2026: cash 4,042, investments 1,279, long term investments 371. Customer funds excluded",q1_fy27_release
+mailchimp_proceeds,3680,USD m,"Agreed base price; 368 of it is reinvested in the buyer's shares. Assumes the sale closes and no tax is due",mailchimp_8k
+risk_free,0.0502,fraction,Ten year Treasury yield,treasury
+observed_beta,0.98,ratio,Measured beta,stockanalysis
+sector_unlevered_beta,1.23,ratio,"Software (System and Application), January 2026, 309 firms",damodaran_beta
+equity_risk_premium,0.0462,fraction,"Implied premium, December 1, 2026",damodaran_erp
+pre_tax_cost_of_debt,0.055,fraction,"Coupon on the 2036 notes issued in June 2026",fy26_10k
+tax_rate,0.25,fraction,"Estimate. Reported rate was 24.1% in FY2026; guidance is about 27% for FY2027",estimate
+tax_rate_fy27,0.27,fraction,Management guidance for FY2027,q1_fy27_script
+depreciation_pct,0.009,fraction of revenue,"FY2026: 187 / 21,448",fy26_release
+capex_pct,0.0105,fraction of revenue,"FY2026: 221 / 21,448 = 1.0%",fy26_release
+acquisitions_pct,0.005,fraction of revenue,Estimate. Small purchases only; large deals such as Credit Karma are not forecast,estimate
+loans_fy26,1468,USD m,"Notes receivable held for investment, July 31, 2026",fy26_release
+loans_q1,1566,USD m,"Notes receivable held for investment, October 31, 2026",q1_fy27_release
+q1_ebita,1046,USD m,Adjusted operating income including stock compensation,q1_fy27_release
+q1_revenue,4354,USD m,First quarter FY2027 revenue,q1_fy27_release
+stub_midpoint_years,0.25,years,"December 24, 2026 to the middle of the remaining FY2027 cash flow, weighted to tax season",estimate
+fy28_midpoint_years,1.10,years,"December 24, 2026 to January 31, 2028",calculation
+customers_fy25,7.7,millions,"Online paid customers excluding Mailchimp, year end",investor_day
+customers_fy26,7.9,millions,"Online paid customers excluding Mailchimp, year end",investor_day
+online_fy26,8646,USD m,Online Ecosystem revenue excluding Mailchimp,recast_8k
+desktop_fy26,2946,USD m,Desktop Ecosystem revenue,recast_8k
+tt_units_fy26,39.0,millions,US TurboTax units,investor_day
+turbotax_fy26,5296,USD m,TurboTax revenue,recast_8k
+credit_karma_fy26,2641,USD m,Credit Karma revenue,recast_8k
+protax_fy26,647,USD m,ProTax revenue,recast_8k
+mailchimp_fy26,1272,USD m,Mailchimp revenue,recast_8k
+shared_cost_fy26,8961,USD m,"Segment operating income 15,840 less adjusted operating income 6,879",calculation

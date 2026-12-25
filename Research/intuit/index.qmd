@@ -1,0 +1,197 @@
+---
+title: "Intuit: Competitive Advantage, Earnings Sustainability and Market-Implied Expectations"
+subtitle: "Initiation report on Intuit Inc. (NASDAQ: INTU)"
+author: "Shayan Hirani"
+date: 2026-12-24
+description: "The market is arguing about TurboTax. The value sits in QuickBooks."
+image: figures/which_business.png
+toc: true
+number-sections: false
+format:
+  html:
+    fig-responsive: true
+---
+
+::: {.callout-note appearance="simple" icon=false}
+**View: undervalued, medium conviction.** Price $278 (December 22, 2026). Base case $397, bear $160, bull $603. Probability weighted value about $356.
+
+[One page summary](summary.qmd) · [Excel model](model/intuit_model.xlsx) · [Method and limits](methodology.qmd) · [Governance](governance.qmd) · [Dated forecasts](forecast.qmd) · [Data and sources](appendix.qmd) · [Research log](log.qmd)
+:::
+
+::: {style="overflow-x: auto;"}
+
+{{< include tables/_snapshot.md >}}
+
+:::
+
+Intuit shares have fallen from a [52 week high of $681](https://stockanalysis.com/stocks/intu/) to $278. The usual explanation is that artificial intelligence will take over tax preparation and TurboTax will shrink. I think that debate is aimed at the wrong business.
+
+If TurboTax, Credit Karma and the rest of the Consumer segment follow my bear case while QuickBooks performs as I expect, the shares are still worth about $326. If QuickBooks follows the bear case and Consumer is fine, they are worth about $264, which is less than today's price. **The price already allows for a bad outcome in tax. It does not allow for a bad outcome in QuickBooks.**
+
+![Value per share when one business fails and the other does not. Each case swaps my bear case drivers into the base case.](figures/which_business.png){fig-alt="Bar chart. Base case 397 dollars, only Consumer goes wrong 326, only QuickBooks goes wrong 264, bear case 160, against a price of 278." width=85%}
+
+The two failures are about the same size. By fiscal 2031 each one leaves its segment's revenue 28% to 29% below my base case. QuickBooks matters more because it is larger and I expect it to grow for longer.
+
+This assumes shared costs slow down when revenue does. If they do not, the two figures become $297 and $197, and the order stays the same.
+
+## The business
+
+Intuit earned [revenue of $21.4 billion](https://www.sec.gov/Archives/edgar/data/0000896878/000089687826000029/fy26q4earningspressrelease.htm) in the year to July 31, 2026, up 14%. QuickBooks and related services for small firms brought in $11.6 billion, or 54%. The Consumer segment brought in $8.6 billion: TurboTax $5.3 billion, Credit Karma $2.6 billion and software for tax professionals $0.6 billion. Mailchimp, with $1.3 billion, is being [sold for $3.68 billion](https://www.sec.gov/Archives/edgar/data/0000896878/000119312526468834/d182669d8k.htm). Intuit [paid about $12 billion](https://www.sec.gov/Archives/edgar/data/896878/000119312521314683/d147355dex991.htm) for it in 2021.
+
+Operating profit, after counting stock compensation as a cost, was $6.9 billion, a 32.1% margin. In November Intuit [cut its fiscal 2027 revenue guidance](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000043/fy27q1earningspressrelease.htm) to between $23.1 and $23.4 billion because Credit Karma was weaker than expected. It left profit guidance alone.
+
+## Industry and rivals
+
+**Tax.** Intuit puts the US market for do it yourself tax software at $5 billion a year and the market for help from a professional at [$37 billion](https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/db/923/10406/pdf/ID_FY27_PRINT_FINAL-rev2.pdf). TurboTax files 56% of self prepared e-filed returns and only 0.8% of those prepared by a professional. It has little left to win in the first market, so growth has to come from the second. That explains the push into expert help. One threat has faded for now: the government's free filing tool, Direct File, was [not offered in 2026](https://www.kiplinger.com/taxes/irs-direct-file-what-it-is-how-it-works).
+
+**Small business.** The United States has [36.2 million small businesses](https://advocacy.sba.gov/2026/02/03/frequently-asked-questions-about-small-business-2026/), and most have no employees. Intuit has about 5.3 million US customers on its core online plans. There is room to grow, but many of the rest may be too small to want accounting software. I do not use Intuit's estimate of a market above $300 billion, because it does not say how the figure was made.
+
+::: {style="overflow-x: auto;"}
+
+| Rival | How it competes | Threat | Evidence |
+| :----------------- | :----------------------------- | :------------ | :----------------------------------- |
+| Low cost tax software | Price | High | Management says it lost quality customers to it |
+| H&R Block | Offices and online filing | Low | Its paid online returns fell from 3.8 to 3.6 million |
+| Local accountants | Trust and advice | Medium | They hold most of the $37 billion Intuit wants |
+| General AI tools | Free or cheap answers | Rising | 90% of returns correct in one public test |
+| Xero | Online accounting | Low in the US | 455,000 US customers |
+| ADP and Paychex | Payroll and staff services | Medium | They already serve many of the same firms |
+
+:::
+
+The threat ratings are my judgment. The evidence is sourced in this report.
+
+## Question 1: Is Intuit losing its competitive advantage?
+
+**In do it yourself tax, yes, at the low end. In QuickBooks, not yet, but growth now depends on revenue per customer.**
+
+### Tax
+
+![Tax returns that people prepare and file themselves, against TurboTax units. IRS counts run to mid April of each year and TurboTax units cover the fiscal year. Sources: IRS, Intuit.](figures/tax_volume.png){fig-alt="Line chart indexed to 2022. IRS self prepared returns rise to 103 in 2026. TurboTax US units fall to 90."}
+
+More Americans prepare and e-file their own returns than in 2022, and fewer of them use TurboTax. Self prepared e-filing rose 1.7% in the 2026 season to [64.8 million returns](https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-april-17-2026). TurboTax units fell 2.3% to [39.0 million](https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/db/923/10406/pdf/ID_FY27_PRINT_FINAL-rev2.pdf). H&R Block did worse. Its do it yourself volume was [down 5.8% through April](https://in.investing.com/news/company-news/hr-block-q3-fy26-slides-ai-strategy-drives-earnings-beat-guidance-raised-93CH-5385003), and its paid online returns fell from [3.8 million](https://www.sec.gov/Archives/edgar/data/12659/000160529725000016/hrb-20250630.htm) in fiscal 2025 to [3.6 million](https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm) in fiscal 2026. These customers are not moving to the other large brand. Management [says where they went](https://investors.intuit.com/_assets/_8aa2bb45ecd28c337146c390608b0829/intuit/db/946/10378/webcast_transcript/Q4+FY26+Earnings+Script.pdf): "we lost quality DIY customers to lower-cost providers this year." It adds: "Price is now the number one reason customers leave TurboTax."
+
+There is an important qualification. Part of the lost volume never paid. The number of TurboTax customers who pay nothing fell from more than 11 million in fiscal 2023 to [about 7 million in fiscal 2026](https://investors.intuit.com/_assets/_6a9ee074199c0a511699c988d19108db/intuit/news/2026-05-20_Intuit_Reports_Strong_Third_Quarter_Results_and_1312.pdf), so paying units rose from roughly 30 million to 32 million. But that growth has slowed. Intuit expected paying online units to rise about 2% in fiscal 2026, after [about 6%](https://www.sec.gov/Archives/edgar/data/896878/000089687825000020/fy25q3earningspressrelease.htm) the year before. Most of the growth came from more revenue per return.
+
+![What drove growth. Units count all TurboTax returns, including free ones. QuickBooks uses average paid online customers and leaves out Mailchimp. Source: my calculations from Intuit data.](figures/growth_split.png){fig-alt="Bar charts. TurboTax units fell 1.7, 2.0 and 2.3 percent while revenue per unit rose 9.8, 11.6 and 9.8 percent. QuickBooks Online customers grew 6.4 and 4.0 percent while revenue per customer rose 17.2 and 18.5 percent."}
+
+The upgrade to expert help has hidden this. More than half of TurboTax revenue now comes from products that include a human expert, and the number of customers using them rose 38% in fiscal 2026. This is a real strength. It also has a limit, because revenue per expert assisted return slipped from $224 to $221, and Intuit has cut prices for the coming season. Full service filing for simple returns is [now $150](https://investors.intuit.com/news-events/press-releases/detail/1335/intuit-advances-ai-human-intelligence-leadership-for-tax-year-2026-with-turbotax-intelligence-and-expansion-of-full-service-filing-locations), and management describes a new option where an expert checks and signs a prepared return as having a ["disruptive price point"](https://investors.intuit.com/_assets/_ec6fa3d84099c818e3499aef167549b7/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf).
+
+General AI tools are improving fast. [TaxCalcBench](https://github.com/column-tax/tax-calc-bench), a public test run by the software company Column Tax, checks whether a model can compute an entire return without a single wrong line. The best score was 63% on the 2024 tax year set and is 90% on the newer, harder 2025 set. Computing a return is only part of the job. Someone still has to gather the forms, file, and answer for mistakes. But the calculation itself no longer protects TurboTax.
+
+### QuickBooks
+
+The evidence here points the other way. Management reports 83% retention for US QuickBooks Online and [calls it very high](https://www.fool.com/earnings/call-transcripts/2026/11/20/intuit-intu-q1-2027-earnings-call-transcript/). Online revenue grew 20% in the first quarter of fiscal 2027.
+
+What worries me is where growth comes from. Paid online customers grew 4% in fiscal 2026, down from 6% two years earlier. Revenue per customer grew 18%. Some of that is a healthier mix: accounts that spend more than $1,000 a year have grown 19% a year for three years, while those below $200 shrank 8% a year. Some of it is price. In August 2026 the monthly list price of QuickBooks Plus went from $115 to $140 and Advanced went from $275 to $340, increases of 22% and 24%, according to [NerdWallet](https://www.nerdwallet.com/article/small-business/quickbooks-pricing). Xero, a rival, now has [455,000 US customers](https://announcements.asx.com.au/asxpdf/20261112/pdf/076hqdzy5xhp2z.pdf). That is small beside Intuit, but it gives an unhappy customer somewhere to go.
+
+**My reading:** QuickBooks still has pricing power, because customers have paid large increases and stayed. I cannot tell from public data how much more they will accept. Intuit does not publish the split between price and mix, and that is the most important number missing from this report.
+
+## Question 2: Can Intuit sustain its expected profitability?
+
+**For fiscal 2027, probably. After that, I assume margins stop rising.**
+
+Fiscal 2027 guidance implies a margin of about 34.9%, up 2.8 points in one year. To test it, I split Intuit's costs in two. Direct costs belong to a segment. Shared costs do not, and they include most product development, tax experts, customer support, corporate functions and stock compensation. Shared costs were $9.0 billion in fiscal 2026, larger than the operating profit.
+
+They grew 11.9% in fiscal 2025 and 8.5% in fiscal 2026. For guidance to hold, they must barely grow at all in fiscal 2027. That sounds unlikely until you look at the last two quarters.
+
+![Growth in revenue and in shared costs, by quarter. Source: my calculations from Intuit's quarterly fact sheet.](figures/shared_costs.png){fig-alt="Line chart. Shared cost growth falls from 11 percent in the first quarter of fiscal 2026 to 1 percent in the first quarter of fiscal 2027, while revenue growth moves from 18 to 12 percent."}
+
+In May 2026 Intuit announced it would [cut about 17% of its full time workforce](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000024/intu-20260520.htm), which [press reports](https://fortune.com/2026/05/21/intuit-cfo-company-simplifying-structure-earnings-layoffs/) put at about 3,000 jobs. In the first quarter of fiscal 2027 shared costs rose only 1.1%. The rest of the year needs about the same.
+
+The company's record supports the target too. In seven comparable years since fiscal 2018, profit beat the midpoint of the first guidance every time, by 3.1% to 5.0%. That includes fiscal 2023, when revenue fell short.
+
+![Results against the midpoint of the first guidance given each August. Fiscal 2021 had no guidance, and fiscal 2022 is left out because Mailchimp was bought after guidance was set. Source: Intuit results releases.](figures/guidance.png){fig-alt="Bar chart. Profit beat the midpoint by between 3.1 and 5.0 percent in all seven years. Revenue missed only in fiscal 2023, by 1.5 percent."}
+
+Two things keep me from assuming more.
+
+First, **a job cut lowers costs once.** It does not lower the growth rate for good. My base case lets shared costs start growing again, at about 6% in fiscal 2029, and holds the margin near 35% through 2031.
+
+Second, **reported cash flow flatters the business.** Free cash flow was $8.6 billion in fiscal 2026. Take out $2.1 billion of stock compensation, a $1.3 billion benefit from deferred taxes and $0.3 billion lent to customers, and $5.0 billion is left. At today's price that is a yield of 6.7%, not 11.6%.
+
+![Free cash flow, before and after costs it leaves out. Source: my calculations from Intuit cash flow statements.](figures/cash_quality.png){fig-alt="Bar chart in billions of dollars. Reported free cash flow of 4.8, 4.6, 6.1 and 8.6 for fiscal 2023 to 2026, against 3.4, 3.0, 3.8 and 5.0 after adjustments."}
+
+One early warning sign: the QuickBooks segment's direct margin fell to 76.3% in the first quarter, from 78.7% a year earlier. If that continues, cost cuts elsewhere will have to do more of the work.
+
+### Return on capital
+
+::: {style="overflow-x: auto;"}
+
+{{< include tables/_rivals.md >}}
+
+:::
+
+Figures are for each company's latest fiscal year. I measured profit, tax and capital the same way for all six. H&R Block has bought back so much stock that it has almost no equity left, so its return means little.
+
+Intuit earns a 26% return on capital, up from 17% two years ago and far above its 9.8% cost. Yet ADP and Adobe earn more than 60%. Purchases are what hold Intuit back. Goodwill and purchased intangibles make up 97% of its capital, so the software itself needs almost none. That is why I watch how Intuit spends its cash.
+
+## Governance and conduct
+
+**Power has moved toward the chief executive.** Sasan Goodarzi became chairman as well in 2026. Ten of the twelve [nominees for the board](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000053/intu-20261125.htm) are independent, and there is a lead independent director. In January 2026, [93% of votes](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000006/intu-20260122.htm) backed executive pay.
+
+**Reported pay did not fall with the shares.** The chief executive's reported pay was about $36.8 million in fiscal 2026, almost the same as the year before, while shareholders [lost 59%](https://www.bullished.co/intuit-ceos-pay-stays-around-36-8-million-despite-a-59-fiscal-year-shareholder-loss-17371e83/). Most of it is stock. The SEC also requires a measure that follows the share price. On that measure pay was negative $36.4 million, so the executive did lose alongside shareholders.
+
+**Trust in tax is a business issue.** In 2022 Intuit paid [$141 million](https://ag.ny.gov/press-release/2022/attorney-general-james-secures-141-million-millions-americans-deceived-turbotax) to settle claims by state attorneys general that it steered people away from free filing. The Federal Trade Commission later ordered it to change its advertising. An appeals court [threw out that order](https://www.courtlistener.com/opinion/10812852/intuit-v-ftc/) in March 2026 because the case belonged in a federal court. It did [not decide](https://www.sidley.com/en/insights/newsupdates/2026/03/fifth-circuit-holds-us-ftcs-inhouse-adjudication-of-deceptive-advertising-claim-unconstitutional) whether the ads misled people, so the issue could return.
+
+A repeat of the 2022 payment would cost less than $1 a share. The larger risk is that customers who already leave over price also stop trusting the brand. The [governance page](governance.qmd) has the details.
+
+## Question 3: What expectations justify the current price?
+
+**Growth of about 3% a year until 2036, and none after that.**
+
+A discounted cash flow model turns forecasts into a price. Run backwards, it turns a price into forecasts. I took fiscal 2027 as guided, held the margin flat, and asked how fast revenue would have to grow for the shares to be worth $278.
+
+![Growth the price implies, next to recent growth, guidance and my base case. The two blue bars differ in what happens after 2036.](figures/implied_growth.png){fig-alt="Bar chart. Fiscal 2026 growth 13.9 percent, fiscal 2027 guidance 8.3 percent, base case 6.5 percent. The price implies 2.7 percent growth to 2036 and then none, or minus 0.2 percent growth to 2036 and then 3 percent." width=85%}
+
+If growth stops completely after 2036, the price needs 2.7% a year until then. If Intuit grows 3% a year forever after 2036, the price needs revenue to stay flat for nine years first. With no growth at all after fiscal 2027, the shares would be worth about $239. So 86% of the price is covered by a business that never grows again.
+
+The same question can be asked in odds. Given my three cases, the price is fair only if the bear case has about a 61% chance. I give it 35%.
+
+### Three cases
+
+{{< include tables/_scenarios.md >}}
+
+The bear case has TurboTax revenue 17% below its fiscal 2025 level by fiscal 2030. That is close to the scenario [press reports](https://www.insidermonkey.com/blog/goldman-sachs-downgrades-intuit-intu-to-sell-and-says-ai-could-gut-turbotax-revenue-by-2030-1782382/) attribute to Goldman Sachs, where 20% of filers move to AI. Goldman treats it as a base case. I add a stall in QuickBooks on top, which is why my bear value of $160 is well below its $276 target.
+
+The base case is not generous. QuickBooks grows 10.9% a year from fiscal 2026 to 2029, near the bottom of management's 10% to 15% goal. Consumer grows 3.0%, below its 4% to 8% goal. Margins do not expand after fiscal 2027.
+
+![Adjusted operating margin after stock compensation: reported, then by case.](figures/margins.png){fig-alt="Line chart. Margin rises from 26 percent in fiscal 2023 to 32 percent in fiscal 2026. By fiscal 2031 it is 42 percent in the bull case, 35 percent in the base case and 23 percent in the bear case."}
+
+### A second method
+
+Pricing each business separately gives a check that does not depend on my growth rates. At H&R Block's multiple of 8.1 times forward earnings, Consumer is worth about $18 billion. The rest of the share price then values QuickBooks at 14.6 times after tax profit. ADP and Paychex, which sell payroll to similar customers, trade at 19 to 25 times. Salesforce and Adobe trade at 7 to 10 times. The market is pricing QuickBooks between a durable service and software that AI might replace. This method relies on how shared costs are divided, and Intuit does not disclose that.
+
+### What moves the answer
+
+![Change in base case value when one input changes.](figures/tornado.png){fig-alt="Tornado chart around a base value of 397 dollars. The discount rate and QuickBooks revenue per customer have the largest effect. TurboTax units and Credit Karma growth have small effects." width=85%}
+
+The discount rate matters most, then QuickBooks revenue per customer. TurboTax units come seventh of nine. I use a discount rate of 9.8%. It would have to reach roughly 12% to 13% before the base case fell to today's price.
+
+## What would prove me wrong
+
+| Belief | Evidence that would change my mind | When |
+| :--- | :--- | :--- |
+| QuickBooks has pricing power | US retention below 80%, or online customers shrinking | September 2027 |
+| Shared costs are under control | Growth above 5% in either of the next two quarters | February and May 2027 |
+| Tax is weakening slowly, not collapsing | TurboTax units down more than 5% in the 2027 season | May 2027 |
+| QuickBooks direct margin holds near 76% | Below 75% for two quarters in a row | May 2027 |
+
+I have put [eight dated forecasts](forecast.qmd) on record, with probabilities, before second quarter results in late February 2027. I will score them in public, including the ones I get wrong.
+
+## Main risks to this view
+
+![Effect on base value if one risk happens. Likelihood is my judgment. The dollar effect comes from the model.](figures/risk_map.png){fig-alt="Dot chart. Low likelihood: AI takes over bookkeeping, minus 133 dollars, failed purchase minus 31, data breach minus 19. Medium: higher interest rates minus 49, TurboTax shrinks faster minus 43, price increases resisted minus 39, costs return minus 21, Credit Karma slows minus 12, advertising penalty less than 1 dollar."}
+
+The largest risk is not the most likely one. No single risk rated medium brings the base value down to the price. AI taking over bookkeeping would. Risks can also arrive together, and the bear case shows that. The [risk table](governance.qmd#risk-table) lists what each test assumes.
+
+- **QuickBooks customers may push back late.** Accounting software is hard to leave, so the reaction to the August 2026 price increase may not show for a year.
+- **AI could reach bookkeeping as well as tax.** Intuit [lists general AI providers](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000037/intu-20260731.htm) among its competitors. If a small firm can run its books through an assistant, revenue per customer is the number at risk.
+- **Capital allocation has been poor.** Mailchimp lost about 70% of its purchase price in five years. My base case includes only small acquisitions, and a large one would change it.
+- **55% of base case business value comes from after 2036.** No one can forecast that with confidence, and that is why I lead with what the price implies and not with the $397.
+- **Credit Karma is cyclical.** It depends on lenders' appetite and on interest rates. November's cut showed how fast that can change.
+
+My weighted value of $356 happens to match the average analyst target of $356 that StockAnalysis showed on December 4. I would not read that as confirmation. My weights are judgments, and small changes to them would break the match.
+
+---
+
+*This is educational research, not investment advice. All figures are in US dollars. Fiscal years end July 31. "Adjusted" operating income leaves out amortization of acquired assets and restructuring but includes stock compensation. Every number is traced in the [data appendix](appendix.qmd).*

@@ -1,0 +1,77 @@
+---
+title: "Governance, conduct and risk"
+subtitle: "Who controls Intuit, how it behaves, and what each risk could cost"
+author: "Shayan Hirani"
+date: 2026-12-24
+toc: true
+---
+
+[Back to the report](index.qmd)
+
+## Board and pay
+
+::: {style="overflow-x: auto;"}
+
+| Topic | Fact | Why it matters |
+| :----------------- | :----------------------------------------- | :----------------------------------- |
+| Chairman | Sasan Goodarzi, also chief executive, since 2026 | One person leads both management and the board |
+| Balance | Lead independent director Vasant Prabhu. Ten of twelve nominees are independent | A check on the chairman, if it is used |
+| Founder | Scott Cook remains a director | Long memory, but not independent |
+| Oversight of AI and data | The audit and risk committee covers privacy, cybersecurity and AI | Trust with financial data is central to the business |
+| Chief executive pay | $1.4 million salary, $2.5 million cash bonus and about $32.9 million in stock and options | About nine tenths depends on the share price |
+| Stock the chief executive must hold | Ten times salary | Ties the chief executive to shareholders |
+| Vote on pay, January 2026 | 93% in favor | Held before the full fall in the shares |
+
+:::
+
+Sources: [proxy statement](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000053/intu-20261125.htm), November 2026, and [meeting results](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000006/intu-20260122.htm), January 2026. The next annual meeting is on January 20, 2027.
+
+## How it spends shareholders' cash
+
+- **Purchases.** Intuit bought Mailchimp for about $12 billion in 2021 and has agreed to sell it for $3.68 billion.
+- **Buybacks.** It spent $5.4 billion on its own shares in fiscal 2026. In the first quarter of fiscal 2027 it bought [4.6 million shares](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000045/intu-20261031.htm) for $1,476 million, about $321 each. That is above today's $278, though still below my base value.
+- **Dividends.** It paid $1.3 billion in fiscal 2026.
+
+## Return on capital
+
+::: {style="overflow-x: auto;"}
+
+{{< include tables/_return_on_capital.md >}}
+
+:::
+
+Capital is equity plus debt, less cash and investments. Purchased assets are larger than total capital in some years because the rest of the business is funded partly by customers who pay in advance and by bills not yet due.
+
+## Conduct with customers
+
+::: {style="overflow-x: auto;"}
+
+| When | What happened |
+| :-------------- | :------------------------------------------------------------------------------- |
+| May 2022 | [$141 million settlement](https://ag.ny.gov/press-release/2022/attorney-general-james-secures-141-million-millions-americans-deceived-turbotax) with state attorneys general over "free" TurboTax. Nearly 4.4 million consumers were paid |
+| March 2025 | Intuit [told Maryland](https://oag.maryland.gov/resources-info/SBN%20Documents/2025/ITU-376552.pdf) that outsiders had entered some TurboTax accounts, probably with passwords stolen elsewhere. Four of those customers lived in Maryland. It says its own systems were not breached |
+| March 2026 | A federal appeals court [vacated the FTC order](https://www.courtlistener.com/opinion/10812852/intuit-v-ftc/) on TurboTax advertising and sent the case back to the FTC. It ruled on where such cases must be heard, not on whether the ads misled people |
+
+:::
+
+## Staff and environment
+
+Intuit had about 18,600 employees on July 31, 2026, after cutting about 17% of its full time workforce, plus about 12,300 seasonal workers on average. Cuts of that size can hurt service, and tax season is the first real test.
+
+It aims for [net zero emissions](https://www.intuit.com/company/corporate-responsibility/sustainability/) by fiscal 2040. For a software company this has little effect on value, so I do not adjust for it.
+
+## Risk table
+
+::: {style="overflow-x: auto;"}
+
+{{< include tables/_risks.md >}}
+
+:::
+
+Each effect is the change in the $397 base value if that one thing happens and the rest of the base case holds. The effects overlap, so they should not be added together. Likelihood covers the next two years and is my judgment.
+
+## What I could not confirm
+
+- The reported total for the chief executive's fiscal 2025 pay, the 59% loss and the negative $36.4 million figure come from a news report that cites the proxy statement. I could not open that part of the filing.
+- I did not find how many customers in total were affected by the account access reported in 2025.
+- Court records after March 2026 may show new steps by the FTC. I found none.

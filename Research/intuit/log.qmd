@@ -1,0 +1,62 @@
+---
+title: "Research log"
+subtitle: "Decisions, corrections and open questions"
+author: "Shayan Hirani"
+date: 2026-12-24
+---
+
+[Back to the report](index.qmd)
+
+## Decisions
+
+| Decision | Reason | Alternative considered |
+| :--- | :--- | :--- |
+| Study Intuit | A large fall in price, two very different businesses, and public data that can test the story | Lam Research, T. Rowe Price |
+| Run a short pilot first | To check that the data could answer the questions before committing a month | Start with the full model |
+| Forecast customers and revenue per customer separately | Total growth hides that customer growth is slowing | One growth rate for each segment |
+| Count stock compensation as a cost | It is part of pay | Use the company's older adjusted profit |
+| Lead with what the price implies | More than half of any DCF value here comes from after 2036 | Lead with a price target |
+| Average Intuit's beta with the sector's | Its own beta looks too low after a year of company news | Use 0.98 as published |
+| Use guidance for fiscal 2027 in the valuation | Avoids paying in advance for another beat | Add the average 3.9% beat |
+| Compare with the scoring rules of the CFA Institute Research Challenge | It showed gaps: governance, industry, risk ranking and return on capital | Publish without an outside standard |
+| No machine learning or simulation | Too few observations | Monte Carlo on the DCF |
+
+## Corrections
+
+| What was wrong | What changed |
+| :--- | :--- |
+| The pilot discounted company cash flow at the cost of equity | Now uses the weighted average cost of capital |
+| The pilot said upgrades to expert help explained about 90% of TurboTax growth | Withdrawn. The data supports anything from about 40% to more than 100% |
+| A longer counting window was given as the reason two TurboTax unit figures differ for fiscal 2025 | Withdrawn, then partly restored. The tables are labeled "Season through July 31" and "Full Fiscal Year," and the gap has the same sign and similar size in four years. Intuit does not confirm it |
+| The pilot's low case was not low enough, since it valued the shares above the market price | Rebuilt as a real bear case in which both businesses struggle |
+| The pilot assumed margins would keep rising | The base case now holds them near 35% |
+| One website listed 41% and 70% price increases for QuickBooks | Replaced with NerdWallet figures of 22% and 24%, after other sites disagreed |
+| Fiscal 2024 loans made to customers left out $234 million of loans sold, although 2025 and 2026 included them | All years now use the same definition. Fiscal 2024 cash earnings after costs rise from $2.8 to $3.0 billion. The valuation does not use this figure |
+| Borrowing on secured credit lines in fiscal 2023 and 2024 was grouped with customer funds | Moved to debt. Totals do not change |
+
+## From the pilot to the final value
+
+The pilot's base value was $537 a share. The full model gives $397. Changing one thing at a time, in this order:
+
+| Change | Effect per share | Value after |
+| :-------------------------------------------------------------- | ------------------: | ----------------: |
+| Pilot | | $537 |
+| Discount rate from 9.2% to 9.8%, by averaging Intuit's beta with the sector's | -$50 | $487 |
+| Tax rate from 24% to 27% in fiscal 2027 and 25% after | -$7 | $480 |
+| Slower growth. QuickBooks slows from 10.5% to 7.5% a year by fiscal 2031, where the pilot held 11%. Consumer grows about 3%, not 4% | -$50 | $430 |
+| Direct margins drift down | -$12 | $417 |
+| Shared costs rise 1.5% a year even without growth | -$13 | $405 |
+| Mailchimp sold, with half its shared cost left behind | -$3 | $401 |
+| Capital spending, acquisitions and loans modeled one by one | -$4 | $397 |
+
+Effects are rounded. The split depends on the order: averaged over every possible order, growth takes away about $55 and the discount rate about $44.
+
+Every change lowered the value, and that deserves suspicion, because a run of cautious choices can add up to a bias. Two of them rest on reported numbers: customer growth has slowed for two years, and the QuickBooks direct margin fell in the latest quarter. The higher beta is a judgment. With Intuit's own beta the base value would be $442.
+
+## Open questions
+
+1. How much of QuickBooks revenue growth is price, and how much is customers moving to larger plans?
+2. Is the gap between 39.2 and 39.9 million TurboTax units in fiscal 2025 only a matter of late returns?
+3. How much shared cost will leave with Mailchimp?
+4. Is the fall in the QuickBooks direct margin temporary?
+5. How many customers left after the August 2026 price increase?

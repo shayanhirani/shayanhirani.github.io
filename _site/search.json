@@ -1,17 +1,178 @@
 [
   {
+    "objectID": "semiconductor-journal.html",
+    "href": "semiconductor-journal.html",
+    "title": "Semiconductor Equipment Research Journal",
+    "section": "",
+    "text": "Investigate the relationship between management guidance, business fundamentals and market-implied valuations."
+  },
+  {
+    "objectID": "semiconductor-journal.html#research-objective",
+    "href": "semiconductor-journal.html#research-objective",
+    "title": "Semiconductor Equipment Research Journal",
+    "section": "",
+    "text": "Investigate the relationship between management guidance, business fundamentals and market-implied valuations."
+  },
+  {
+    "objectID": "semiconductor-journal.html#companies-under-study",
+    "href": "semiconductor-journal.html#companies-under-study",
+    "title": "Semiconductor Equipment Research Journal",
+    "section": "Companies Under Study",
+    "text": "Companies Under Study\n\nApplied Materials (AMAT)\nLam Research (LRCX)\nKLA Corporation (KLAC)"
+  },
+  {
+    "objectID": "semiconductor-journal.html#research-log",
+    "href": "semiconductor-journal.html#research-log",
+    "title": "Semiconductor Equipment Research Journal",
+    "section": "Research Log",
+    "text": "Research Log\n\nDay 1: Industry and Business Fundamentals\nObjective: Understand the semiconductor value chain, business models and industry demand drivers.\nStatus: In progress"
+  },
+  {
+    "objectID": "Research/intuit/summary.html",
+    "href": "Research/intuit/summary.html",
+    "title": "Intuit (INTU): one page summary",
+    "section": "",
+    "text": "View: undervalued, medium conviction. Price $278 on December 22, 2026. Bear $160, base $397, bull $603. Weighted value about $356.\nThe point. The market is arguing about TurboTax. The value sits in QuickBooks. If the Consumer segment follows my bear case and QuickBooks does not, the shares are worth about $326. If only QuickBooks does, they are worth about $264.\n\n1. Is Intuit losing its competitive advantage? At the low end of tax, yes. Self prepared e-filing rose 1.7% in 2026 while TurboTax units fell 2.3%, and management says price is the main reason customers leave. In QuickBooks, not yet: US retention is 83%. But customers grew 4% while revenue per customer grew 18%.\n2. Can it sustain its expected profitability? Probably in fiscal 2027. Guidance needs shared costs to stay almost flat after growing 8.5% last year. They rose 1.1% in the first quarter, after a 17% job cut. Profit has beaten first guidance in all seven comparable years. I assume no margin gains after that.\n3. What does the price assume? Revenue growth of 2.7% a year to 2036 and none afterward, against 13.9% last year and 8.3% guided. It also fits a 61% chance of my bear case. I give that case 35%.\n\n\n\n\nFY2026\nFY2027E\nFY2029E\nFY2031E\n\n\n\n\nRevenue ($ millions)\n21,448\n23,225\n25,184\n28,274\n\n\nAdjusted profit ($ millions)\n6,879\n8,116\n8,822\n9,948\n\n\nMargin\n32.1%\n34.9%\n35.0%\n35.2%\n\n\n\nAdjusted profit is operating income after stock compensation, before amortization and restructuring. Mailchimp leaves after fiscal 2027.\nWhat would change my mind. US QuickBooks retention below 80%, shared costs growing more than 5%, or TurboTax units down more than 5% in the 2027 season.\nMain limits. More than half the base value comes from after 2036. Intuit does not disclose how much QuickBooks growth is price and how much is mix. Shared costs by business are my estimate.\nEducational research, not investment advice."
+  },
+  {
+    "objectID": "Research/intuit/log.html",
+    "href": "Research/intuit/log.html",
+    "title": "Research log",
+    "section": "",
+    "text": "Back to the report"
+  },
+  {
+    "objectID": "Research/intuit/log.html#decisions",
+    "href": "Research/intuit/log.html#decisions",
+    "title": "Research log",
+    "section": "Decisions",
+    "text": "Decisions\n\n\n\n\n\n\n\n\nDecision\nReason\nAlternative considered\n\n\n\n\nStudy Intuit\nA large fall in price, two very different businesses, and public data that can test the story\nLam Research, T. Rowe Price\n\n\nRun a short pilot first\nTo check that the data could answer the questions before committing a month\nStart with the full model\n\n\nForecast customers and revenue per customer separately\nTotal growth hides that customer growth is slowing\nOne growth rate for each segment\n\n\nCount stock compensation as a cost\nIt is part of pay\nUse the company’s older adjusted profit\n\n\nLead with what the price implies\nMore than half of any DCF value here comes from after 2036\nLead with a price target\n\n\nAverage Intuit’s beta with the sector’s\nIts own beta looks too low after a year of company news\nUse 0.98 as published\n\n\nUse guidance for fiscal 2027 in the valuation\nAvoids paying in advance for another beat\nAdd the average 3.9% beat\n\n\nCompare with the scoring rules of the CFA Institute Research Challenge\nIt showed gaps: governance, industry, risk ranking and return on capital\nPublish without an outside standard\n\n\nNo machine learning or simulation\nToo few observations\nMonte Carlo on the DCF"
+  },
+  {
+    "objectID": "Research/intuit/log.html#corrections",
+    "href": "Research/intuit/log.html#corrections",
+    "title": "Research log",
+    "section": "Corrections",
+    "text": "Corrections\n\n\n\n\n\n\n\nWhat was wrong\nWhat changed\n\n\n\n\nThe pilot discounted company cash flow at the cost of equity\nNow uses the weighted average cost of capital\n\n\nThe pilot said upgrades to expert help explained about 90% of TurboTax growth\nWithdrawn. The data supports anything from about 40% to more than 100%\n\n\nA longer counting window was given as the reason two TurboTax unit figures differ for fiscal 2025\nWithdrawn, then partly restored. The tables are labeled “Season through July 31” and “Full Fiscal Year,” and the gap has the same sign and similar size in four years. Intuit does not confirm it\n\n\nThe pilot’s low case was not low enough, since it valued the shares above the market price\nRebuilt as a real bear case in which both businesses struggle\n\n\nThe pilot assumed margins would keep rising\nThe base case now holds them near 35%\n\n\nOne website listed 41% and 70% price increases for QuickBooks\nReplaced with NerdWallet figures of 22% and 24%, after other sites disagreed\n\n\nFiscal 2024 loans made to customers left out $234 million of loans sold, although 2025 and 2026 included them\nAll years now use the same definition. Fiscal 2024 cash earnings after costs rise from $2.8 to $3.0 billion. The valuation does not use this figure\n\n\nBorrowing on secured credit lines in fiscal 2023 and 2024 was grouped with customer funds\nMoved to debt. Totals do not change"
+  },
+  {
+    "objectID": "Research/intuit/log.html#from-the-pilot-to-the-final-value",
+    "href": "Research/intuit/log.html#from-the-pilot-to-the-final-value",
+    "title": "Research log",
+    "section": "From the pilot to the final value",
+    "text": "From the pilot to the final value\nThe pilot’s base value was $537 a share. The full model gives $397. Changing one thing at a time, in this order:\n\n\n\n\n\n\n\n\nChange\nEffect per share\nValue after\n\n\n\n\nPilot\n\n$537\n\n\nDiscount rate from 9.2% to 9.8%, by averaging Intuit’s beta with the sector’s\n-$50\n$487\n\n\nTax rate from 24% to 27% in fiscal 2027 and 25% after\n-$7\n$480\n\n\nSlower growth. QuickBooks slows from 10.5% to 7.5% a year by fiscal 2031, where the pilot held 11%. Consumer grows about 3%, not 4%\n-$50\n$430\n\n\nDirect margins drift down\n-$12\n$417\n\n\nShared costs rise 1.5% a year even without growth\n-$13\n$405\n\n\nMailchimp sold, with half its shared cost left behind\n-$3\n$401\n\n\nCapital spending, acquisitions and loans modeled one by one\n-$4\n$397\n\n\n\nEffects are rounded. The split depends on the order: averaged over every possible order, growth takes away about $55 and the discount rate about $44.\nEvery change lowered the value, and that deserves suspicion, because a run of cautious choices can add up to a bias. Two of them rest on reported numbers: customer growth has slowed for two years, and the QuickBooks direct margin fell in the latest quarter. The higher beta is a judgment. With Intuit’s own beta the base value would be $442."
+  },
+  {
+    "objectID": "Research/intuit/log.html#open-questions",
+    "href": "Research/intuit/log.html#open-questions",
+    "title": "Research log",
+    "section": "Open questions",
+    "text": "Open questions\n\nHow much of QuickBooks revenue growth is price, and how much is customers moving to larger plans?\nIs the gap between 39.2 and 39.9 million TurboTax units in fiscal 2025 only a matter of late returns?\nHow much shared cost will leave with Mailchimp?\nIs the fall in the QuickBooks direct margin temporary?\nHow many customers left after the August 2026 price increase?"
+  },
+  {
+    "objectID": "Research/intuit/governance.html",
+    "href": "Research/intuit/governance.html",
+    "title": "Governance, conduct and risk",
+    "section": "",
+    "text": "Back to the report"
+  },
+  {
+    "objectID": "Research/intuit/governance.html#board-and-pay",
+    "href": "Research/intuit/governance.html#board-and-pay",
+    "title": "Governance, conduct and risk",
+    "section": "Board and pay",
+    "text": "Board and pay\n\n\n\n\n\n\n\n\n\nTopic\nFact\nWhy it matters\n\n\n\n\nChairman\nSasan Goodarzi, also chief executive, since 2026\nOne person leads both management and the board\n\n\nBalance\nLead independent director Vasant Prabhu. Ten of twelve nominees are independent\nA check on the chairman, if it is used\n\n\nFounder\nScott Cook remains a director\nLong memory, but not independent\n\n\nOversight of AI and data\nThe audit and risk committee covers privacy, cybersecurity and AI\nTrust with financial data is central to the business\n\n\nChief executive pay\n$1.4 million salary, $2.5 million cash bonus and about $32.9 million in stock and options\nAbout nine tenths depends on the share price\n\n\nStock the chief executive must hold\nTen times salary\nTies the chief executive to shareholders\n\n\nVote on pay, January 2026\n93% in favor\nHeld before the full fall in the shares\n\n\n\n\nSources: proxy statement, November 2026, and meeting results, January 2026. The next annual meeting is on January 20, 2027."
+  },
+  {
+    "objectID": "Research/intuit/governance.html#how-it-spends-shareholders-cash",
+    "href": "Research/intuit/governance.html#how-it-spends-shareholders-cash",
+    "title": "Governance, conduct and risk",
+    "section": "How it spends shareholders’ cash",
+    "text": "How it spends shareholders’ cash\n\nPurchases. Intuit bought Mailchimp for about $12 billion in 2021 and has agreed to sell it for $3.68 billion.\nBuybacks. It spent $5.4 billion on its own shares in fiscal 2026. In the first quarter of fiscal 2027 it bought 4.6 million shares for $1,476 million, about $321 each. That is above today’s $278, though still below my base value.\nDividends. It paid $1.3 billion in fiscal 2026."
+  },
+  {
+    "objectID": "Research/intuit/governance.html#return-on-capital",
+    "href": "Research/intuit/governance.html#return-on-capital",
+    "title": "Governance, conduct and risk",
+    "section": "Return on capital",
+    "text": "Return on capital\n\n\n\n\n\n\n\n\n\n\n\n$ millions\nFY2023\nFY2024\nFY2025\nFY2026\n\n\n\n\nAdjusted profit after 25% tax\n2,843\n3,365\n4,203\n5,159\n\n\nCapital at year end\n19,622\n20,269\n21,037\n19,213\n\n\nGoodwill and purchased intangibles\n20,199\n19,664\n19,282\n18,623\n\n\nReturn on average capital\n\n16.9%\n20.4%\n25.6%\n\n\n\n\nCapital is equity plus debt, less cash and investments. Purchased assets are larger than total capital in some years because the rest of the business is funded partly by customers who pay in advance and by bills not yet due."
+  },
+  {
+    "objectID": "Research/intuit/governance.html#conduct-with-customers",
+    "href": "Research/intuit/governance.html#conduct-with-customers",
+    "title": "Governance, conduct and risk",
+    "section": "Conduct with customers",
+    "text": "Conduct with customers\n\n\n\n\nWhen\nWhat happened\n\n\n\n\nMay 2022\n$141 million settlement with state attorneys general over “free” TurboTax. Nearly 4.4 million consumers were paid\n\n\nMarch 2025\nIntuit told Maryland that outsiders had entered some TurboTax accounts, probably with passwords stolen elsewhere. Four of those customers lived in Maryland. It says its own systems were not breached\n\n\nMarch 2026\nA federal appeals court vacated the FTC order on TurboTax advertising and sent the case back to the FTC. It ruled on where such cases must be heard, not on whether the ads misled people"
+  },
+  {
+    "objectID": "Research/intuit/governance.html#staff-and-environment",
+    "href": "Research/intuit/governance.html#staff-and-environment",
+    "title": "Governance, conduct and risk",
+    "section": "Staff and environment",
+    "text": "Staff and environment\nIntuit had about 18,600 employees on July 31, 2026, after cutting about 17% of its full time workforce, plus about 12,300 seasonal workers on average. Cuts of that size can hurt service, and tax season is the first real test.\nIt aims for net zero emissions by fiscal 2040. For a software company this has little effect on value, so I do not adjust for it."
+  },
+  {
+    "objectID": "Research/intuit/governance.html#risk-table",
+    "href": "Research/intuit/governance.html#risk-table",
+    "title": "Governance, conduct and risk",
+    "section": "Risk table",
+    "text": "Risk table\n\n\n\n\n\n\n\n\n\n\n\nRisk\nLikelihood\nWhat I test\nEffect\nWhat to watch\n\n\n\n\nQuickBooks customers resist price increases\nMedium\nRevenue per customer grows 3 points a year slower\n-$39\nUS retention and customer count each September\n\n\nAI takes over bookkeeping\nLow\nQuickBooks follows the bear case while Consumer does not\n-$133\nOnline customers and revenue per customer\n\n\nTurboTax loses customers faster\nMedium\nTurboTax units and revenue per unit follow the bear case\n-$43\nUnits in the May results\n\n\nCosts return after the job cut\nMedium\nShared costs grow 1 point a year faster\n-$21\nShared cost growth each quarter\n\n\nHigher interest rates\nMedium\nDiscount rate rises 1 point\n-$49\nTen year Treasury yield\n\n\nLending slows and hits Credit Karma\nMedium\nCredit Karma grows 5 points a year slower\n-$12\nRevenue and guidance each quarter\n\n\nAnother large purchase fails\nLow\nA repeat of Mailchimp: about $12.0 billion paid and $3.68 billion recovered\n-$31\nAny deal above $1 billion\n\n\nA serious data breach\nLow\n5% of QuickBooks and TurboTax customers leave in fiscal 2028\n-$19\nState notices and 8-K filings\n\n\nA new penalty over advertising\nMedium\nA payment equal to the $141 million of 2022\nless than $1\nFTC action in federal court\n\n\n\n\nEach effect is the change in the $397 base value if that one thing happens and the rest of the base case holds. The effects overlap, so they should not be added together. Likelihood covers the next two years and is my judgment."
+  },
+  {
+    "objectID": "Research/intuit/governance.html#what-i-could-not-confirm",
+    "href": "Research/intuit/governance.html#what-i-could-not-confirm",
+    "title": "Governance, conduct and risk",
+    "section": "What I could not confirm",
+    "text": "What I could not confirm\n\nThe reported total for the chief executive’s fiscal 2025 pay, the 59% loss and the negative $36.4 million figure come from a news report that cites the proxy statement. I could not open that part of the filing.\nI did not find how many customers in total were affected by the account access reported in 2025.\nCourt records after March 2026 may show new steps by the FTC. I found none."
+  },
+  {
+    "objectID": "Research/intuit/appendix.html",
+    "href": "Research/intuit/appendix.html",
+    "title": "Data and sources",
+    "section": "",
+    "text": "Back to the report"
+  },
+  {
+    "objectID": "Research/intuit/appendix.html#growth-split",
+    "href": "Research/intuit/appendix.html#growth-split",
+    "title": "Data and sources",
+    "section": "Growth split",
+    "text": "Growth split\n\n\n\n\n\n\n\n\n\n\n\nYear\nVolume\nRevenue per unit\nRevenue\n\n\n\n\nTurboTax, all units\nFY2024\n-1.7%\n9.8%\n7.9%\n\n\nTurboTax, all units\nFY2025\n-2.0%\n11.6%\n9.4%\n\n\nTurboTax, all units\nFY2026\n-2.3%\n9.8%\n7.4%\n\n\nTurboTax, paying units only (approximate)\nFY2024\n1.0%\n6.8%\n7.9%\n\n\nTurboTax, paying units only (approximate)\nFY2025\n3.9%\n5.3%\n9.4%\n\n\nTurboTax, paying units only (approximate)\nFY2026\n0.3%\n7.0%\n7.4%\n\n\nQuickBooks Online\nFY2025\n6.4%\n17.2%\n24.7%\n\n\nQuickBooks Online\nFY2026\n4.0%\n18.5%\n23.3%\n\n\n\nVolume growth and revenue per unit growth multiply together, so they do not add exactly to revenue growth."
+  },
+  {
+    "objectID": "Research/intuit/appendix.html#guidance-record",
+    "href": "Research/intuit/appendix.html#guidance-record",
+    "title": "Data and sources",
+    "section": "Guidance record",
+    "text": "Guidance record\n\n\n\n\n\n\n\n\n\n\n\n\nYear\nRevenue guided\nActual\nGap to midpoint\nProfit guided\nActual\nGap to midpoint\n\n\n\n\nFY2018\n5,640 to 5,740\n5,964\n+4.8%\n1,885 to 1,935\n1,981\n+3.7%\n\n\nFY2019\n6,530 to 6,630\n6,784\n+3.1%\n2,165 to 2,215\n2,282\n+4.2%\n\n\nFY2020\n7,440 to 7,540\n7,679\n+2.5%\n2,515 to 2,565\n2,668\n+5.0%\n\n\nFY2022*\n11,050 to 11,200\n12,726\n+14.4%\n4,050 to 4,125\n4,504\n+10.2%\n\n\nFY2023\n14,485 to 14,700\n14,368\n-1.5%\n5,258 to 5,363\n5,503\n+3.6%\n\n\nFY2024\n15,890 to 16,105\n16,285\n+1.8%\n6,155 to 6,260\n6,402\n+3.1%\n\n\nFY2025\n18,160 to 18,347\n18,831\n+3.2%\n7,241 to 7,316\n7,572\n+4.0%\n\n\nFY2026\n20,997 to 21,186\n21,448\n+1.7%\n8,611 to 8,688\n8,935\n+3.3%\n\n\n\n$ millions. First guidance of each year. Profit is operating income before stock compensation, the measure Intuit guided to in those years. *Fiscal 2022 is not comparable because Mailchimp was bought after guidance was given. No guidance was issued for fiscal 2021."
+  },
+  {
+    "objectID": "Research/intuit/appendix.html#cash-earnings",
+    "href": "Research/intuit/appendix.html#cash-earnings",
+    "title": "Data and sources",
+    "section": "Cash earnings",
+    "text": "Cash earnings\n\n\n\n\n\n\n\n\n\n\n$ millions\nFY2023\nFY2024\nFY2025\nFY2026\n\n\n\n\nFree cash flow as companies usually report it\n4,786\n4,634\n6,083\n8,617\n\n\nLess stock compensation\n(1,712)\n(1,940)\n(1,968)\n(2,056)\n\n\nLess deferred tax benefit (add back if negative)\n628\n554\n435\n(1,279)\n\n\nLess loans made, net\n(256)\n(236)\n(724)\n(292)\n\n\nCash earnings after these costs\n3,446\n3,012\n3,826\n4,990"
+  },
+  {
+    "objectID": "Research/intuit/appendix.html#data-files",
+    "href": "Research/intuit/appendix.html#data-files",
+    "title": "Data and sources",
+    "section": "Data files",
+    "text": "Data files\n\n\n\nFile\nContents\n\n\n\n\nincome_statement.csv, balance_sheet.csv, cash_flow.csv\nFour years as reported, with some cash flow lines grouped\n\n\nsegments_annual.csv, segments_quarterly.csv, revenue_lines.csv\nRevenue and profit by business, restated by Intuit in November 2026\n\n\noperating_metrics.csv\nCustomers, units and revenue per customer\n\n\nirs_efile.csv\nIRS counts of self prepared e-filed returns\n\n\nguidance_history.csv, guidance_fy2027.csv\nGuidance and results\n\n\ncompetitors.csv, peers.csv, qbo_prices.csv, ai_benchmark.csv\nRivals, valuation multiples, prices and the AI tax test\n\n\nvaluation_inputs.csv, assumptions.csv, statement_assumptions.csv\nEvery input to the model, with its basis\n\n\npeer_financials.csv, risks.csv\nRival figures for return on capital, and the risk list\n\n\nforecasts.csv\nDated forecasts\n\n\nsources.csv\nFull source list"
+  },
+  {
+    "objectID": "Research/intuit/appendix.html#sources",
+    "href": "Research/intuit/appendix.html#sources",
+    "title": "Data and sources",
+    "section": "Sources",
+    "text": "Sources\nAll pages were read on December 23 and 24, 2026, some of them as saved copies from earlier dates.\n\n\n\nSource\nPublisher\nPublished\n\n\n\n\nFourth quarter and full year fiscal 2026 results\nIntuit (SEC)\n2026-08-25\n\n\nFourth quarter and full year fiscal 2025 results\nIntuit\n2025-08-21\n\n\nFourth quarter and full year fiscal 2024 results\nIntuit\n2024-08-22\n\n\nFourth quarter and full year fiscal 2023 results\nIntuit (SEC)\n2023-08-24\n\n\nFull year fiscal 2022 results and fiscal 2023 guidance\nIntuit\n2022-08-23\n\n\nFourth quarter and full year fiscal 2021 results\nIntuit (SEC)\n2021-08-24\n\n\nFourth quarter and full year fiscal 2020 results\nIntuit (SEC)\n2020-08-25\n\n\nFourth quarter and full year fiscal 2019 results\nIntuit (SEC)\n2019-08-22\n\n\nFourth quarter and full year fiscal 2018 results\nIntuit (SEC)\n2018-08-23\n\n\nFourth quarter and full year fiscal 2017 results\nIntuit (SEC)\n2017-08-22\n\n\nThird quarter fiscal 2024 results\nIntuit\n2024-05-23\n\n\nThird quarter fiscal 2026 results\nIntuit\n2026-05-20\n\n\nThird quarter fiscal 2025 results\nIntuit (SEC)\n2025-05-22\n\n\nFirst quarter fiscal 2027 results and Mailchimp sale\nIntuit\n2026-11-19\n\n\nFirst quarter fiscal 2027 fact sheet\nIntuit\n2026-11-19\n\n\nFourth quarter fiscal 2026 fact sheet\nIntuit\n2026-08-25\n\n\nFourth quarter fiscal 2025 fact sheet, updated\nIntuit\n2025-09-17\n\n\nInvestor Day presentation, fiscal 2027\nIntuit\n2026-09-17\n\n\nForm 8-K recasting segments for fiscal 2024 to 2026\nIntuit (SEC)\n2026-11-19\n\n\nForm 8-K, agreement to sell Mailchimp\nIntuit (SEC)\n2026-11-19\n\n\nForm 8-K, Mailchimp purchase completed\nIntuit (SEC)\n2021-11-01\n\n\nForm 10-K for fiscal 2026\nIntuit\n2026-09-01\n\n\nForm 10-Q for the quarter ended October 31, 2026\nIntuit\n2026-11-20\n\n\nFourth quarter fiscal 2026 earnings script\nIntuit\n2026-08-25\n\n\nFirst quarter fiscal 2027 earnings script\nIntuit\n2026-11-19\n\n\nFirst quarter fiscal 2027 earnings call transcript\nThe Motley Fool\n2026-11-20\n\n\nTurboTax lineup and prices for tax year 2026\nIntuit\n2026-12-03\n\n\nSEC company facts, revenue\nSEC\n2026-12-24\n\n\nFiling season statistics, week ending April 22, 2022\nIRS\n2022-04-29\n\n\nFiling season statistics, week ending April 21, 2023\nIRS\n2023-04-28\n\n\nFiling season statistics, week ending April 19, 2024\nIRS\n2024-04-26\n\n\nFiling season statistics, week ending April 18, 2025\nIRS\n2025-04-25\n\n\nFiling season statistics, week ending April 17, 2026\nIRS\n2026-04-24\n\n\nH&R Block third quarter fiscal 2026 slides, tax season volumes\nInvesting.com\n2026-05-07\n\n\nH&R Block Form 10-Q, March 31, 2026\nH&R Block (SEC)\n2026-05-07\n\n\nH&R Block Form 10-K for fiscal 2025\nH&R Block (SEC)\nAugust 2025\n\n\nH&R Block Form 10-K for fiscal 2026\nH&R Block (SEC)\nAugust 2026\n\n\nQuickBooks Online price change notice, effective August 1, 2026\nIntuit\n2026\n\n\nXero half year results, September 30, 2026\nXero (ASX)\n2026-11-12\n\n\nQuickBooks pricing\nNerdWallet\n2026-08-01\n\n\nTaxCalcBench repository and results\nColumn Tax\n2026-12-07\n\n\nForm 8-K, workforce reduction\nIntuit (SEC)\n2026-05-20\n\n\nIntuit CFO on the May 2026 restructuring\nFortune\n2026-05-21\n\n\nINTU daily prices\nStockInvest.us\n2026-12-22\n\n\nINTU overview and ratios\nStockAnalysis\n2026-12-04\n\n\nBetas by sector, United States\nAswath Damodaran (NYU Stern)\n2026-01-05\n\n\nImplied equity risk premium\nAswath Damodaran (NYU Stern)\n2026-12-01\n\n\n10-year Treasury yield rises to 5.02% as inflation remains elevated\nCNBC\n2026-12-23\n\n\nReport on the $99 Sign and File price, citing the CFO at a UBS conference\nThe Inference\n2026-12-01\n\n\nReport on the Goldman Sachs downgrade of Intuit, June 2026\nInsider Monkey\n2026-06-16\n\n\nProxy statement for the January 2027 annual meeting\nIntuit\n2026-11-25\n\n\nForm 8-K, votes at the January 2026 annual meeting\nIntuit (SEC)\n2026-01-27\n\n\nReport on Intuit CEO pay and shareholder return, citing the proxy statement\nBullished\n2026-11-25\n\n\n$141 million TurboTax settlement\nNew York Attorney General\n2022-05-04\n\n\nIntuit v. FTC, No. 24-60040\nUS Court of Appeals for the Fifth Circuit\n2026-03-20\n\n\nNote on the Fifth Circuit decision\nSidley Austin\nMarch 2026\n\n\nNotice of unauthorized access to TurboTax accounts\nMaryland Attorney General\nMarch 2025\n\n\nClimate targets\nIntuit\n2026\n\n\nFrequently asked questions about small business, 2026\nUS Small Business Administration\n2026-02-03\n\n\nIRS Direct File: status for the 2026 season\nKiplinger\n2026\n\n\nADP fourth quarter and full year fiscal 2026 results\nADP (SEC)\nJuly 2026\n\n\nPaychex fourth quarter and full year fiscal 2026 results\nPaychex (SEC)\n2026-06-24\n\n\nAdobe fourth quarter and full year fiscal 2026 results\nAdobe (SEC)\n2026-12-09\n\n\nSalesforce fourth quarter and full year fiscal 2026 results\nSalesforce\n2026-02-25\n\n\nH&R Block fourth quarter and full year fiscal 2026 results\nH&R Block (SEC)\n2026-08-11"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Shayan Hirani",
     "section": "",
     "text": "I’m a senior at the University of Wisconsin–Madison, majoring in Economics with a certificate in Data Science and preparing for the CFA Level I exam.\nMy interests lie in equity research, fundamental valuation, and the application of quantitative methods to financial markets."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About Me",
-    "section": "",
-    "text": "I’m Shayan Hirani, a senior at the University of Wisconsin–Madison, graduating in May 2027.\nI’m interested in understanding businesses, financial markets, and how economic conditions influence investment decisions."
   },
   {
     "objectID": "index.html#current-research",
@@ -33,6 +194,13 @@
     "title": "Shayan Hirani",
     "section": "About Me",
     "text": "About Me\nLearn more about my background."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I’m Shayan Hirani, a senior at the University of Wisconsin–Madison, graduating in May 2027.\nI’m interested in understanding businesses, financial markets, and how economic conditions influence investment decisions."
   },
   {
     "objectID": "about.html#education",
@@ -63,24 +231,185 @@
     "text": "Technical Skills\nPython, R, Excel and statistical analysis."
   },
   {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Shayan Hirani",
+    "section": "",
+    "text": "A research journal documenting industry analysis, management guidance, financial forecasting, valuation and investment thesis development."
+  },
+  {
+    "objectID": "notes.html#ongoing-research",
+    "href": "notes.html#ongoing-research",
+    "title": "Shayan Hirani",
+    "section": "",
+    "text": "A research journal documenting industry analysis, management guidance, financial forecasting, valuation and investment thesis development."
+  },
+  {
+    "objectID": "Research/intuit/forecast.html",
+    "href": "Research/intuit/forecast.html",
+    "title": "Dated forecasts",
+    "section": "",
+    "text": "Back to the report\nA valuation can take years to prove right or wrong. These claims can be checked within eight months. I will not edit the forecasts or probabilities after publishing, and the repository history will show if I do.\nAmounts are in $ millions unless marked. The benchmark is the midpoint of Intuit’s guidance, or last year’s figure where there is no guidance. For F6 and F7 it is the limit named in the claim."
+  },
+  {
+    "objectID": "Research/intuit/forecast.html#why-the-fifth-forecast-is-higher-than-my-base-case",
+    "href": "Research/intuit/forecast.html#why-the-fifth-forecast-is-higher-than-my-base-case",
+    "title": "Dated forecasts",
+    "section": "Why the fifth forecast is higher than my base case",
+    "text": "Why the fifth forecast is higher than my base case\nMy valuation uses $8,116 million of operating income for fiscal 2027, inside the guided range. My single best forecast is $8,180 million, because Intuit has beaten its first profit guidance in seven of seven comparable years. I keep the lower number in the valuation so that the result does not rely on another beat. I give it 60%, not the 100% the record suggests, because this year the target needs almost no growth in shared costs, and TurboTax prices have been cut."
+  },
+  {
+    "objectID": "Research/intuit/forecast.html#how-i-will-score-them",
+    "href": "Research/intuit/forecast.html#how-i-will-score-them",
+    "title": "Dated forecasts",
+    "section": "How I will score them",
+    "text": "How I will score them\n\nAgainst the benchmark. A forecast is useful only if it lands closer than guidance did.\nBrier score. For each claim, take the probability minus the outcome (1 if true, 0 if false) and square it, then average. Saying 50% every time scores 0.25, and lower is better.\n\nEight forecasts are too few to prove skill. They show whether my reasoning was specific enough to be wrong.\n\n\n\nResults\nExpected\nForecasts\n\n\n\n\nSecond quarter\nLate February 2027\nF1, F2\n\n\nThird quarter, with the tax season\nLate May 2027\nF3\n\n\nFourth quarter and full year\nLate August 2027\nF4 to F8"
+  },
+  {
+    "objectID": "Research/intuit/index.html",
+    "href": "Research/intuit/index.html",
+    "title": "Intuit: Competitive Advantage, Earnings Sustainability and Market-Implied Expectations",
+    "section": "",
+    "text": "View: undervalued, medium conviction. Price $278 (December 22, 2026). Base case $397, bear $160, bull $603. Probability weighted value about $356.\nOne page summary · Excel model · Method and limits · Governance · Dated forecasts · Data and sources · Research log\nIntuit shares have fallen from a 52 week high of $681 to $278. The usual explanation is that artificial intelligence will take over tax preparation and TurboTax will shrink. I think that debate is aimed at the wrong business.\nIf TurboTax, Credit Karma and the rest of the Consumer segment follow my bear case while QuickBooks performs as I expect, the shares are still worth about $326. If QuickBooks follows the bear case and Consumer is fine, they are worth about $264, which is less than today’s price. The price already allows for a bad outcome in tax. It does not allow for a bad outcome in QuickBooks.\nThe two failures are about the same size. By fiscal 2031 each one leaves its segment’s revenue 28% to 29% below my base case. QuickBooks matters more because it is larger and I expect it to grow for longer.\nThis assumes shared costs slow down when revenue does. If they do not, the two figures become $297 and $197, and the order stays the same."
+  },
+  {
+    "objectID": "Research/intuit/index.html#the-business",
+    "href": "Research/intuit/index.html#the-business",
+    "title": "Intuit: Competitive Advantage, Earnings Sustainability and Market-Implied Expectations",
+    "section": "The business",
+    "text": "The business\nIntuit earned revenue of $21.4 billion in the year to July 31, 2026, up 14%. QuickBooks and related services for small firms brought in $11.6 billion, or 54%. The Consumer segment brought in $8.6 billion: TurboTax $5.3 billion, Credit Karma $2.6 billion and software for tax professionals $0.6 billion. Mailchimp, with $1.3 billion, is being sold for $3.68 billion. Intuit paid about $12 billion for it in 2021.\nOperating profit, after counting stock compensation as a cost, was $6.9 billion, a 32.1% margin. In November Intuit cut its fiscal 2027 revenue guidance to between $23.1 and $23.4 billion because Credit Karma was weaker than expected. It left profit guidance alone."
+  },
+  {
+    "objectID": "Research/intuit/index.html#industry-and-rivals",
+    "href": "Research/intuit/index.html#industry-and-rivals",
+    "title": "Intuit: Competitive Advantage, Earnings Sustainability and Market-Implied Expectations",
+    "section": "Industry and rivals",
+    "text": "Industry and rivals\nTax. Intuit puts the US market for do it yourself tax software at $5 billion a year and the market for help from a professional at $37 billion. TurboTax files 56% of self prepared e-filed returns and only 0.8% of those prepared by a professional. It has little left to win in the first market, so growth has to come from the second. That explains the push into expert help. One threat has faded for now: the government’s free filing tool, Direct File, was not offered in 2026.\nSmall business. The United States has 36.2 million small businesses, and most have no employees. Intuit has about 5.3 million US customers on its core online plans. There is room to grow, but many of the rest may be too small to want accounting software. I do not use Intuit’s estimate of a market above $300 billion, because it does not say how the figure was made.\n\n\n\n\n\n\n\n\n\n\nRival\nHow it competes\nThreat\nEvidence\n\n\n\n\nLow cost tax software\nPrice\nHigh\nManagement says it lost quality customers to it\n\n\nH&R Block\nOffices and online filing\nLow\nIts paid online returns fell from 3.8 to 3.6 million\n\n\nLocal accountants\nTrust and advice\nMedium\nThey hold most of the $37 billion Intuit wants\n\n\nGeneral AI tools\nFree or cheap answers\nRising\n90% of returns correct in one public test\n\n\nXero\nOnline accounting\nLow in the US\n455,000 US customers\n\n\nADP and Paychex\nPayroll and staff services\nMedium\nThey already serve many of the same firms\n\n\n\n\nThe threat ratings are my judgment. The evidence is sourced in this report."
+  },
+  {
+    "objectID": "Research/intuit/index.html#question-1-is-intuit-losing-its-competitive-advantage",
+    "href": "Research/intuit/index.html#question-1-is-intuit-losing-its-competitive-advantage",
+    "title": "Intuit: Competitive Advantage, Earnings Sustainability and Market-Implied Expectations",
+    "section": "Question 1: Is Intuit losing its competitive advantage?",
+    "text": "Question 1: Is Intuit losing its competitive advantage?\nIn do it yourself tax, yes, at the low end. In QuickBooks, not yet, but growth now depends on revenue per customer.\n\nTax\n\n\n\nTax returns that people prepare and file themselves, against TurboTax units. IRS counts run to mid April of each year and TurboTax units cover the fiscal year. Sources: IRS, Intuit.\n\n\nMore Americans prepare and e-file their own returns than in 2022, and fewer of them use TurboTax. Self prepared e-filing rose 1.7% in the 2026 season to 64.8 million returns. TurboTax units fell 2.3% to 39.0 million. H&R Block did worse. Its do it yourself volume was down 5.8% through April, and its paid online returns fell from 3.8 million in fiscal 2025 to 3.6 million in fiscal 2026. These customers are not moving to the other large brand. Management says where they went: “we lost quality DIY customers to lower-cost providers this year.” It adds: “Price is now the number one reason customers leave TurboTax.”\nThere is an important qualification. Part of the lost volume never paid. The number of TurboTax customers who pay nothing fell from more than 11 million in fiscal 2023 to about 7 million in fiscal 2026, so paying units rose from roughly 30 million to 32 million. But that growth has slowed. Intuit expected paying online units to rise about 2% in fiscal 2026, after about 6% the year before. Most of the growth came from more revenue per return.\n\n\n\nWhat drove growth. Units count all TurboTax returns, including free ones. QuickBooks uses average paid online customers and leaves out Mailchimp. Source: my calculations from Intuit data.\n\n\nThe upgrade to expert help has hidden this. More than half of TurboTax revenue now comes from products that include a human expert, and the number of customers using them rose 38% in fiscal 2026. This is a real strength. It also has a limit, because revenue per expert assisted return slipped from $224 to $221, and Intuit has cut prices for the coming season. Full service filing for simple returns is now $150, and management describes a new option where an expert checks and signs a prepared return as having a “disruptive price point”.\nGeneral AI tools are improving fast. TaxCalcBench, a public test run by the software company Column Tax, checks whether a model can compute an entire return without a single wrong line. The best score was 63% on the 2024 tax year set and is 90% on the newer, harder 2025 set. Computing a return is only part of the job. Someone still has to gather the forms, file, and answer for mistakes. But the calculation itself no longer protects TurboTax.\n\n\nQuickBooks\nThe evidence here points the other way. Management reports 83% retention for US QuickBooks Online and calls it very high. Online revenue grew 20% in the first quarter of fiscal 2027.\nWhat worries me is where growth comes from. Paid online customers grew 4% in fiscal 2026, down from 6% two years earlier. Revenue per customer grew 18%. Some of that is a healthier mix: accounts that spend more than $1,000 a year have grown 19% a year for three years, while those below $200 shrank 8% a year. Some of it is price. In August 2026 the monthly list price of QuickBooks Plus went from $115 to $140 and Advanced went from $275 to $340, increases of 22% and 24%, according to NerdWallet. Xero, a rival, now has 455,000 US customers. That is small beside Intuit, but it gives an unhappy customer somewhere to go.\nMy reading: QuickBooks still has pricing power, because customers have paid large increases and stayed. I cannot tell from public data how much more they will accept. Intuit does not publish the split between price and mix, and that is the most important number missing from this report."
+  },
+  {
+    "objectID": "Research/intuit/index.html#question-2-can-intuit-sustain-its-expected-profitability",
+    "href": "Research/intuit/index.html#question-2-can-intuit-sustain-its-expected-profitability",
+    "title": "Intuit: Competitive Advantage, Earnings Sustainability and Market-Implied Expectations",
+    "section": "Question 2: Can Intuit sustain its expected profitability?",
+    "text": "Question 2: Can Intuit sustain its expected profitability?\nFor fiscal 2027, probably. After that, I assume margins stop rising.\nFiscal 2027 guidance implies a margin of about 34.9%, up 2.8 points in one year. To test it, I split Intuit’s costs in two. Direct costs belong to a segment. Shared costs do not, and they include most product development, tax experts, customer support, corporate functions and stock compensation. Shared costs were $9.0 billion in fiscal 2026, larger than the operating profit.\nThey grew 11.9% in fiscal 2025 and 8.5% in fiscal 2026. For guidance to hold, they must barely grow at all in fiscal 2027. That sounds unlikely until you look at the last two quarters.\n\n\n\nGrowth in revenue and in shared costs, by quarter. Source: my calculations from Intuit’s quarterly fact sheet.\n\n\nIn May 2026 Intuit announced it would cut about 17% of its full time workforce, which press reports put at about 3,000 jobs. In the first quarter of fiscal 2027 shared costs rose only 1.1%. The rest of the year needs about the same.\nThe company’s record supports the target too. In seven comparable years since fiscal 2018, profit beat the midpoint of the first guidance every time, by 3.1% to 5.0%. That includes fiscal 2023, when revenue fell short.\n\n\n\nResults against the midpoint of the first guidance given each August. Fiscal 2021 had no guidance, and fiscal 2022 is left out because Mailchimp was bought after guidance was set. Source: Intuit results releases.\n\n\nTwo things keep me from assuming more.\nFirst, a job cut lowers costs once. It does not lower the growth rate for good. My base case lets shared costs start growing again, at about 6% in fiscal 2029, and holds the margin near 35% through 2031.\nSecond, reported cash flow flatters the business. Free cash flow was $8.6 billion in fiscal 2026. Take out $2.1 billion of stock compensation, a $1.3 billion benefit from deferred taxes and $0.3 billion lent to customers, and $5.0 billion is left. At today’s price that is a yield of 6.7%, not 11.6%.\n\n\n\nFree cash flow, before and after costs it leaves out. Source: my calculations from Intuit cash flow statements.\n\n\nOne early warning sign: the QuickBooks segment’s direct margin fell to 76.3% in the first quarter, from 78.7% a year earlier. If that continues, cost cuts elsewhere will have to do more of the work.\n\nReturn on capital\n\n\n\n\n\n\n\n\n\n\n\n\nCompany\nRevenue, $ billions\nGrowth\nMargin\nReturn on capital\nForward P/E\n\n\n\n\nIntuit\n21.4\n13.9%\n32.1%\n26%\n11.8x\n\n\nADP\n21.9\n6.7%\n26.8%\n64%\n24.7x\n\n\nPaychex\n6.5\n16.9%\n43.2%\n29%\n19.1x\n\n\nAdobe\n26.6\n12.1%\n37.1%\n63%\n7.3x\n\n\nSalesforce\n41.5\n9.6%\n25.7%\n15%\n10.3x\n\n\nH&R Block\n3.9\n4.9%\n24.9%\nnot meaningful\n8.1x\n\n\n\n\nFigures are for each company’s latest fiscal year. I measured profit, tax and capital the same way for all six. H&R Block has bought back so much stock that it has almost no equity left, so its return means little.\nIntuit earns a 26% return on capital, up from 17% two years ago and far above its 9.8% cost. Yet ADP and Adobe earn more than 60%. Purchases are what hold Intuit back. Goodwill and purchased intangibles make up 97% of its capital, so the software itself needs almost none. That is why I watch how Intuit spends its cash."
+  },
+  {
+    "objectID": "Research/intuit/index.html#governance-and-conduct",
+    "href": "Research/intuit/index.html#governance-and-conduct",
+    "title": "Intuit: Competitive Advantage, Earnings Sustainability and Market-Implied Expectations",
+    "section": "Governance and conduct",
+    "text": "Governance and conduct\nPower has moved toward the chief executive. Sasan Goodarzi became chairman as well in 2026. Ten of the twelve nominees for the board are independent, and there is a lead independent director. In January 2026, 93% of votes backed executive pay.\nReported pay did not fall with the shares. The chief executive’s reported pay was about $36.8 million in fiscal 2026, almost the same as the year before, while shareholders lost 59%. Most of it is stock. The SEC also requires a measure that follows the share price. On that measure pay was negative $36.4 million, so the executive did lose alongside shareholders.\nTrust in tax is a business issue. In 2022 Intuit paid $141 million to settle claims by state attorneys general that it steered people away from free filing. The Federal Trade Commission later ordered it to change its advertising. An appeals court threw out that order in March 2026 because the case belonged in a federal court. It did not decide whether the ads misled people, so the issue could return.\nA repeat of the 2022 payment would cost less than $1 a share. The larger risk is that customers who already leave over price also stop trusting the brand. The governance page has the details."
+  },
+  {
+    "objectID": "Research/intuit/index.html#question-3-what-expectations-justify-the-current-price",
+    "href": "Research/intuit/index.html#question-3-what-expectations-justify-the-current-price",
+    "title": "Intuit: Competitive Advantage, Earnings Sustainability and Market-Implied Expectations",
+    "section": "Question 3: What expectations justify the current price?",
+    "text": "Question 3: What expectations justify the current price?\nGrowth of about 3% a year until 2036, and none after that.\nA discounted cash flow model turns forecasts into a price. Run backwards, it turns a price into forecasts. I took fiscal 2027 as guided, held the margin flat, and asked how fast revenue would have to grow for the shares to be worth $278.\n\n\n\nGrowth the price implies, next to recent growth, guidance and my base case. The two blue bars differ in what happens after 2036.\n\n\nIf growth stops completely after 2036, the price needs 2.7% a year until then. If Intuit grows 3% a year forever after 2036, the price needs revenue to stay flat for nine years first. With no growth at all after fiscal 2027, the shares would be worth about $239. So 86% of the price is covered by a business that never grows again.\nThe same question can be asked in odds. Given my three cases, the price is fair only if the bear case has about a 61% chance. I give it 35%.\n\nThree cases\n\n\n\n\n\n\n\n\n\n\nBear\nBase\nBull\n\n\n\n\nValue per share\n$160\n$397\n$603\n\n\nAgainst the $278 price\n-42%\n+43%\n+117%\n\n\nMy probability\n35%\n45%\n20%\n\n\nQuickBooks segment growth, FY2027 to FY2031, a year\n0.4%\n8.6%\n12.9%\n\n\nTurboTax growth, FY2027 to FY2031, a year\n-7.3%\n2.5%\n5.9%\n\n\nAdjusted margin, FY2031\n22.8%\n35.2%\n41.7%\n\n\nLong run growth after FY2036\n1.5%\n3.0%\n3.5%\n\n\n\nThe bear case has TurboTax revenue 17% below its fiscal 2025 level by fiscal 2030. That is close to the scenario press reports attribute to Goldman Sachs, where 20% of filers move to AI. Goldman treats it as a base case. I add a stall in QuickBooks on top, which is why my bear value of $160 is well below its $276 target.\nThe base case is not generous. QuickBooks grows 10.9% a year from fiscal 2026 to 2029, near the bottom of management’s 10% to 15% goal. Consumer grows 3.0%, below its 4% to 8% goal. Margins do not expand after fiscal 2027.\n\n\n\nAdjusted operating margin after stock compensation: reported, then by case.\n\n\n\n\nA second method\nPricing each business separately gives a check that does not depend on my growth rates. At H&R Block’s multiple of 8.1 times forward earnings, Consumer is worth about $18 billion. The rest of the share price then values QuickBooks at 14.6 times after tax profit. ADP and Paychex, which sell payroll to similar customers, trade at 19 to 25 times. Salesforce and Adobe trade at 7 to 10 times. The market is pricing QuickBooks between a durable service and software that AI might replace. This method relies on how shared costs are divided, and Intuit does not disclose that.\n\n\nWhat moves the answer\n\n\n\nChange in base case value when one input changes.\n\n\nThe discount rate matters most, then QuickBooks revenue per customer. TurboTax units come seventh of nine. I use a discount rate of 9.8%. It would have to reach roughly 12% to 13% before the base case fell to today’s price."
+  },
+  {
+    "objectID": "Research/intuit/index.html#what-would-prove-me-wrong",
+    "href": "Research/intuit/index.html#what-would-prove-me-wrong",
+    "title": "Intuit: Competitive Advantage, Earnings Sustainability and Market-Implied Expectations",
+    "section": "What would prove me wrong",
+    "text": "What would prove me wrong\n\n\n\n\n\n\n\n\nBelief\nEvidence that would change my mind\nWhen\n\n\n\n\nQuickBooks has pricing power\nUS retention below 80%, or online customers shrinking\nSeptember 2027\n\n\nShared costs are under control\nGrowth above 5% in either of the next two quarters\nFebruary and May 2027\n\n\nTax is weakening slowly, not collapsing\nTurboTax units down more than 5% in the 2027 season\nMay 2027\n\n\nQuickBooks direct margin holds near 76%\nBelow 75% for two quarters in a row\nMay 2027\n\n\n\nI have put eight dated forecasts on record, with probabilities, before second quarter results in late February 2027. I will score them in public, including the ones I get wrong."
+  },
+  {
+    "objectID": "Research/intuit/index.html#main-risks-to-this-view",
+    "href": "Research/intuit/index.html#main-risks-to-this-view",
+    "title": "Intuit: Competitive Advantage, Earnings Sustainability and Market-Implied Expectations",
+    "section": "Main risks to this view",
+    "text": "Main risks to this view\n\n\n\nEffect on base value if one risk happens. Likelihood is my judgment. The dollar effect comes from the model.\n\n\nThe largest risk is not the most likely one. No single risk rated medium brings the base value down to the price. AI taking over bookkeeping would. Risks can also arrive together, and the bear case shows that. The risk table lists what each test assumes.\n\nQuickBooks customers may push back late. Accounting software is hard to leave, so the reaction to the August 2026 price increase may not show for a year.\nAI could reach bookkeeping as well as tax. Intuit lists general AI providers among its competitors. If a small firm can run its books through an assistant, revenue per customer is the number at risk.\nCapital allocation has been poor. Mailchimp lost about 70% of its purchase price in five years. My base case includes only small acquisitions, and a large one would change it.\n55% of base case business value comes from after 2036. No one can forecast that with confidence, and that is why I lead with what the price implies and not with the $397.\nCredit Karma is cyclical. It depends on lenders’ appetite and on interest rates. November’s cut showed how fast that can change.\n\nMy weighted value of $356 happens to match the average analyst target of $356 that StockAnalysis showed on December 4. I would not read that as confirmation. My weights are judgments, and small changes to them would break the match.\n\nThis is educational research, not investment advice. All figures are in US dollars. Fiscal years end July 31. “Adjusted” operating income leaves out amortization of acquired assets and restructuring but includes stock compensation. Every number is traced in the data appendix."
+  },
+  {
+    "objectID": "Research/intuit/methodology.html",
+    "href": "Research/intuit/methodology.html",
+    "title": "Method and limits",
+    "section": "",
+    "text": "Back to the report"
+  },
+  {
+    "objectID": "Research/intuit/methodology.html#order-of-work",
+    "href": "Research/intuit/methodology.html#order-of-work",
+    "title": "Method and limits",
+    "section": "Order of work",
+    "text": "Order of work\n\nCollected reported numbers from company filings and typed them into CSV files, each with a source.\nChecked that every statement adds up, and that segments and quarters add to the totals.\nSplit past growth into volume and revenue per unit.\nCompared each year’s first guidance with the result.\nBuilt the forecast from business drivers and linked it to three financial statements.\nValued the shares with a discounted cash flow, then ran it backwards to see what the price assumes.\nChecked the answer with a sum of the parts.\nRebuilt the valuation separately in Python, then a third time in a short script that shares no code with the first two. All three agree to the cent.\nRecorded dated forecasts before the next results."
+  },
+  {
+    "objectID": "Research/intuit/methodology.html#choices-that-matter",
+    "href": "Research/intuit/methodology.html#choices-that-matter",
+    "title": "Method and limits",
+    "section": "Choices that matter",
+    "text": "Choices that matter\n\nStock compensation is a cost\nIntuit paid employees $2.1 billion in shares in fiscal 2026. Adding that back would raise cash flow and hide a cost that shareholders bear through dilution. I subtract it everywhere in the valuation.\n\n\nShared costs\nSegment profit looks very high because Intuit leaves many costs out of it. In fiscal 2026 the three segments earned $15,840 million together, while the company earned $6,879 million after stock compensation. The $8,961 million difference is what I call shared costs. I forecast it with two parts: a fixed increase of 1.5% a year, plus 0.65% for every 1% of revenue growth. For past years this rule gives 11.6% in fiscal 2025 (actual 11.9%) and 10.5% in fiscal 2026 (actual 8.5%). Two years is a short test, so I also show what happens when costs do not adjust.\n\n\nDiscount rate\n\n\n\n\n\n\n\n\nInput\nValue\nWhere it comes from\n\n\n\n\nRisk free rate\n5.02%\nTen year Treasury yield\n\n\nIntuit’s own beta\n0.98\nStockAnalysis\n\n\nSoftware sector beta, adjusted for Intuit’s debt\n1.32\nDamodaran, January 2026\n\n\nBeta used\n1.15\nAverage of the two\n\n\nEquity risk premium\n4.62%\nDamodaran, December 1, 2026\n\n\nCost of equity\n10.3%\nCalculated\n\n\nCost of debt after tax\n4.1%\n5.5% coupon on 2036 notes, 25% tax\n\n\nEquity share of capital\n91.5%\nMarket value\n\n\nDiscount rate\n9.8%\nWeighted average\n\n\n\nIntuit’s own beta is 0.98. I do not think its risk is average. The shares fell on company news in 2026, which weakens the measured link to the market and pulls beta down. I average it with the software sector’s beta. Using Intuit’s own beta alone would lower the rate and raise the value.\n\n\nFree cash flow\nOperating income after stock compensation, less tax, less capital spending above depreciation, less small acquisitions, less growth in loans to customers. I set the tax rate at 27% for fiscal 2027, as guided, and 25% afterward. I give no credit for tax savings on amortization and assume working capital adds nothing.\n\n\nMailchimp\nThe agreed price is $3.68 billion in cash. Intuit will put $368 million of it into the buyer’s shares. I count the full amount and assume the sale closes and no tax is due, because Intuit paid far more than it is receiving. For simplicity, the sale is booked at the end of fiscal 2027, while Intuit expects early calendar 2027. I assume half of Mailchimp’s share of shared costs goes with it. If none does, base value falls by $12 a share.\n\n\nReverse DCF\n\n\n\n\n\n\n\n\n\n\nDiscount rate\n0% after 2036\n1% after 2036\n2% after 2036\n3% after 2036\n\n\n\n\n9.0%\n1.3%\n0.4%\n-0.7%\n-1.9%\n\n\n9.8%\n2.7%\n1.9%\n0.9%\n-0.2%\n\n\n10.5%\n3.9%\n3.1%\n2.2%\n1.2%\n\n\n\nYearly growth from fiscal 2028 to 2036 that gives a $278 value, for each discount rate and each growth rate after 2036. It starts from base case fiscal 2027 and holds the margin at 34.9%.\n\n\nComparing with rivals\nCompanies report profit in different ways, so I rebuilt it the same way for each: operating profit after stock compensation, before amortization of purchased assets and one time items, taxed at 25%. Capital is equity plus debt less cash and investments, averaged over the year. ADP does not show its purchased amortization separately, so its return is slightly understated. Paychex bought Paycor in April 2025, which lifts its growth.\n\n\nScenario probabilities\nThe 35%, 45% and 20% weights are judgments. No data set produced them. The report therefore also gives the bear probability that would make today’s price fair, so readers can use their own."
+  },
+  {
+    "objectID": "Research/intuit/methodology.html#base-case-assumptions",
+    "href": "Research/intuit/methodology.html#base-case-assumptions",
+    "title": "Method and limits",
+    "section": "Base case assumptions",
+    "text": "Base case assumptions\n\n\n\n\n\n\n\n\nBase case driver\nFY2027 to FY2031\nBasis\n\n\n\n\nQuickBooks Online customer growth\n3.5%, 3.0%, 3.0%, 3.0%, 3.0%\nFY24 to FY26 actual growth was 6%, 5% and 4%; the slowdown continues\n\n\nQuickBooks Online revenue per customer growth\n13.9%, 10.0%, 8.0%, 7.0%, 6.5%\nFY26 actual 18%; FY27 set so QuickBooks segment revenue lands at the top of guidance after a 15% first quarter; then slows\n\n\nQuickBooks Desktop growth\n2.0%, 0.0%, -1.0%, -2.0%, -3.0%\nFirst quarter FY27 was +2%; customers are migrating online\n\n\nTurboTax units growth\n-2.0%, -1.5%, -1.5%, -1.0%, -1.0%\nUS units fell 1.7%, 2.0% and 2.3% in FY24 to FY26\n\n\nTurboTax revenue per unit growth\n4.1%, 4.0%, 4.0%, 3.5%, 3.5%\n10% to 12% in FY24 to FY26; management is cutting entry prices, and FY27 guidance implies about 4%\n\n\nCredit Karma growth\n4.1%, 5.0%, 5.0%, 4.0%, 4.0%\nFY27 guidance after the November cut is 3% to 7%\n\n\nProTax growth\n2.0%, 2.0%, 2.0%, 2.0%, 2.0%\nFY27 guidance is about 2%\n\n\nQuickBooks segment direct margin\n76.0%, 75.5%, 75.5%, 75.5%, 75.5%\n77.0% in FY26, but 76.3% in Q1 FY27 against 78.7% a year earlier\n\n\nConsumer segment direct margin\n73.0%, 72.5%, 72.0%, 71.5%, 71.0%\n73.5% in FY26; lower entry prices and more expert help weigh on it\n\n\nShared cost growth, fixed part\n1.5%, 1.5%, 1.5%, 1.5%\nCost inflation that occurs even with flat revenue\n\n\nShared cost growth per point of revenue growth\n0.65, 0.65, 0.65, 0.65\nWith 1.5% fixed growth this gives 11.6% for FY25 (actual 11.9%) and 10.5% for FY26 (actual 8.5%)\n\n\nShared cost growth in FY2027\n0.5%\nQ1 FY27 shared costs rose 1.1% after the May 2026 job cuts; guidance requires close to flat\n\n\nMailchimp growth in FY2027\n-1.0%\nFY27 guidance midpoint\n\n\nMailchimp direct margin in FY2027\n55.0%\n47.5% in FY26 and 64.5% in Q1 FY27\n\n\nMailchimp shared cost that leaves with the sale\n50.0%\nShare of Mailchimp’s revenue-proportional shared cost that leaves with the sale; not disclosed\n\n\nLong run growth after FY2036\n3.0%\nBelow the 5.02% ten year Treasury yield"
+  },
+  {
+    "objectID": "Research/intuit/methodology.html#base-case-forecast",
+    "href": "Research/intuit/methodology.html#base-case-forecast",
+    "title": "Method and limits",
+    "section": "Base case forecast",
+    "text": "Base case forecast\n\n\n\n\n\n\n\n\n\n\n\n$ millions\nFY2027E\nFY2028E\nFY2029E\nFY2030E\nFY2031E\n\n\n\n\nQuickBooks Online ecosystem\n10,149\n11,526\n12,821\n14,130\n15,500\n\n\nQuickBooks Desktop ecosystem\n3,005\n3,005\n2,975\n2,915\n2,828\n\n\nTurboTax\n5,403\n5,535\n5,670\n5,810\n5,953\n\n\nCredit Karma\n2,749\n2,887\n3,031\n3,152\n3,278\n\n\nProTax\n660\n673\n687\n700\n714\n\n\nMailchimp\n1,259\n0\n0\n0\n0\n\n\nRevenue\n23,225\n23,625\n25,184\n26,708\n28,274\n\n\nDirect profit, QuickBooks\n9,997\n10,971\n11,926\n12,870\n13,838\n\n\nDirect profit, Consumer\n6,433\n6,594\n6,759\n6,908\n7,061\n\n\nDirect profit, Mailchimp\n693\n0\n0\n0\n0\n\n\nShared costs\n(9,006)\n(9,323)\n(9,863)\n(10,399)\n(10,951)\n\n\nAdjusted operating income\n8,116\n8,241\n8,822\n9,379\n9,948\n\n\nMargin\n34.9%\n34.9%\n35.0%\n35.1%\n35.2%"
+  },
+  {
+    "objectID": "Research/intuit/methodology.html#sum-of-the-parts",
+    "href": "Research/intuit/methodology.html#sum-of-the-parts",
+    "title": "Method and limits",
+    "section": "Sum of the parts",
+    "text": "Sum of the parts\n\n\n\nFY2027, $ millions\nQuickBooks\nConsumer\nMailchimp\n\n\n\n\nRevenue\n13,154\n8,812\n1,259\n\n\nDirect profit\n9,997\n6,433\n693\n\n\nShared cost, by revenue\n5,100\n3,417\n488\n\n\nProfit after shared cost\n4,896\n3,016\n204\n\n\nProfit after tax\n3,672\n2,262\n153\n\n\n\nSpreading shared costs by direct profit instead of revenue changes QuickBooks profit by about 3%. Multiples for Salesforce and Adobe are based on earnings before stock compensation, while mine are after it, so the comparison makes Intuit look more expensive than it is."
+  },
+  {
+    "objectID": "Research/intuit/methodology.html#what-i-could-not-verify",
+    "href": "Research/intuit/methodology.html#what-i-could-not-verify",
+    "title": "Method and limits",
+    "section": "What I could not verify",
+    "text": "What I could not verify\n\nPrice against mix in QuickBooks. Intuit does not publish it.\nTurboTax units for fiscal 2025. Intuit first reported 39.2 million and now shows 39.9 million. The two tables have different labels: “Season through July 31, 2025” and “Full Fiscal Year 2025.” A full fiscal year also takes in late returns filed from August to October. The newer series is higher by 0.6 to 0.9 million in every year from 2022 to 2025, which fits that reading. Intuit does not state the reason, so I treat it as likely and not confirmed. I use the full year series throughout.\nFree TurboTax customers. The company gives rounded figures such as “over 11 million,” and the fiscal 2026 number was an estimate made before the season ended. Paying units are approximate, so I quote Intuit’s own growth rates for paying online units in the report.\nThe gain or loss on Mailchimp. Intuit expects a gain but gives no amount that I found. The balance sheet forecast assumes none.\nQuickBooks list prices come from NerdWallet. Intuit’s own notice confirms the date, August 1, 2026, and that Essentials, Plus and Advanced changed while Simple Start did not. It gives the amounts only in a chart. Other websites give different earlier prices, and large customers may pay discounted rates.\nH&R Block’s 5.8% volume decline comes from press coverage of its slides. The part of its annual report I could read does not give that figure. It does show paid online returns falling from 3.8 to 3.6 million, and do it yourself revenue up only 0.2% while the average paid price rose 4.2%, which points the same way.\nQuickBooks retention. Intuit reports 83% for US QuickBooks Online but does not say how it is measured or whether it covers the largest plans. The trend will tell more than the level.\nMarket sizes and TurboTax’s 56% and 0.8% shares are Intuit’s own estimates for the 2025 tax year.\nThe Goldman Sachs scenario comes from press coverage. I have not read the original note.\nA $2 million difference remains between the lines and the total in fiscal 2024 operating cash flow."
+  },
+  {
+    "objectID": "Research/intuit/methodology.html#limits-of-the-method",
+    "href": "Research/intuit/methodology.html#limits-of-the-method",
+    "title": "Method and limits",
+    "section": "Limits of the method",
+    "text": "Limits of the method\n\nTurboTax units and IRS counts cover slightly different periods, and units include some returns prepared with help. The gap between them shows direction. It is not a precise market share.\nSeven years of guidance is a small sample from one management team in good conditions. Guidance also changed in fiscal 2027 to include stock compensation.\nThe three cases are not the full range of outcomes. Two or more things can go wrong together in ways I have not modeled.\nThe share price is from December 22, and some peer multiples are from October.\nI did not use machine learning or simulation. There are too few yearly observations to train anything, and random draws around my own assumptions would make them look more certain than they are."
+  },
+  {
+    "objectID": "Research/intuit/methodology.html#tools-and-assistance",
+    "href": "Research/intuit/methodology.html#tools-and-assistance",
+    "title": "Method and limits",
+    "section": "Tools and assistance",
+    "text": "Tools and assistance\nThe analysis uses Python and Excel, and the pages are made with Quarto. I used Claude, an AI assistant from Anthropic, to collect data, write code, build the workbook and draft text. I am responsible for the judgments and for any mistakes. For transparency: Anthropic has a commercial partnership with Intuit, and some AI products discussed here compete in the same field."
+  },
+  {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Investment Research",
     "section": "",
-    "text": "Research in progress\n\n\nHow do management’s historical financial guidance, actual business performance, and market-implied expectations compare?\n\n\n\n\nCollect historical management guidance from original company filings.\nCompare financial targets with realized results.\nEvaluate forecast accuracy and systematic bias.\nDevelop a fundamental valuation and reverse DCF model.\n\n\n\n\nThe dataset, methodology, financial models and final report will be published here as the research progresses."
+    "text": "Equity research report, December 2026\nThe market is arguing about TurboTax. The value sits in QuickBooks. The report includes a three statement model, a reverse DCF and eight dated forecasts."
+  },
+  {
+    "objectID": "research.html#intuit-competitive-advantage-earnings-sustainability-and-market-implied-expectations",
+    "href": "research.html#intuit-competitive-advantage-earnings-sustainability-and-market-implied-expectations",
+    "title": "Investment Research",
+    "section": "",
+    "text": "Equity research report, December 2026\nThe market is arguing about TurboTax. The value sits in QuickBooks. The report includes a three statement model, a reverse DCF and eight dated forecasts."
   },
   {
     "objectID": "research.html#management-guidance-and-market-expectations",
     "href": "research.html#management-guidance-and-market-expectations",
     "title": "Investment Research",
-    "section": "",
-    "text": "Research in progress\n\n\nHow do management’s historical financial guidance, actual business performance, and market-implied expectations compare?\n\n\n\n\nCollect historical management guidance from original company filings.\nCompare financial targets with realized results.\nEvaluate forecast accuracy and systematic bias.\nDevelop a fundamental valuation and reverse DCF model.\n\n\n\n\nThe dataset, methodology, financial models and final report will be published here as the research progresses."
-  },
-  {
-    "objectID": "notes.html",
-    "href": "notes.html",
-    "title": "Research Notes",
-    "section": "",
-    "text": "Short articles documenting findings and observations from my investment research.\nPublications forthcoming."
+    "section": "Management Guidance and Market Expectations",
+    "text": "Management Guidance and Market Expectations\nResearch in progress\n\nResearch Question\nHow do management’s historical financial guidance, actual business performance, and market-implied expectations compare?\n\n\nMethodology\n\nCollect historical management guidance from original company filings.\nCompare financial targets with realized results.\nEvaluate forecast accuracy and systematic bias.\nDevelop a fundamental valuation and reverse DCF model.\n\n\n\nResearch Materials\nThe dataset, methodology, financial models and final report will be published here as the research progresses."
   }
 ]
