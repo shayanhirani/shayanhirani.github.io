@@ -1,39 +1,39 @@
 {
   "about.qmd": {
-    "about.html": "34125af8"
+    "about.html": "af5a1a65"
   },
   "index.qmd": {
-    "index.html": "2252220b"
+    "index.html": "b3baa0a0"
   },
   "notes.qmd": {
-    "notes.html": "53a1b91d"
-  },
-  "research.qmd": {
-    "research.html": "830d8a75"
+    "notes.html": "55d0c0ea"
   },
   "Research/intuit/appendix.qmd": {
-    "appendix.html": "52e5671b"
+    "appendix.html": "844cbbe0"
   },
   "Research/intuit/forecast.qmd": {
-    "forecast.html": "a021b078"
-  },
-  "Research/intuit/index.qmd": {
-    "index.html": "0ed3ea2f"
-  },
-  "Research/intuit/log.qmd": {
-    "log.html": "9b8a9120"
-  },
-  "Research/intuit/methodology.qmd": {
-    "methodology.html": "6bc25486"
-  },
-  "Research/intuit/summary.qmd": {
-    "summary.html": "9f4eca2f",
-    "summary.typ": "a3056567"
-  },
-  "semiconductor-journal.qmd": {
-    "semiconductor-journal.html": "c23bdaba"
+    "forecast.html": "1db5a7bb"
   },
   "Research/intuit/governance.qmd": {
-    "governance.html": "a3663409"
+    "governance.html": "7db77580"
+  },
+  "Research/intuit/index.qmd": {
+    "index.html": "a614c7c3"
+  },
+  "Research/intuit/log.qmd": {
+    "log.html": "8517f1ff"
+  },
+  "Research/intuit/methodology.qmd": {
+    "methodology.html": "5df5ebba"
+  },
+  "Research/intuit/summary.qmd": {
+    "summary.html": "a8d7940e",
+    "summary.typ": "fc10d2da"
+  },
+  "research.qmd": {
+    "research.html": "03457b33"
+  },
+  "semiconductor-journal.qmd": {
+    "semiconductor-journal.html": "94bf4148"
   }
 }
