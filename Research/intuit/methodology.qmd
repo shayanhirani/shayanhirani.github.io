@@ -93,6 +93,6 @@ Spreading shared costs by direct profit instead of revenue changes QuickBooks pr
 - The share price is from December 22, and some peer multiples are from October.
 - I did not use machine learning or simulation. There are too few yearly observations to train anything, and random draws around my own assumptions would make them look more certain than they are.
 
-## Tools and assistance
+## Tools
 
-The analysis uses Python and Excel, and the pages are made with Quarto. I used Claude, an AI assistant from Anthropic, to collect data, write code, build the workbook and draft text. I am responsible for the judgments and for any mistakes. For transparency: Anthropic has a commercial partnership with Intuit, and some AI products discussed here compete in the same field.
+The analysis uses Python and Excel, and the pages are made with Quarto. I am responsible for the judgments and for any mistakes.

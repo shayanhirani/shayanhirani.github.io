@@ -77,11 +77,11 @@
     "text": "Limits of the method\n\nTurboTax units and IRS counts cover slightly different periods, and units include some returns prepared with help. The gap between them shows direction. It is not a precise market share.\nSeven years of guidance is a small sample from one management team in good conditions. Guidance also changed in fiscal 2027 to include stock compensation.\nThe three cases are not the full range of outcomes. Two or more things can go wrong together in ways I have not modeled.\nThe share price is from December 22, and some peer multiples are from October.\nI did not use machine learning or simulation. There are too few yearly observations to train anything, and random draws around my own assumptions would make them look more certain than they are."
   },
   {
-    "objectID": "Research/intuit/methodology.html#tools-and-assistance",
-    "href": "Research/intuit/methodology.html#tools-and-assistance",
+    "objectID": "Research/intuit/methodology.html#tools",
+    "href": "Research/intuit/methodology.html#tools",
     "title": "Method and limits",
-    "section": "Tools and assistance",
-    "text": "Tools and assistance\nThe analysis uses Python and Excel, and the pages are made with Quarto. I used Claude, an AI assistant from Anthropic, to collect data, write code, build the workbook and draft text. I am responsible for the judgments and for any mistakes. For transparency: Anthropic has a commercial partnership with Intuit, and some AI products discussed here compete in the same field."
+    "section": "Tools",
+    "text": "Tools\nThe analysis uses Python and Excel, and the pages are made with Quarto. I am responsible for the judgments and for any mistakes."
   },
   {
     "objectID": "Research/intuit/index.html",

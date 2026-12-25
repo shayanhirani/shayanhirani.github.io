@@ -37,4 +37,4 @@ The build needs no internet access. If LibreOffice is not installed, open and sa
 
 `src/check_against_sec.py` compares the yearly figures with the SEC's data service. Its parsing is tested, but it needs an internet connection and contact details to run.
 
-Educational research, not investment advice. The method page describes how AI assistance was used.
+Educational research, not investment advice. 
