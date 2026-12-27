@@ -72,6 +72,19 @@ def growth_split():
     save(fig, "growth_split")
 
 
+def quickbooks_growth():
+    g = an.quickbooks_growth()
+    rows = [("Other customers: more revenue from each", g["rest_rate"], BLUE), ("Mid-market customers", g["mid_market"], ORANGE),
+            ("Other customers: more of them", g["rest_customers"], SOFT)]
+    fig, ax = plt.subplots(figsize=(6.6, 2.1))
+    for i, (n, val, c) in enumerate(rows[::-1]):
+        ax.barh(i, val / 1000, height=0.45, color=c)
+        label(ax, val / 1000 + 0.015, i, f"${val / 1000:.1f} billion", ha="left", va="center")
+    ax.set_yticks(range(3), [r[0] for r in rows[::-1]], color=INK)
+    ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"${v:.1f}")); ax.grid(axis="y", visible=False); ax.set_xlim(0, 1.25)
+    save(fig, "quickbooks_growth")
+
+
 def tax_volume():
     irs = pd.read_csv(an.DATA / "irs_efile.csv").set_index("season").self_prepared_efiled
     tt = an.metric("TurboTax US units").loc[2022:]
@@ -196,7 +209,7 @@ def risk_map():
     save(fig, "risk_map")
 
 
-ALL = [which_business, growth_split, tax_volume, shared_costs, guidance, margins, implied_growth, tornado, cash_quality, risk_map]
+ALL = [quickbooks_growth, which_business, growth_split, tax_volume, shared_costs, guidance, margins, implied_growth, tornado, cash_quality, risk_map]
 
 if __name__ == "__main__":
     for f in ALL:

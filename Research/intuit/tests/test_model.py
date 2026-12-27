@@ -31,7 +31,7 @@ def test_excel_and_python_agree(book, scenario):
 
 
 def test_every_workbook_check_passes(book):
-    assert book["Summary"]["B6"].value == "OK"
+    assert book["Summary"]["B6"].value == "OK, 1 known gap"
 
 
 def test_no_formula_errors(book):

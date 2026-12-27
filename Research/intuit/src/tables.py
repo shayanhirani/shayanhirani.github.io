@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import pandas as pd
+from openpyxl import load_workbook
 
 import analysis as an
 from model import EXPLICIT, ROOT, SCENARIOS, cost_of_capital, load_inputs, run
@@ -53,9 +54,60 @@ def main():
         row("**Adjusted operating income**", "ebita", n0), row("Margin", "ebita_margin", p1),
     ], widths=[40, 12, 12, 12, 12, 12])
 
+    book = load_workbook(ROOT / "model" / "intuit_model.xlsx", data_only=True)["Income"]
+    eps = next([c.value for c in r[4:10]] for r in book.iter_rows() if r[0].value == "Diluted EPS ($)")
+    actual = dict(gbs=11592, consumer=8584, mailchimp=1272, revenue=21448, ebita=6879)
+    bn = lambda label, k: [label] + [f"{v / 1000:.1f}" for v in [actual[k], *b[k][:5]]]
+    growth = [v / u - 1 for u, v in zip([18831, actual["revenue"], *b["revenue"]], [actual["revenue"], *b["revenue"][:5]])]
+    md("forecast_short", ["$ billions", "FY2026A", *[f"FY{y}E" for y in EXPLICIT]], [
+        bn("QuickBooks and related services", "gbs"), bn("Consumer", "consumer"), bn("Mailchimp", "mailchimp"),
+        bn("**Revenue**", "revenue"), ["Growth"] + [p0(v) for v in growth],
+        bn("**Adjusted operating income**", "ebita"),
+        ["Margin"] + [p0(m) for m in [actual["ebita"] / actual["revenue"], *b["ebita_margin"][:5]]],
+        ["Earnings per share, $"] + ([f"{v:.1f}" for v in eps] if None not in eps else ["see workbook"] * 6),
+    ], widths=[40, 12, 12, 12, 12, 12, 12])
+
+    inc = pd.read_csv(an.DATA / "income_statement.csv").set_index("line").astype(float)
+    cash = an.cash_quality()
+    Y = ["FY2023", "FY2024", "FY2025", "FY2026"]
+    rev, adj = inc.loc["Total revenue", Y], inc.loc["Adjusted operating income including stock compensation", Y]
+    b1 = lambda label, s: [label] + [f"{v / 1000:.1f}" for v in s]
+    md("history", ["$ billions", *Y], [
+        b1("Revenue", rev), ["Growth"] + [p0(v) for v in [14368 / 12726 - 1, *rev.pct_change().dropna()]],
+        b1("Adjusted operating income", adj), ["Margin"] + [p1(v) for v in adj / rev],
+        b1("Net income", inc.loc["Net income", Y]), ["Earnings per share, $"] + [f"{v:.2f}" for v in inc.loc["Diluted EPS", Y]],
+        b1("Free cash flow, as usually reported", cash.loc[Y].iloc[:, 0]), b1("Free cash flow, after adjustments below", cash.loc[Y].iloc[:, -1]),
+    ], widths=[40, 12, 12, 12, 12])
+
+    keep = [0.80, 0.83, 0.86, 0.90]
+    md("customer_value", ["Annual retention", "Implied customer life", "Lifetime value", "Against 83%"], [
+        [p0(k), f"{1 / (1 - k):.0f} years", f"${round(an.customer_value(k), -2):,.0f}", "" if k == 0.83 else f"{an.customer_value(k) / an.customer_value(0.83) - 1:+.0%}"] for k in keep])
+
+    r = res["base"]
+    reinvest = [b["acquisitions"][i] + b["capex"][i] - b["depreciation"][i] + b["loan_growth"][i] for i in range(10)]
+    md("cash_to_value", ["Fiscal year", "Adjusted operating income", "Tax", "Reinvestment", "Free cash flow", "Discount factor", "Present value"], [
+        [str(y), n0(b["ebita"][i]), n0(-b["tax"][i]), n0(-reinvest[i]), n0(b["fcf"][i]), f"{b['pv'][i] / b['fcf'][i]:.3f}", n0(b["pv"][i])]
+        for i, y in enumerate(r.years)])
+    md("value_per_share", ["Step", "$ millions"], [
+        ["Present value of free cash flow, fiscal 2027 to 2036", n0(r.pv_flows)],
+        ["Present value of terminal value, 3% growth", n0(r.pv_terminal)],
+        ["**Enterprise value**", n0(r.enterprise)],
+        ["Plus cash and investments", n0(x["cash_and_investments"])], ["Less debt", n0(-x["debt"])],
+        ["Plus Mailchimp sale proceeds", n0(x["mailchimp_proceeds"])], ["**Equity value**", n0(r.equity)],
+        ["Diluted shares, millions", f"{x['diluted_shares']:,.1f}"], ["**Value per share**", f"${r.per_share:.2f}"]])
+
     t = an.implied_growth_table()
     md("implied_growth", ["Discount rate", *[f"{p0(c)} after 2036" for c in t.columns]],
        [[p1(w)] + [p1(v) for v in r] for w, r in zip(t.index, t.values)], "r" * 5)
+
+    t = an.implied_growth_by_margin()
+    names = ["34.9%, my base case", "32.1%, earned in fiscal 2026", "30%", "25%"]
+    assert p1(t.index[0]) == "34.9%" and p1(t.index[1]) == "32.1%"
+    md("implied_margin", ["Margin after fiscal 2027", *[f"Then {p0(c)} a year" if c else "Then no growth" for c in t.columns]],
+       [[n] + [p1(v) for v in r] for n, r in zip(names, t.values)])
+
+    md("weights", ["Bear", "Base", "Bull", "Weighted value", "Against the price"],
+       [[p0(a), p0(b), p0(c), usd(v), f"{v / price - 1:+.0%}"] for a, b, c, v in an.other_weights()], "r" * 5)
 
     g = an.guidance_record()
     md("guidance", ["Year", "Revenue guided", "Actual", "Gap to midpoint", "Profit guided", "Actual", "Gap to midpoint"], [
@@ -94,7 +146,7 @@ def main():
     pa = an.parts()
     md("parts", ["FY2027, $ millions", *pa.index], [
         [label] + [n0(v) for v in pa[k]] for label, k in
-        [("Revenue", "revenue"), ("Direct profit", "direct"), ("Shared cost, by revenue", "shared"), ("Profit after shared cost", "profit"), ("Profit after tax", "after_tax")]])
+        [("Revenue", "revenue"), ("Direct profit", "direct"), ("Shared cost, by revenue", "shared"), ("Profit after shared cost", "profit"), ("Profit after tax", "after_tax"), ("Earnings after net interest", "earnings")]])
 
     r = an.rivals()
     md("rivals", ["Company", "Revenue, $ billions", "Growth", "Margin", "Return on capital", "Forward P/E"], [

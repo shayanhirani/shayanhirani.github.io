@@ -13,7 +13,7 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter as col
 from openpyxl.worksheet.datavalidation import DataValidation
 
-from analysis import PROBABILITY, implied_growth, one_business_fails, tornado
+from analysis import FY2026_MARGIN, PROBABILITY, WEIGHTS, implied_growth, one_business_fails, tornado
 from model import EXPLICIT, ROOT, SCENARIOS, YEARS, cost_of_capital, load_inputs
 
 DATA = ROOT / "data"
@@ -519,7 +519,7 @@ statement("Balance", "Balance sheet, July 31", "Forecast balances link to the ca
 statement("Cash", "Cash flow statement", "The last block ties the statements to the cash flow used in the valuation.", cash_plan)
 
 # ---------------------------------------------------------------- Sensitivity
-ws = sheet("Sensitivity", "What moves the base case value", "The first table is live. The second is produced by analysis.py and pasted, because each row needs a full rerun of the model.",
+ws = sheet("Sensitivity", "What moves the base case value", "The first table is live. The other two are snapshots: they do not change when you change an input.",
            {"A": 56, **{c: 13 for c in "BCDEFGH"}})
 section(ws, 4, "Value per share: discount rate against long run growth", 8)
 put(ws, "A5", "Discount rate, down. Growth after FY2036, across", bold=True)
@@ -537,7 +537,7 @@ for i, dw in enumerate([-0.015, -0.01, 0, 0.01, 0.02]):
         put(ws, f"{c}{R}", f"=(SUMPRODUCT({B('flow')}/(1+$A{R})^{B('t')})+{f37}/($A{R}-{c}$5)/(1+$A{R})^Base!$L${E['t']}"
             f"+{I['cash_and_investments']}-{I['debt']}+{I['mailchimp_proceeds']})/{I['diluted_shares']}", '$#,##0')
 put(ws, "A11", "Growth from FY2032 to FY2036 still fades to 3%. Only the rate after FY2036 changes here.")
-section(ws, 13, "Value per share when one input changes", 8)
+section(ws, 13, "SNAPSHOT from Python, December 24, 2026 base case: value per share when one input changes", 8)
 header(ws, 14, ["Input and size of change", "Lower value", "Higher value", "Range"])
 for i, t in tornado().iterrows():
     R = 15 + i
@@ -547,7 +547,7 @@ for i, t in tornado().iterrows():
     put(ws, f"D{R}", f"=C{R}-B{R}", '$#,##0')
 
 R += 2
-section(ws, R, "Value per share when only one business follows the bear case (from analysis.py)", 8)
+section(ws, R, "SNAPSHOT from Python, December 24, 2026 base case: only one business follows the bear case", 8)
 header(ws, R + 1, ["Business that goes wrong", "Costs adjust", "Costs do not"])
 soft_case, hard_case = one_business_fails(), one_business_fails(costs_adjust=False)
 for i, k in enumerate(soft_case):
@@ -589,6 +589,24 @@ for w, tg, g in cases:
     R += 1
 RDCF_LAST, RDCF_NOG = 23, R - 1
 put(ws, f"A{R + 1}", "The growth rates in column C were found by search in analysis.py. Columns D to P check them with live formulas.")
+section(ws, R + 3, "The same question at other margins, at the base discount rate", 16)
+header(ws, R + 4, ["Margin after FY2027", "Growth after FY2036", "Yearly growth FY2028 to FY2036 that gives the price", "FY2027"] +
+       [f"FY{y}" for y in YEARS[1:]] + ["Later years", "Value per share", "Less price"])
+R = RDCF_M1 = R + 5
+for m in (None, FY2026_MARGIN, 0.30, 0.25):
+    for tg in (0.0, 0.02, 0.03):
+        put(ws, f"A{R}", "=$F$6" if m is None else "=Base!$B$%d" % E["mar"] if m == FY2026_MARGIN else m, PCT)
+        put(ws, f"B{R}", tg, PCT)
+        put(ws, f"C{R}", implied_growth(w0, tg, m), "0.00%")
+        cash = f"($A{R}*(1-{I['tax_rate']})+{I['depreciation_pct']}-{I['capex_pct']}-{I['acquisitions_pct']})"
+        put(ws, f"D{R}", f"=$F$8/(1+{I['wacc']})^{I['stub_midpoint_years']}", USD)
+        for i in range(1, 10):
+            put(ws, f"{col(4 + i)}{R}", f"=($F$5*(1+$C{R})^{i}*{cash}-$F$7*$C{R}*(1+$C{R})^{i - 1})/(1+{I['wacc']})^({I['fy28_midpoint_years']}+{i - 1})", USD)
+        put(ws, f"N{R}", f"=($F$5*(1+$C{R})^9*(1+$B{R})*{cash}-$F$7*(1+$C{R})^9*$B{R})/({I['wacc']}-$B{R})/(1+{I['wacc']})^({I['fy28_midpoint_years']}+8)", USD)
+        put(ws, f"O{R}", f"=(SUM(D{R}:N{R})+{I['cash_and_investments']}-{I['debt']}+{I['mailchimp_proceeds']})/{I['diluted_shares']}", PX, bold=True)
+        put(ws, f"P{R}", f"=O{R}-{I['price']}", DEC)
+        R += 1
+RDCF_M2 = R - 1
 
 # ----------------------------------------------------------------------- SOTP
 ws = sheet("Parts", "Sum of the parts", "Intuit does not assign shared costs to segments. This sheet spreads them two ways, so the profit by business is an estimate.",
@@ -612,6 +630,11 @@ for c in "BCD":
 for q in range(7, 12):
     put(ws, f"E{q}", f"=SUM(B{q}:D{q})", USD, bold=q in (9, 11))
 put(ws, "G8", "Total ties to adjusted operating income on the Base sheet")
+put(ws, "A12", "Earnings: after tax and net interest", bold=True)
+put(ws, "E12", f"=E9-({si1('interest_rate_debt')}*{I['debt']}-{si1('interest_rate_cash')}*{I['cash_and_investments']})*(1-{I['tax_rate']})", USD, bold=True)
+for c in "BCD":
+    put(ws, f"{c}12", f"=$E$12*{c}9/$E$9", USD, bold=True)
+put(ws, "G12", "Price to earnings multiples belong on this line, because they are paid by shareholders after interest")
 section(ws, 13, "Price to forward earnings of comparable companies", 7)
 header(ws, 14, ["Company", "Forward P/E", "Date", "Group", "", "", "Source"])
 peers = rows("peers.csv")
@@ -629,17 +652,17 @@ views = [("Both businesses priced as threatened", f"={soft}", f"={hrb}", "QuickB
 for i, (label, a1, a2, note) in enumerate(views):
     R = q + 2 + i
     put(ws, f"A{R}", label); put(ws, f"B{R}", a1, MULT); put(ws, f"C{R}", a2, MULT)
-    put(ws, f"D{R}", f"=B{R}*$B$9", USD); put(ws, f"E{R}", f"=C{R}*$C$9", USD)
-    put(ws, f"F{R}", f"=(D{R}+E{R}+{I['cash_and_investments']}-{I['debt']}+{I['mailchimp_proceeds']})/{I['diluted_shares']}", PX, bold=True)
+    put(ws, f"D{R}", f"=B{R}*$B$12", USD); put(ws, f"E{R}", f"=C{R}*$C$12", USD)
+    put(ws, f"F{R}", f"=(D{R}+E{R}+{I['mailchimp_proceeds']})/{I['diluted_shares']}", PX, bold=True)
     put(ws, f"G{R}", note)
 R = q + 4
 put(ws, f"A{R}", "QuickBooks multiple the share price implies")
-put(ws, f"C{R}", f"={hrb}", MULT); put(ws, f"E{R}", f"=C{R}*$C$9", USD); put(ws, f"F{R}", f"={I['price']}", PX)
-put(ws, f"D{R}", f"={I['price']}*{I['diluted_shares']}+{I['debt']}-{I['cash_and_investments']}-{I['mailchimp_proceeds']}-E{R}", USD)
-put(ws, f"B{R}", f"=D{R}/$B$9", MULT, bold=True)
+put(ws, f"C{R}", f"={hrb}", MULT); put(ws, f"E{R}", f"=C{R}*$C$12", USD); put(ws, f"F{R}", f"={I['price']}", PX)
+put(ws, f"D{R}", f"={I['price']}*{I['diluted_shares']}-{I['mailchimp_proceeds']}-E{R}", USD)
+put(ws, f"B{R}", f"=D{R}/$B$12", MULT, bold=True)
 put(ws, f"G{R}", "With tax and Credit Karma at the H&R Block multiple")
 PARTS = q + 2
-put(ws, f"A{R + 2}", "The multiples are price to earnings, applied to profit after tax before interest. Net debt is small, so the difference is minor. Peer dates run from October to December 2026.")
+put(ws, f"A{R + 2}", "Price to earnings multiples give the value of the shares directly, so debt is not taken off again. Peer earnings leave out stock compensation and mine count it. Peer dates run from October to December 2026.")
 
 # --------------------------------------------------------------------- Rivals
 ws = sheet("Rivals", "Growth, margin and return on capital", "$ millions. Profit counts stock compensation as a cost and leaves out purchased amortization and one time items. Capital is equity plus debt less cash.",
@@ -758,7 +781,7 @@ for i, d in enumerate(rows("income_statement.csv")):
             put(ws, f"{c}{5 + i}", v, DEC if d["line"] == "Diluted EPS" else USD)
 
 # ----------------------------------------------------------------------- Checks
-ws = sheet("Checks", "Model checks", "Every line should read OK.", {"A": 78, "B": 16, "C": 10})
+ws = sheet("Checks", "Model checks", "Every line should read OK. A known gap in the filing itself is shown as KNOWN GAP.", {"A": 92, "B": 16, "C": 18})
 header(ws, 4, ["Test", "Difference", "Result"])
 Bc = lambda k, c="C": f"Base!{c}{E[k]}"
 tests = [
@@ -773,15 +796,16 @@ tests = [
     ("Base FY2027 profit is inside guidance of 8,063 to 8,145", f"=IF(AND({Bc('ebita')}>=8063,{Bc('ebita')}<=8145),0,1)", 0.5),
     ("Sensitivity table centre equals the base case", f"=Sensitivity!D8-Base!B{E['v_ps']}", 0.01),
     ("Reverse DCF growth rates return the share price", f"=SUMPRODUCT(ABS('Reverse DCF'!P12:P{RDCF_LAST}))", 0.05),
+    ("The same at other margins", f"=SUMPRODUCT(ABS('Reverse DCF'!P{RDCF_M1}:P{RDCF_M2}))", 0.05),
     ("Parts add to base case profit", f"=Parts!E8-{Bc('ebita')}", 0.5),
-    ("FY2024 cash flow lines against the reported total (filing lines differ by 2)", f"=ABS(Cash!C{S['Cash']['cfo']}-SUM(Cash!C{S['Cash']['ni']}:C{S['Cash']['wc']}))-2", 0.5),
+    ("FY2024 cash flow lines against the reported total. The lines in the filing do not add up, by $2 million", f"=Cash!C{S['Cash']['cfo']}-SUM(Cash!C{S['Cash']['ni']}:C{S['Cash']['wc']})", None),
 ]
 for i, (t, f, tol) in enumerate(tests):
     R = 5 + i
-    put(ws, f"A{R}", t); put(ws, f"B{R}", f, DEC); put(ws, f"C{R}", f'=IF(ABS(B{R})<={tol},"OK","CHECK")', bold=True)
+    put(ws, f"A{R}", t); put(ws, f"B{R}", f, DEC); put(ws, f"C{R}", f'=IF(ABS(B{R})<={tol},"OK","CHECK")' if tol else f'=IF(ABS(ABS(B{R})-2)<=0.5,"KNOWN GAP","CHECK")', bold=True)
 last = 4 + len(tests)
 put(ws, f"A{last + 2}", "All tests", bold=True)
-put(ws, f"C{last + 2}", f'=IF(COUNTIF(C5:C{last},"OK")={len(tests)},"OK","CHECK")', bold=True)
+put(ws, f"C{last + 2}", f'=IF(AND(COUNTIF(C5:C{last},"OK")={len(tests) - 1},COUNTIF(C5:C{last},"KNOWN GAP")=1),"OK, 1 known gap","CHECK")', bold=True)
 ALL = f"Checks!C{last + 2}"
 
 # --------------------------------------------------------------------- Sources
@@ -834,6 +858,14 @@ info = [
 ]
 for i, (a1, f, fmt, note) in enumerate(info):
     put(ws, f"A{19 + i}", a1); put(ws, f"B{19 + i}", f, fmt, bold=True); put(ws, f"C{19 + i}", note)
+section(ws, 33, "Weighted value with other probabilities", 6)
+header(ws, 34, ["", "Bear", "Base", "Bull", "Weighted", "Against price"])
+for i, p in enumerate(WEIGHTS):
+    R = 35 + i
+    put(ws, f"A{R}", "My weights" if i == 0 else f"Alternative {i}")
+    for c, v in zip("BCD", p):
+        put(ws, f"{c}{R}", f"={c}11" if i == 0 else v, "0%")
+    put(ws, f"E{R}", f"=SUMPRODUCT($B$9:$D$9,B{R}:D{R})", '$#,##0', bold=True); put(ws, f"F{R}", f"=E{R}/{I['price']}-1", PCT)
 section(ws, 27, "How to read this workbook", 6)
 for i, t in enumerate([
     "Blue numbers are typed in. Black numbers are formulas. Green numbers come from another sheet. Yellow cells are judgments you can change.",

@@ -1,5 +1,5 @@
 ---
-title: "Data and sources"
+title: "Data and calculations"
 author: "Shayan Hirani"
 date: 2026-12-24
 toc: true
@@ -7,29 +7,67 @@ toc: true
 
 [Back to the report](index.qmd)
 
+## Check the numbers
+
+- The [Excel model](model/intuit_model.xlsx) has live formulas. Change a yellow cell and the value updates.
+- The data files are listed [below](#data-files), each with its source.
+- The [Python code and tests](https://github.com/shayanhirani/shayanhirani.github.io/tree/main/Research/intuit) are on GitHub. `src/model.py` holds the valuation, and `python run_all.py` rebuilds everything.
+
+## From the forecast to the value per share
+
+The table shows the base case in $ millions, by fiscal year.
+
+::: {style="overflow-x: auto;"}
+
+{{< include tables/_cash_to_value.md >}}
+
+:::
+
+Reinvestment is capital spending above depreciation, small acquisitions and growth in customer loans. Fiscal 2027 cash flow covers only the nine months left after October 31, 2026, so it is smaller than profit less tax and reinvestment. The discount factor uses a 9.8% WACC and assumes cash arrives around the middle of each period.
+
+::: {style="overflow-x: auto;"}
+
+{{< include tables/_value_per_share.md >}}
+
+:::
+
 ## Growth split
 
+::: {style="overflow-x: auto;"}
+
 {{< include tables/_growth_split.md >}}
+
+:::
 
 Volume growth and revenue per unit growth multiply together, so they do not add exactly to revenue growth.
 
 ## Guidance record
 
+::: {style="overflow-x: auto;"}
+
 {{< include tables/_guidance.md >}}
 
-$ millions. First guidance of each year. Profit is operating income before stock compensation, the measure Intuit guided to in those years. \*Fiscal 2022 is not comparable because Mailchimp was bought after guidance was given. No guidance was issued for fiscal 2021.
+:::
+
+Figures are in $ millions and use the first guidance of each year. Profit is operating income before stock compensation, the measure Intuit guided to in those years. \*Fiscal 2022 is not comparable because Mailchimp was bought after guidance was given. No guidance was issued for fiscal 2021.
 
 ## Cash earnings
 
+::: {style="overflow-x: auto;"}
+
 {{< include tables/_cash_quality.md >}}
 
+:::
+
 ## Data files
+
+::: {style="overflow-x: auto;"}
 
 | File | Contents |
 | :--- | :--- |
 | [income_statement.csv](data/income_statement.csv), [balance_sheet.csv](data/balance_sheet.csv), [cash_flow.csv](data/cash_flow.csv) | Four years as reported, with some cash flow lines grouped |
 | [segments_annual.csv](data/segments_annual.csv), [segments_quarterly.csv](data/segments_quarterly.csv), [revenue_lines.csv](data/revenue_lines.csv) | Revenue and profit by business, restated by Intuit in November 2026 |
-| [operating_metrics.csv](data/operating_metrics.csv) | Customers, units and revenue per customer |
+| [operating_metrics.csv](data/operating_metrics.csv), [quickbooks_economics.csv](data/quickbooks_economics.csv) | Customers, units and revenue per customer |
 | [irs_efile.csv](data/irs_efile.csv) | IRS counts of self prepared e-filed returns |
 | [guidance_history.csv](data/guidance_history.csv), [guidance_fy2027.csv](data/guidance_fy2027.csv) | Guidance and results |
 | [competitors.csv](data/competitors.csv), [peers.csv](data/peers.csv), [qbo_prices.csv](data/qbo_prices.csv), [ai_benchmark.csv](data/ai_benchmark.csv) | Rivals, valuation multiples, prices and the AI tax test |
@@ -38,8 +76,14 @@ $ millions. First guidance of each year. Profit is operating income before stock
 | [forecasts.csv](data/forecasts.csv) | Dated forecasts |
 | [sources.csv](data/sources.csv) | Full source list |
 
+:::
+
 ## Sources
 
-All pages were read on December 23 and 24, 2026, some of them as saved copies from earlier dates.
+Pages were read on December 23 and 24, 2026, and on December 27 for the added QuickBooks analysis. Some were saved copies from earlier dates.
+
+::: {style="overflow-x: auto;"}
 
 {{< include tables/_sources.md >}}
+
+:::

@@ -1,0 +1,12 @@
+metric,unit,FY2024,FY2025,FY2026,source_id,note
+Mid-market customers,thousands,,349,449,investor_day,"QuickBooks Advanced and Intuit Enterprise Suite, year end. FY2025 from slide 69 of the fiscal 2026 deck (investor_day_fy26), FY2026 from slide 86 of the fiscal 2027 deck"
+Mid-market customer growth,fraction,,0.23,0.28,investor_day,FY2025 growth is used to work back to FY2024 customers
+Mid-market revenue,USD m,,,1600,investor_day,"Slide 86, rounded by Intuit to $1.6 billion, including services"
+Mid-market revenue growth,fraction,,0.40,0.39,investor_day,"Slide 69 (investor_day_fy26) and slide 86"
+US retention,fraction,0.82,0.83,0.83,investor_day,"FY2025 was shown as 83%, up 1 point. Intuit does not define the measure on the slide"
+US core paid customers,millions,,,5.3,investor_day,"Slide 73, excludes Advanced and Enterprise Suite"
+US core paid customer growth,fraction,,,0.04,investor_day,Slide 73
+US payments penetration,fraction,,0.14,0.15,investor_day,"Slide 83, up 1 point"
+Customers with an accountant,fraction,,,0.65,investor_day,"Slide 65 says over 65%"
+Online money revenue,USD m,,,1800,investor_day,"Slide 78, rounded by Intuit, up 31%"
+Online workforce revenue,USD m,,,1800,investor_day,"Slide 78, rounded by Intuit, up 17%"

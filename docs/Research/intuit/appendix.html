@@ -9,7 +9,7 @@
 <meta name="author" content="Shayan Hirani">
 <meta name="dcterms.date" content="2026-12-24">
 
-<title>Data and sources – Shayan Hirani</title>
+<title>Data and calculations – Shayan Hirani</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -131,7 +131,9 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#growth-split" id="toc-growth-split" class="nav-link active" data-scroll-target="#growth-split">Growth split</a></li>
+  <li><a href="#check-the-numbers" id="toc-check-the-numbers" class="nav-link active" data-scroll-target="#check-the-numbers">Check the numbers</a></li>
+  <li><a href="#from-the-forecast-to-the-value-per-share" id="toc-from-the-forecast-to-the-value-per-share" class="nav-link" data-scroll-target="#from-the-forecast-to-the-value-per-share">From the forecast to the value per share</a></li>
+  <li><a href="#growth-split" id="toc-growth-split" class="nav-link" data-scroll-target="#growth-split">Growth split</a></li>
   <li><a href="#guidance-record" id="toc-guidance-record" class="nav-link" data-scroll-target="#guidance-record">Guidance record</a></li>
   <li><a href="#cash-earnings" id="toc-cash-earnings" class="nav-link" data-scroll-target="#cash-earnings">Cash earnings</a></li>
   <li><a href="#data-files" id="toc-data-files" class="nav-link" data-scroll-target="#data-files">Data files</a></li>
@@ -144,7 +146,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Data and sources</h1>
+<h1 class="title">Data and calculations</h1>
 </div>
 
 
@@ -174,8 +176,186 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../Research/intuit/index.html">Back to the report</a></p>
+<section id="check-the-numbers" class="level2">
+<h2 class="anchored" data-anchor-id="check-the-numbers">Check the numbers</h2>
+<ul>
+<li>The <a href="model/intuit_model.xlsx">Excel model</a> has live formulas. Change a yellow cell and the value updates.</li>
+<li>The data files are listed <a href="#data-files">below</a>, each with its source.</li>
+<li>The <a href="https://github.com/shayanhirani/shayanhirani.github.io/tree/main/Research/intuit">Python code and tests</a> are on GitHub. <code>src/model.py</code> holds the valuation, and <code>python run_all.py</code> rebuilds everything.</li>
+</ul>
+</section>
+<section id="from-the-forecast-to-the-value-per-share" class="level2">
+<h2 class="anchored" data-anchor-id="from-the-forecast-to-the-value-per-share">From the forecast to the value per share</h2>
+<p>The table shows the base case in $ millions, by fiscal year.</p>
+<div style="overflow-x: auto;">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Fiscal year</th>
+<th style="text-align: right;">Adjusted operating income</th>
+<th style="text-align: right;">Tax</th>
+<th style="text-align: right;">Reinvestment</th>
+<th style="text-align: right;">Free cash flow</th>
+<th style="text-align: right;">Discount factor</th>
+<th style="text-align: right;">Present value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">2027</td>
+<td style="text-align: right;">8,116</td>
+<td style="text-align: right;">(2,191)</td>
+<td style="text-align: right;">(349)</td>
+<td style="text-align: right;">4,939</td>
+<td style="text-align: right;">0.977</td>
+<td style="text-align: right;">4,825</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2028</td>
+<td style="text-align: right;">8,241</td>
+<td style="text-align: right;">(2,060)</td>
+<td style="text-align: right;">(328)</td>
+<td style="text-align: right;">5,853</td>
+<td style="text-align: right;">0.902</td>
+<td style="text-align: right;">5,281</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2029</td>
+<td style="text-align: right;">8,822</td>
+<td style="text-align: right;">(2,206)</td>
+<td style="text-align: right;">(324)</td>
+<td style="text-align: right;">6,293</td>
+<td style="text-align: right;">0.822</td>
+<td style="text-align: right;">5,171</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2030</td>
+<td style="text-align: right;">9,379</td>
+<td style="text-align: right;">(2,345)</td>
+<td style="text-align: right;">(332)</td>
+<td style="text-align: right;">6,702</td>
+<td style="text-align: right;">0.748</td>
+<td style="text-align: right;">5,017</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2031</td>
+<td style="text-align: right;">9,948</td>
+<td style="text-align: right;">(2,487)</td>
+<td style="text-align: right;">(346)</td>
+<td style="text-align: right;">7,115</td>
+<td style="text-align: right;">0.682</td>
+<td style="text-align: right;">4,850</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2032</td>
+<td style="text-align: right;">10,520</td>
+<td style="text-align: right;">(2,630)</td>
+<td style="text-align: right;">(347)</td>
+<td style="text-align: right;">7,543</td>
+<td style="text-align: right;">0.621</td>
+<td style="text-align: right;">4,683</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2033</td>
+<td style="text-align: right;">11,042</td>
+<td style="text-align: right;">(2,760)</td>
+<td style="text-align: right;">(344)</td>
+<td style="text-align: right;">7,937</td>
+<td style="text-align: right;">0.565</td>
+<td style="text-align: right;">4,488</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2034</td>
+<td style="text-align: right;">11,509</td>
+<td style="text-align: right;">(2,877)</td>
+<td style="text-align: right;">(337)</td>
+<td style="text-align: right;">8,294</td>
+<td style="text-align: right;">0.515</td>
+<td style="text-align: right;">4,272</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2035</td>
+<td style="text-align: right;">11,920</td>
+<td style="text-align: right;">(2,980)</td>
+<td style="text-align: right;">(326)</td>
+<td style="text-align: right;">8,614</td>
+<td style="text-align: right;">0.469</td>
+<td style="text-align: right;">4,040</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2036</td>
+<td style="text-align: right;">12,277</td>
+<td style="text-align: right;">(3,069)</td>
+<td style="text-align: right;">(311)</td>
+<td style="text-align: right;">8,897</td>
+<td style="text-align: right;">0.427</td>
+<td style="text-align: right;">3,801</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Reinvestment is capital spending above depreciation, small acquisitions and growth in customer loans. Fiscal 2027 cash flow covers only the nine months left after October 31, 2026, so it is smaller than profit less tax and reinvestment. The discount factor uses a 9.8% WACC and assumes cash arrives around the middle of each period.</p>
+<div style="overflow-x: auto;">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Step</th>
+<th style="text-align: right;">$ millions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Present value of free cash flow, fiscal 2027 to 2036</td>
+<td style="text-align: right;">46,429</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Present value of terminal value, 3% growth</td>
+<td style="text-align: right;">57,606</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Enterprise value</strong></td>
+<td style="text-align: right;">104,034</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Plus cash and investments</td>
+<td style="text-align: right;">5,692</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Less debt</td>
+<td style="text-align: right;">(6,922)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Plus Mailchimp sale proceeds</td>
+<td style="text-align: right;">3,680</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Equity value</strong></td>
+<td style="text-align: right;">106,484</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Diluted shares, millions</td>
+<td style="text-align: right;">268.0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Value per share</strong></td>
+<td style="text-align: right;">$397.33</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
 <section id="growth-split" class="level2">
 <h2 class="anchored" data-anchor-id="growth-split">Growth split</h2>
+<div style="overflow-x: auto;">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -252,10 +432,12 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+</div>
 <p>Volume growth and revenue per unit growth multiply together, so they do not add exactly to revenue growth.</p>
 </section>
 <section id="guidance-record" class="level2">
 <h2 class="anchored" data-anchor-id="guidance-record">Guidance record</h2>
+<div style="overflow-x: auto;">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 14%">
@@ -352,10 +534,12 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>$ millions. First guidance of each year. Profit is operating income before stock compensation, the measure Intuit guided to in those years. *Fiscal 2022 is not comparable because Mailchimp was bought after guidance was given. No guidance was issued for fiscal 2021.</p>
+</div>
+<p>Figures are in $ millions and use the first guidance of each year. Profit is operating income before stock compensation, the measure Intuit guided to in those years. *Fiscal 2022 is not comparable because Mailchimp was bought after guidance was given. No guidance was issued for fiscal 2021.</p>
 </section>
 <section id="cash-earnings" class="level2">
 <h2 class="anchored" data-anchor-id="cash-earnings">Cash earnings</h2>
+<div style="overflow-x: auto;">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -411,9 +595,11 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+</div>
 </section>
 <section id="data-files" class="level2">
 <h2 class="anchored" data-anchor-id="data-files">Data files</h2>
+<div style="overflow-x: auto;">
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -431,7 +617,7 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: left;">Revenue and profit by business, restated by Intuit in November 2026</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="data/operating_metrics.csv">operating_metrics.csv</a></td>
+<td style="text-align: left;"><a href="data/operating_metrics.csv">operating_metrics.csv</a>, <a href="data/quickbooks_economics.csv">quickbooks_economics.csv</a></td>
 <td style="text-align: left;">Customers, units and revenue per customer</td>
 </tr>
 <tr class="even">
@@ -464,10 +650,12 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+</div>
 </section>
 <section id="sources" class="level2">
 <h2 class="anchored" data-anchor-id="sources">Sources</h2>
-<p>All pages were read on December 23 and 24, 2026, some of them as saved copies from earlier dates.</p>
+<p>Pages were read on December 23 and 24, 2026, and on December 27 for the added QuickBooks analysis. Some were saved copies from earlier dates.</p>
+<div style="overflow-x: auto;">
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -568,242 +756,248 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: left;">2026-09-17</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"><a href="https://investors.intuit.com/_assets/_7dae0bd2b94ee55dfc5335ce9c879dc5/intuit/db/1058/10337/document/InvestorDayFY26+-+PRINT_FINALrev5.pdf">Investor Day presentation, fiscal 2026</a></td>
+<td style="text-align: left;">Intuit</td>
+<td style="text-align: left;">September 2025</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119_d2.htm">Form 8-K recasting segments for fiscal 2024 to 2026</a></td>
 <td style="text-align: left;">Intuit (SEC)</td>
 <td style="text-align: left;">2026-11-19</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/0000896878/000119312526468834/d182669d8k.htm">Form 8-K, agreement to sell Mailchimp</a></td>
 <td style="text-align: left;">Intuit (SEC)</td>
 <td style="text-align: left;">2026-11-19</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/896878/000119312521314683/d147355dex991.htm">Form 8-K, Mailchimp purchase completed</a></td>
 <td style="text-align: left;">Intuit (SEC)</td>
 <td style="text-align: left;">2021-11-01</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000037/intu-20260731.htm">Form 10-K for fiscal 2026</a></td>
 <td style="text-align: left;">Intuit</td>
 <td style="text-align: left;">2026-09-01</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000045/intu-20261031.htm">Form 10-Q for the quarter ended October 31, 2026</a></td>
 <td style="text-align: left;">Intuit</td>
 <td style="text-align: left;">2026-11-20</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://investors.intuit.com/_assets/_8aa2bb45ecd28c337146c390608b0829/intuit/db/946/10378/webcast_transcript/Q4+FY26+Earnings+Script.pdf">Fourth quarter fiscal 2026 earnings script</a></td>
 <td style="text-align: left;">Intuit</td>
 <td style="text-align: left;">2026-08-25</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://investors.intuit.com/_assets/_ec6fa3d84099c818e3499aef167549b7/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf">First quarter fiscal 2027 earnings script</a></td>
 <td style="text-align: left;">Intuit</td>
 <td style="text-align: left;">2026-11-19</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://www.fool.com/earnings/call-transcripts/2026/11/20/intuit-intu-q1-2027-earnings-call-transcript/">First quarter fiscal 2027 earnings call transcript</a></td>
 <td style="text-align: left;">The Motley Fool</td>
 <td style="text-align: left;">2026-11-20</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://investors.intuit.com/news-events/press-releases/detail/1335/intuit-advances-ai-human-intelligence-leadership-for-tax-year-2026-with-turbotax-intelligence-and-expansion-of-full-service-filing-locations">TurboTax lineup and prices for tax year 2026</a></td>
 <td style="text-align: left;">Intuit</td>
 <td style="text-align: left;">2026-12-03</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000896878/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json">SEC company facts, revenue</a></td>
 <td style="text-align: left;">SEC</td>
 <td style="text-align: left;">2026-12-24</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-april-22-2022">Filing season statistics, week ending April 22, 2022</a></td>
 <td style="text-align: left;">IRS</td>
 <td style="text-align: left;">2022-04-29</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://irs.gov/zh-hans/newsroom/filing-season-statistics-for-week-ending-april-21-2023">Filing season statistics, week ending April 21, 2023</a></td>
 <td style="text-align: left;">IRS</td>
 <td style="text-align: left;">2023-04-28</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://www.irs.gov/node/134006">Filing season statistics, week ending April 19, 2024</a></td>
 <td style="text-align: left;">IRS</td>
 <td style="text-align: left;">2024-04-26</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-april-18-2025">Filing season statistics, week ending April 18, 2025</a></td>
 <td style="text-align: left;">IRS</td>
 <td style="text-align: left;">2025-04-25</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-april-17-2026">Filing season statistics, week ending April 17, 2026</a></td>
 <td style="text-align: left;">IRS</td>
 <td style="text-align: left;">2026-04-24</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://in.investing.com/news/company-news/hr-block-q3-fy26-slides-ai-strategy-drives-earnings-beat-guidance-raised-93CH-5385003">H&amp;R Block third quarter fiscal 2026 slides, tax season volumes</a></td>
 <td style="text-align: left;">Investing.com</td>
 <td style="text-align: left;">2026-05-07</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/12659/000001265926000017/hrb-20260331.htm">H&amp;R Block Form 10-Q, March 31, 2026</a></td>
 <td style="text-align: left;">H&amp;R Block (SEC)</td>
 <td style="text-align: left;">2026-05-07</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/12659/000160529725000016/hrb-20250630.htm">H&amp;R Block Form 10-K for fiscal 2025</a></td>
 <td style="text-align: left;">H&amp;R Block (SEC)</td>
 <td style="text-align: left;">August 2025</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm">H&amp;R Block Form 10-K for fiscal 2026</a></td>
 <td style="text-align: left;">H&amp;R Block (SEC)</td>
 <td style="text-align: left;">August 2026</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://quickbooks.intuit.com/r/product-update/quickbooks-price-changes/">QuickBooks Online price change notice, effective August 1, 2026</a></td>
 <td style="text-align: left;">Intuit</td>
 <td style="text-align: left;">2026</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://announcements.asx.com.au/asxpdf/20261112/pdf/076hqdzy5xhp2z.pdf">Xero half year results, September 30, 2026</a></td>
 <td style="text-align: left;">Xero (ASX)</td>
 <td style="text-align: left;">2026-11-12</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://www.nerdwallet.com/article/small-business/quickbooks-pricing">QuickBooks pricing</a></td>
 <td style="text-align: left;">NerdWallet</td>
 <td style="text-align: left;">2026-08-01</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://github.com/column-tax/tax-calc-bench">TaxCalcBench repository and results</a></td>
 <td style="text-align: left;">Column Tax</td>
 <td style="text-align: left;">2026-12-07</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000024/intu-20260520.htm">Form 8-K, workforce reduction</a></td>
 <td style="text-align: left;">Intuit (SEC)</td>
 <td style="text-align: left;">2026-05-20</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://fortune.com/2026/05/21/intuit-cfo-company-simplifying-structure-earnings-layoffs/">Intuit CFO on the May 2026 restructuring</a></td>
 <td style="text-align: left;">Fortune</td>
 <td style="text-align: left;">2026-05-21</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://stockinvest.us/stock/INTU">INTU daily prices</a></td>
 <td style="text-align: left;">StockInvest.us</td>
 <td style="text-align: left;">2026-12-22</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://stockanalysis.com/stocks/intu/">INTU overview and ratios</a></td>
 <td style="text-align: left;">StockAnalysis</td>
 <td style="text-align: left;">2026-12-04</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html">Betas by sector, United States</a></td>
 <td style="text-align: left;">Aswath Damodaran (NYU Stern)</td>
 <td style="text-align: left;">2026-01-05</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm">Implied equity risk premium</a></td>
 <td style="text-align: left;">Aswath Damodaran (NYU Stern)</td>
 <td style="text-align: left;">2026-12-01</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html">10-year Treasury yield rises to 5.02% as inflation remains elevated</a></td>
 <td style="text-align: left;">CNBC</td>
 <td style="text-align: left;">2026-12-23</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://theinference.org/article/intuit-prices-the-99-tax-return-ai-prepares-it-an-expert-signs-it">Report on the $99 Sign and File price, citing the CFO at a UBS conference</a></td>
 <td style="text-align: left;">The Inference</td>
 <td style="text-align: left;">2026-12-01</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://www.insidermonkey.com/blog/goldman-sachs-downgrades-intuit-intu-to-sell-and-says-ai-could-gut-turbotax-revenue-by-2030-1782382/">Report on the Goldman Sachs downgrade of Intuit, June 2026</a></td>
 <td style="text-align: left;">Insider Monkey</td>
 <td style="text-align: left;">2026-06-16</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000053/intu-20261125.htm">Proxy statement for the January 2027 annual meeting</a></td>
 <td style="text-align: left;">Intuit</td>
 <td style="text-align: left;">2026-11-25</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000006/intu-20260122.htm">Form 8-K, votes at the January 2026 annual meeting</a></td>
 <td style="text-align: left;">Intuit (SEC)</td>
 <td style="text-align: left;">2026-01-27</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://www.bullished.co/intuit-ceos-pay-stays-around-36-8-million-despite-a-59-fiscal-year-shareholder-loss-17371e83/">Report on Intuit CEO pay and shareholder return, citing the proxy statement</a></td>
 <td style="text-align: left;">Bullished</td>
 <td style="text-align: left;">2026-11-25</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://ag.ny.gov/press-release/2022/attorney-general-james-secures-141-million-millions-americans-deceived-turbotax">$141 million TurboTax settlement</a></td>
 <td style="text-align: left;">New York Attorney General</td>
 <td style="text-align: left;">2022-05-04</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://www.courtlistener.com/opinion/10812852/intuit-v-ftc/">Intuit v. FTC, No.&nbsp;24-60040</a></td>
 <td style="text-align: left;">US Court of Appeals for the Fifth Circuit</td>
 <td style="text-align: left;">2026-03-20</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://www.sidley.com/en/insights/newsupdates/2026/03/fifth-circuit-holds-us-ftcs-inhouse-adjudication-of-deceptive-advertising-claim-unconstitutional">Note on the Fifth Circuit decision</a></td>
 <td style="text-align: left;">Sidley Austin</td>
 <td style="text-align: left;">March 2026</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://oag.maryland.gov/resources-info/SBN%20Documents/2025/ITU-376552.pdf">Notice of unauthorized access to TurboTax accounts</a></td>
 <td style="text-align: left;">Maryland Attorney General</td>
 <td style="text-align: left;">March 2025</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://www.intuit.com/company/corporate-responsibility/sustainability/">Climate targets</a></td>
 <td style="text-align: left;">Intuit</td>
 <td style="text-align: left;">2026</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://advocacy.sba.gov/2026/02/03/frequently-asked-questions-about-small-business-2026/">Frequently asked questions about small business, 2026</a></td>
 <td style="text-align: left;">US Small Business Administration</td>
 <td style="text-align: left;">2026-02-03</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://www.kiplinger.com/taxes/irs-direct-file-what-it-is-how-it-works">IRS Direct File: status for the 2026 season</a></td>
 <td style="text-align: left;">Kiplinger</td>
 <td style="text-align: left;">2026</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/0000008670/000000867026000025/q4fy26exhibit99.htm">ADP fourth quarter and full year fiscal 2026 results</a></td>
 <td style="text-align: left;">ADP (SEC)</td>
 <td style="text-align: left;">July 2026</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-280314/payx-ex99_1.htm">Paychex fourth quarter and full year fiscal 2026 results</a></td>
 <td style="text-align: left;">Paychex (SEC)</td>
 <td style="text-align: left;">2026-06-24</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm">Adobe fourth quarter and full year fiscal 2026 results</a></td>
 <td style="text-align: left;">Adobe (SEC)</td>
 <td style="text-align: left;">2026-12-09</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://s205.q4cdn.com/626266368/files/doc_financials/2026/q4/CRM-Q4-FY26-Earnings-Press-Release.pdf">Salesforce fourth quarter and full year fiscal 2026 results</a></td>
 <td style="text-align: left;">Salesforce</td>
 <td style="text-align: left;">2026-02-25</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://investors.hrblock.com/static-files/d4780a02-56a2-4be3-ad07-e290197d8401">H&amp;R Block fourth quarter and full year fiscal 2026 results</a></td>
 <td style="text-align: left;">H&amp;R Block (SEC)</td>
 <td style="text-align: left;">2026-08-11</td>
 </tr>
 </tbody>
 </table>
+</div>
 
 
 </section>

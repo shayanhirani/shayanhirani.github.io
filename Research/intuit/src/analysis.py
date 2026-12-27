@@ -60,6 +60,53 @@ def quickbooks_split() -> pd.DataFrame:
     return growth_split(metric("Online Ecosystem revenue")[average.index], average)
 
 
+def quickbooks_growth() -> dict[str, float]:
+    """Split FY2026 Online growth between mid-market customers and everyone else.
+
+    Mid-market revenue is rounded by Intuit to the nearest $0.1 billion, so the parts are approximate.
+    """
+    q = pd.read_csv(DATA / "quickbooks_economics.csv").set_index("metric")
+    mid, mid_growth = q.loc["Mid-market customers"], q.loc["Mid-market customer growth"]
+    mid_end = pd.Series({2024: mid.FY2025 / (1 + mid_growth.FY2025), 2025: mid.FY2025, 2026: mid.FY2026}).astype(float) / 1000
+    rest_end = metric("Online paid customers") - mid_end
+    online = metric("Online Ecosystem revenue")
+    mid_now = float(q.loc["Mid-market revenue", "FY2026"])
+    mid_before = mid_now / (1 + float(q.loc["Mid-market revenue growth", "FY2026"]))
+    rest_now, rest_before = online[2026] - mid_now, online[2025] - mid_before
+    avg_now, avg_before = (rest_end[2026] + rest_end[2025]) / 2, (rest_end[2025] + rest_end[2024]) / 2
+    more_customers = rest_before * (avg_now / avg_before - 1)
+    return {
+        "total": online[2026] - online[2025], "mid_market": mid_now - mid_before,
+        "rest_customers": more_customers, "rest_rate": rest_now - rest_before - more_customers,
+        "rest_customer_growth": avg_now / avg_before - 1,
+        "rest_rate_growth": (rest_now / avg_now) / (rest_before / avg_before) - 1,
+        "rest_per_customer": rest_now / avg_now, "rest_average": avg_now,
+        "mid_share_of_customers": mid_end[2026] / metric("Online paid customers")[2026],
+        "mid_share_of_revenue": mid_now / online[2026],
+        "mid_per_customer": mid_now / ((mid_end[2026] + mid_end[2025]) / 2),
+    }
+
+
+def customer_value(retention: float, wacc: float | None = None) -> float:
+    """Direct profit from one online customer until they leave, in today's dollars.
+
+    Revenue per customer stays at the FY2026 level. Shared costs and the cost of winning
+    the customer are left out, because Intuit does not publish either by business.
+    """
+    w = cost_of_capital(load_inputs())["wacc"] if wacc is None else wacc
+    seg = pd.read_csv(DATA / "segments_annual.csv").set_index(["fiscal_year", "segment"]).loc[(2026, "Global Business Solutions")]
+    profit = metric("Online Ecosystem revenue per customer")[2026] * seg.operating_income / seg.revenue
+    return profit / (1 - retention / (1 + w))
+
+
+def rest_rate_needed(mid_revenue_growth: float = 0.20, mid_customer_growth: float = 0.15) -> float:
+    """Yearly growth in revenue per smaller customer to FY2031 that the base case needs."""
+    g, b = quickbooks_growth(), run("base").lines
+    mid_avg = 0.449 * (1 + mid_customer_growth) ** 4 * (2 + mid_customer_growth) / 2
+    rest = (b["online"][4] - 1600 * (1 + mid_revenue_growth) ** 5) / (b["customers_avg"][4] - mid_avg)
+    return (rest / g["rest_per_customer"]) ** 0.2 - 1
+
+
 def guidance_record() -> pd.DataFrame:
     g = pd.read_csv(DATA / "guidance_history.csv")
     g["revenue_vs_mid"] = g.revenue_actual / ((g.revenue_low + g.revenue_high) / 2) - 1
@@ -137,8 +184,28 @@ def steady_value(g: float, w: float, tg: float, margin: float | None = None) -> 
     return equity / x["diluted_shares"]
 
 
-def implied_growth(w: float, tg: float) -> float:
-    return solve(lambda g: steady_value(g, w, tg), load_inputs()["price"], -0.30, 0.30)
+def implied_growth(w: float, tg: float, margin: float | None = None) -> float:
+    return solve(lambda g: steady_value(g, w, tg, margin), load_inputs()["price"], -0.30, 0.30)
+
+
+FY2026_MARGIN = 6879 / 21448
+MARGINS = (None, FY2026_MARGIN, 0.30, 0.25)
+
+
+def implied_growth_by_margin(terminal=(0.0, 0.02, 0.03)) -> pd.DataFrame:
+    """Growth the price needs at each margin. None is the base case margin."""
+    w = cost_of_capital(load_inputs())["wacc"]
+    base = run("base").lines["ebita_margin"][1]
+    return pd.DataFrame({base if m is None else m: {tg: implied_growth(w, tg, m) for tg in terminal} for m in MARGINS}).T
+
+
+WEIGHTS = ((0.35, 0.45, 0.20), (0.25, 0.50, 0.25), (0.45, 0.40, 0.15), (0.50, 0.40, 0.10), (0.60, 0.30, 0.10))
+
+
+def other_weights() -> list[tuple]:
+    """Weighted value for other bear, base and bull probabilities."""
+    v = scenario_values()
+    return [(*p, sum(a * v[s] for a, s in zip(p, SCENARIOS))) for p in WEIGHTS]
 
 
 def implied_growth_table(waccs=(0.09, None, 0.105), terminal=(0.0, 0.01, 0.02, 0.03)) -> pd.DataFrame:
@@ -206,6 +273,9 @@ def parts(allocation: str = "revenue") -> pd.DataFrame:
     d["shared"] = L["shared"][0] * key / key.sum()
     d["profit"] = d.direct - d.shared
     d["after_tax"] = d.profit * (1 - x["tax_rate"])
+    rate = pd.read_csv(DATA / "statement_assumptions.csv").set_index("name").FY27.astype(float)
+    interest = rate["interest_rate_debt"] * x["debt"] - rate["interest_rate_cash"] * x["cash_and_investments"]
+    d["earnings"] = d.after_tax - interest * (1 - x["tax_rate"]) * d.after_tax / d.after_tax.sum()
     return d
 
 

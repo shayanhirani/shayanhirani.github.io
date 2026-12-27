@@ -15,9 +15,9 @@ toc: true
 | Topic | Fact | Why it matters |
 | :----------------- | :----------------------------------------- | :----------------------------------- |
 | Chairman | Sasan Goodarzi, also chief executive, since 2026 | One person leads both management and the board |
-| Balance | Lead independent director Vasant Prabhu. Ten of twelve nominees are independent | A check on the chairman, if it is used |
-| Founder | Scott Cook remains a director | Long memory, but not independent |
-| Oversight of AI and data | The audit and risk committee covers privacy, cybersecurity and AI | Trust with financial data is central to the business |
+| Balance | Lead independent director Vasant Prabhu. Ten of twelve nominees are independent | Gives the board some balance against a combined role |
+| Founder | Scott Cook remains a director | Knows the company well, but is not independent |
+| Oversight of AI and data | The audit and risk committee covers privacy, cybersecurity and AI | The business holds sensitive financial data |
 | Chief executive pay | $1.4 million salary, $2.5 million cash bonus and about $32.9 million in stock and options | About nine tenths depends on the share price |
 | Stock the chief executive must hold | Ten times salary | Ties the chief executive to shareholders |
 | Vote on pay, January 2026 | 93% in favor | Held before the full fall in the shares |
@@ -56,9 +56,9 @@ Capital is equity plus debt, less cash and investments. Purchased assets are lar
 
 ## Staff and environment
 
-Intuit had about 18,600 employees on July 31, 2026, after cutting about 17% of its full time workforce, plus about 12,300 seasonal workers on average. Cuts of that size can hurt service, and tax season is the first real test.
+Intuit had about 18,600 employees on July 31, 2026, after cutting about 17% of its full time workforce, plus about 12,300 seasonal workers on average. A reduction of that size could affect service quality, and the 2027 tax season will be the first full test.
 
-It aims for [net zero emissions](https://www.intuit.com/company/corporate-responsibility/sustainability/) by fiscal 2040. For a software company this has little effect on value, so I do not adjust for it.
+It aims for [net zero emissions](https://www.intuit.com/company/corporate-responsibility/sustainability/) by fiscal 2040. I do not expect this to affect value materially for a software company, so I make no adjustment.
 
 ## Risk table
 

@@ -18,6 +18,7 @@
 | [Fourth quarter fiscal 2026 fact sheet](https://investors.intuit.com/_assets/_4d14f1705c1286417a120a40d0a97c3a/intuit/db/946/10378/fact_sheet/Q4+FY26+Fact+Sheet+External+vf.pdf) | Intuit | 2026-08-25 |
 | [Fourth quarter fiscal 2025 fact sheet, updated](https://investors.intuit.com/_assets/_05d07b9238d83c8d2794a6ab131c7f65/intuit/db/1072/10324/pdf/Q4+FY25+Fact+Sheet+update+20250917.pdf) | Intuit | 2025-09-17 |
 | [Investor Day presentation, fiscal 2027](https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/db/923/10406/pdf/ID_FY27_PRINT_FINAL-rev2.pdf) | Intuit | 2026-09-17 |
+| [Investor Day presentation, fiscal 2026](https://investors.intuit.com/_assets/_7dae0bd2b94ee55dfc5335ce9c879dc5/intuit/db/1058/10337/document/InvestorDayFY26+-+PRINT_FINALrev5.pdf) | Intuit | September 2025 |
 | [Form 8-K recasting segments for fiscal 2024 to 2026](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119_d2.htm) | Intuit (SEC) | 2026-11-19 |
 | [Form 8-K, agreement to sell Mailchimp](https://www.sec.gov/Archives/edgar/data/0000896878/000119312526468834/d182669d8k.htm) | Intuit (SEC) | 2026-11-19 |
 | [Form 8-K, Mailchimp purchase completed](https://www.sec.gov/Archives/edgar/data/896878/000119312521314683/d147355dex991.htm) | Intuit (SEC) | 2021-11-01 |

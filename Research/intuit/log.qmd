@@ -34,6 +34,23 @@ date: 2026-12-24
 | Fiscal 2024 loans made to customers left out $234 million of loans sold, although 2025 and 2026 included them | All years now use the same definition. Fiscal 2024 cash earnings after costs rise from $2.8 to $3.0 billion. The valuation does not use this figure |
 | Borrowing on secured credit lines in fiscal 2023 and 2024 was grouped with customer funds | Moved to debt. Totals do not change |
 
+## Changes after publication
+
+| Date | Change | Why |
+| :----------------- | :------------------------------------------------- | :------------------------------------------- |
+| December 26, 2026 | Added the growth the price needs at margins of 32%, 30% and 25% | An outside reader noted that I tested only 35%. At 30% the price needs 5.2% growth, not 2.7%, so the first version was too confident |
+| December 26, 2026 | Sum of the parts now applies price to earnings multiples to profit after interest | I had used profit before interest and then taken off debt. The multiple the price implies for QuickBooks moves from 14.6 to 14.4 |
+| December 26, 2026 | Added a table of other scenario weights | The weights are judgments and change the answer |
+| December 26, 2026 | The workbook now labels a $2 million difference in the fiscal 2024 filing as a known gap, not as passed | It was disclosed but marked OK |
+| December 26, 2026 | Fixed tables in the workbook are labeled as snapshots | They do not update when an input changes |
+| December 26, 2026 | Shorter title, and more careful wording across the report | Some sentences claimed more than the evidence shows |
+| December 27, 2026 | Report reorganized under standard equity research headings | Easier to navigate than three long questions |
+| December 27, 2026 | Added a section on QuickBooks customers: switching costs, sources of growth, lifetime value and what the base case requires | QuickBooks carries most of the value, so it needed more evidence. Larger customers explain only about 2 percentage points of the growth in revenue per customer |
+| December 27, 2026 | Added four year history and yearly forecast tables to the report, and the steps from the forecast to the value per share to the appendix | Makes the $397 easier to check |
+| December 27, 2026 | Edited the wording of every page and added a note on AI assistance to the method page | Consistent terminology, more precise claims and accurate attribution |
+
+The base, bear and bull values and the dated forecasts did not change.
+
 ## From the pilot to the final value
 
 The pilot's base value was $537 a share. The full model gives $397. Changing one thing at a time, in this order:
@@ -51,7 +68,7 @@ The pilot's base value was $537 a share. The full model gives $397. Changing one
 
 Effects are rounded. The split depends on the order: averaged over every possible order, growth takes away about $55 and the discount rate about $44.
 
-Every change lowered the value, and that deserves suspicion, because a run of cautious choices can add up to a bias. Two of them rest on reported numbers: customer growth has slowed for two years, and the QuickBooks direct margin fell in the latest quarter. The higher beta is a judgment. With Intuit's own beta the base value would be $442.
+Every change lowered the value, which raises the question of whether a series of cautious choices has introduced a bias. Two of them rest on reported numbers: customer growth has slowed for two years, and the QuickBooks direct margin fell in the latest quarter. The higher beta is a judgment. With Intuit's own beta the base value would be $442.
 
 ## Open questions
 

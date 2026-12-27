@@ -64,7 +64,7 @@ def checks() -> list[tuple[str, float, float]]:
     out.append(("Intuit row in the rival table, capital a year earlier", peer.equity_prior + peer.debt_prior - peer.cash_prior - capital["FY2025"], 0.5))
 
     ids = set(pd.read_csv(DATA / "sources.csv").id)
-    for f in ("valuation_inputs.csv", "segments_annual.csv", "operating_metrics.csv", "irs_efile.csv", "competitors.csv", "peer_financials.csv"):
+    for f in ("valuation_inputs.csv", "segments_annual.csv", "operating_metrics.csv", "irs_efile.csv", "competitors.csv", "peer_financials.csv", "quickbooks_economics.csv"):
         missing = set(pd.read_csv(DATA / f).source_id) - ids
         out.append((f"Every row in {f} names a listed source", len(missing), 0))
     return out

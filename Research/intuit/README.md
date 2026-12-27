@@ -1,12 +1,8 @@
-# Intuit: competitive advantage, earnings sustainability and market-implied expectations
+# Intuit (INTU): An Equity Research Initiation
 
-Equity research on Intuit Inc. (INTU), dated December 24, 2026. It asks three questions:
+Equity research on Intuit Inc. (INTU), dated December 24, 2026. It looks at Intuit's competitive position, its profitability, and what the share price assumes.
 
-1. Is Intuit losing its competitive advantage?
-2. Can Intuit sustain its expected profitability?
-3. What expectations justify its current valuation?
-
-**Finding.** The share price allows for a bad outcome in tax but not in QuickBooks. Base case value is $397 a share against a price of $278, with a bear case of $160 and a bull case of $603.
+**Finding.** On my assumptions, the share price allows for a bad outcome in tax but not in QuickBooks. Base case value is $397 a share against a price of $278, with a bear case of $160 and a bull case of $603.
 
 Start with `index.qmd`, the report. The Excel model is `model/intuit_model.xlsx`.
 
@@ -37,4 +33,4 @@ The build needs no internet access. If LibreOffice is not installed, open and sa
 
 `src/check_against_sec.py` compares the yearly figures with the SEC's data service. Its parsing is tested, but it needs an internet connection and contact details to run.
 
-Educational research, not investment advice. 
+Educational research, not investment advice.
